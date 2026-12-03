@@ -8,7 +8,7 @@
         "success_rate": 1.0,
         "wasted_suppressant": 16.8,
         "communication": 897.2,
-        "runtime_s": 0.0024998238994157875
+        "runtime_s": 0.002384958800575987
       },
       "MFU-strict": {
         "fire_loss": 3248139.9683355424,
@@ -17,7 +17,7 @@
         "success_rate": 1.0,
         "wasted_suppressant": 14.1,
         "communication": 608.1,
-        "runtime_s": 0.0020538807999400887
+        "runtime_s": 0.001985978401899047
       },
       "Greedy": {
         "fire_loss": 68188818.11452499,
@@ -26,7 +26,16 @@
         "success_rate": 0.48333333333333334,
         "wasted_suppressant": 4.6,
         "communication": 298.8,
-        "runtime_s": 0.011212227799660468
+        "runtime_s": 0.010500009098905139
+      },
+      "GreedyRC": {
+        "fire_loss": 2822087.9243179085,
+        "high_risk_loss": 2115572.7075656913,
+        "makespan": 92.2,
+        "success_rate": 1.0,
+        "wasted_suppressant": 13.6,
+        "communication": 78,
+        "runtime_s": 0.0008791896008915501
       },
       "C-CNP": {
         "fire_loss": 69674129.84640765,
@@ -35,7 +44,7 @@
         "success_rate": 0.6666666666666666,
         "wasted_suppressant": 0.9,
         "communication": 379.9,
-        "runtime_s": 0.0018968463033161242
+        "runtime_s": 0.0016801970981759951
       },
       "C-CNP-zero": {
         "fire_loss": 3175596.7640489377,
@@ -44,7 +53,7 @@
         "success_rate": 1.0,
         "wasted_suppressant": 6.3,
         "communication": 379.9,
-        "runtime_s": 0.00043548700068640755
+        "runtime_s": 0.0004145607004829799
       },
       "DCTA": {
         "fire_loss": 3621350.1829488776,
@@ -53,7 +62,7 @@
         "success_rate": 1.0,
         "wasted_suppressant": 14.6,
         "communication": 520.8,
-        "runtime_s": 0.0006647118998444057
+        "runtime_s": 0.0006586118990526302
       },
       "CBBA": {
         "fire_loss": 3258932.8860911597,
@@ -62,7 +71,7 @@
         "success_rate": 1.0,
         "wasted_suppressant": 15.5,
         "communication": 747,
-        "runtime_s": 0.001602521299810178
+        "runtime_s": 0.0014209653005309518
       },
       "Zhang": {
         "fire_loss": 3217098.571301382,
@@ -71,7 +80,7 @@
         "success_rate": 1.0,
         "wasted_suppressant": 22.4,
         "communication": 1172.7,
-        "runtime_s": 0.0012068337003256601
+        "runtime_s": 0.0011625248991549598
       }
     },
     "comparisons": {
@@ -125,6 +134,32 @@
           "t": 4.627353897431187,
           "p_paired_t": 0.0012413253203675668,
           "p_wilcoxon": 0.008004309762240425
+        }
+      },
+      "GreedyRC": {
+        "fire_loss": {
+          "delta": -12854.52637590142,
+          "t": -0.23320814752531013,
+          "p_paired_t": 0.8208173628650606,
+          "p_wilcoxon": 0.8384637819224636
+        },
+        "high_risk_loss": {
+          "delta": -125088.00000000023,
+          "t": -2.2641530251506676,
+          "p_paired_t": 0.04983715182297879,
+          "p_wilcoxon": 0.06654572134371617
+        },
+        "makespan": {
+          "delta": 0.5999999999999943,
+          "t": 0.2602417193848081,
+          "p_paired_t": 0.800533386704989,
+          "p_wilcoxon": 0.959087330597393
+        },
+        "wasted_suppressant": {
+          "delta": 3.200000000000001,
+          "t": 1.2156769430085728,
+          "p_paired_t": 0.25503265434900824,
+          "p_wilcoxon": 0.22006973426129584
         }
       },
       "C-CNP": {
@@ -268,7 +303,7 @@
         "success_rate": 1.0,
         "wasted_suppressant": 23.7,
         "communication": 661.3,
-        "runtime_s": 0.0015066888000546895
+        "runtime_s": 0.001403848300105892
       },
       "MFU-strict": {
         "fire_loss": 733221.8740024831,
@@ -277,7 +312,7 @@
         "success_rate": 1.0,
         "wasted_suppressant": 14.8,
         "communication": 553.3,
-        "runtime_s": 0.0011648864001472248
+        "runtime_s": 0.0011585486994590611
       },
       "Greedy": {
         "fire_loss": 22445397.584314443,
@@ -286,7 +321,16 @@
         "success_rate": 0.875,
         "wasted_suppressant": 51.4,
         "communication": 107.4,
-        "runtime_s": 0.007385564503692876
+        "runtime_s": 0.007531562394433422
+      },
+      "GreedyRC": {
+        "fire_loss": 691765.3649690482,
+        "high_risk_loss": 476788.7075656912,
+        "makespan": 42.3,
+        "success_rate": 1.0,
+        "wasted_suppressant": 15.3,
+        "communication": 60.4,
+        "runtime_s": 0.0007770862001052592
       },
       "C-CNP": {
         "fire_loss": 64132933.846407644,
@@ -295,7 +339,7 @@
         "success_rate": 0.7416666666666667,
         "wasted_suppressant": 24.1,
         "communication": 378.7,
-        "runtime_s": 0.0018324595900594432
+        "runtime_s": 0.001690207892897888
       },
       "C-CNP-zero": {
         "fire_loss": 1067547.2292097937,
@@ -304,7 +348,7 @@
         "success_rate": 1.0,
         "wasted_suppressant": 9.8,
         "communication": 378.7,
-        "runtime_s": 0.00040966369952002426
+        "runtime_s": 0.0003303959007098456
       },
       "DCTA": {
         "fire_loss": 1069630.2545748411,
@@ -313,7 +357,7 @@
         "success_rate": 1.0,
         "wasted_suppressant": 14.0,
         "communication": 494.1,
-        "runtime_s": 0.0007192792001660564
+        "runtime_s": 0.0005489900986503926
       },
       "CBBA": {
         "fire_loss": 729761.804813224,
@@ -322,7 +366,7 @@
         "success_rate": 1.0,
         "wasted_suppressant": 15.5,
         "communication": 679.9,
-        "runtime_s": 0.0014758901998902728
+        "runtime_s": 0.001263469999867084
       },
       "Zhang": {
         "fire_loss": 740001.3355865602,
@@ -331,7 +375,7 @@
         "success_rate": 1.0,
         "wasted_suppressant": 21.0,
         "communication": 1134.1,
-        "runtime_s": 0.0012306235003961773
+        "runtime_s": 0.0010872010005186894
       }
     },
     "comparisons": {
@@ -385,6 +429,32 @@
           "t": -1.2407394366462392,
           "p_paired_t": 0.24606987401953506,
           "p_wilcoxon": 0.7211030967617673
+        }
+      },
+      "GreedyRC": {
+        "fire_loss": {
+          "delta": -106576.11201679462,
+          "t": -4.413520518263122,
+          "p_paired_t": 0.0016869566322837279,
+          "p_wilcoxon": 0.005921537024148549
+        },
+        "high_risk_loss": {
+          "delta": -82104.71705026313,
+          "t": -2.8031418764060265,
+          "p_paired_t": 0.020606597794738033,
+          "p_wilcoxon": 0.02493245560286317
+        },
+        "makespan": {
+          "delta": -1.8999999999999986,
+          "t": -0.7557129924194659,
+          "p_paired_t": 0.46913747395952343,
+          "p_wilcoxon": 0.5743155189110907
+        },
+        "wasted_suppressant": {
+          "delta": 8.399999999999999,
+          "t": 3.4472066275368722,
+          "p_paired_t": 0.007306868447097478,
+          "p_wilcoxon": 0.0124010857870831
         }
       },
       "C-CNP": {
@@ -528,7 +598,7 @@
         "success_rate": 1.0,
         "wasted_suppressant": 11.8,
         "communication": 609.1,
-        "runtime_s": 0.001377988500007632
+        "runtime_s": 0.0011979926995991264
       },
       "MFU-strict": {
         "fire_loss": 5937284.9498885125,
@@ -537,7 +607,7 @@
         "success_rate": 1.0,
         "wasted_suppressant": 14.1,
         "communication": 803.1,
-        "runtime_s": 0.0035238237011981253
+        "runtime_s": 0.0034766114013109473
       },
       "Greedy": {
         "fire_loss": 35276755.18943356,
@@ -546,7 +616,16 @@
         "success_rate": 0.8416666666666667,
         "wasted_suppressant": 79.6,
         "communication": 142.2,
-        "runtime_s": 0.009519845097111101
+        "runtime_s": 0.008045611104171258
+      },
+      "GreedyRC": {
+        "fire_loss": 1398481.5647353143,
+        "high_risk_loss": 871312.9767612647,
+        "makespan": 60.7,
+        "success_rate": 1.0,
+        "wasted_suppressant": 10.9,
+        "communication": 64.4,
+        "runtime_s": 0.0007933245999083738
       },
       "C-CNP": {
         "fire_loss": 85587431.17136888,
@@ -555,7 +634,7 @@
         "success_rate": 0.7166666666666667,
         "wasted_suppressant": 43.0,
         "communication": 383.7,
-        "runtime_s": 0.0016852655988259357
+        "runtime_s": 0.0016173891961443587
       },
       "C-CNP-zero": {
         "fire_loss": 1725272.4370330793,
@@ -564,7 +643,7 @@
         "success_rate": 1.0,
         "wasted_suppressant": 6.5,
         "communication": 383.7,
-        "runtime_s": 0.00034724009901765385
+        "runtime_s": 0.00033281209980486894
       },
       "DCTA": {
         "fire_loss": 2404289.983035365,
@@ -573,7 +652,7 @@
         "success_rate": 1.0,
         "wasted_suppressant": 12.1,
         "communication": 441.3,
-        "runtime_s": 0.0004734812996503024
+        "runtime_s": 0.0004918012991765863
       },
       "CBBA": {
         "fire_loss": 2584376.5477575352,
@@ -582,7 +661,7 @@
         "success_rate": 1.0,
         "wasted_suppressant": 11.1,
         "communication": 753,
-        "runtime_s": 0.0016039938998801517
+        "runtime_s": 0.0016046435010139248
       },
       "Zhang": {
         "fire_loss": 1635928.923763243,
@@ -591,7 +670,7 @@
         "success_rate": 1.0,
         "wasted_suppressant": 11.4,
         "communication": 1111.9,
-        "runtime_s": 0.0011348351995366102
+        "runtime_s": 0.001038472399704915
       }
     },
     "comparisons": {
@@ -645,6 +724,32 @@
           "t": -2.0548222169168247,
           "p_paired_t": 0.07006490373844595,
           "p_wilcoxon": 0.05263321233144813
+        }
+      },
+      "GreedyRC": {
+        "fire_loss": {
+          "delta": -150927.47270589066,
+          "t": -4.143758976415034,
+          "p_paired_t": 0.0025075648470321934,
+          "p_wilcoxon": 0.005921537024148549
+        },
+        "high_risk_loss": {
+          "delta": -50457.99093964195,
+          "t": -1.3744864335454605,
+          "p_paired_t": 0.20254310044558188,
+          "p_wilcoxon": 0.012851240187496504
+        },
+        "makespan": {
+          "delta": -4.600000000000001,
+          "t": -2.534778336378725,
+          "p_paired_t": 0.03198362958045018,
+          "p_wilcoxon": 0.034287967973591904
+        },
+        "wasted_suppressant": {
+          "delta": 0.9000000000000004,
+          "t": 0.505845090792879,
+          "p_paired_t": 0.6251221144973502,
+          "p_wilcoxon": 0.7982172482487115
         }
       },
       "C-CNP": {
@@ -788,7 +893,7 @@
         "success_rate": 1.0,
         "wasted_suppressant": 9.3,
         "communication": 84,
-        "runtime_s": 0.00021395809990281122
+        "runtime_s": 0.00021613610006170346
       },
       "MFU-strict": {
         "fire_loss": 1099160.0300795045,
@@ -797,7 +902,7 @@
         "success_rate": 1.0,
         "wasted_suppressant": 9.4,
         "communication": 41.7,
-        "runtime_s": 0.0001596830999915255
+        "runtime_s": 0.00017146969985333272
       },
       "Greedy": {
         "fire_loss": 20652472.131070312,
@@ -806,7 +911,16 @@
         "success_rate": 0.75,
         "wasted_suppressant": 53.6,
         "communication": 28.4,
-        "runtime_s": 0.0016861732000506891
+        "runtime_s": 0.0015058836055686698
+      },
+      "GreedyRC": {
+        "fire_loss": 1086024.0300795045,
+        "high_risk_loss": 789891.0595606577,
+        "makespan": 72.6,
+        "success_rate": 1.0,
+        "wasted_suppressant": 9.6,
+        "communication": 13.4,
+        "runtime_s": 6.172829980641837e-05
       },
       "C-CNP-zero": {
         "fire_loss": 20721342.664871812,
@@ -815,7 +929,7 @@
         "success_rate": 0.7,
         "wasted_suppressant": 24.1,
         "communication": 42,
-        "runtime_s": 0.0005568742000832572
+        "runtime_s": 0.000561710998408671
       },
       "DCTA": {
         "fire_loss": 1380078.977533031,
@@ -824,7 +938,7 @@
         "success_rate": 1.0,
         "wasted_suppressant": 9.6,
         "communication": 28.4,
-        "runtime_s": 4.789420017914381e-05
+        "runtime_s": 4.7363200064864944e-05
       },
       "CBBA": {
         "fire_loss": 1106369.1891432921,
@@ -833,7 +947,7 @@
         "success_rate": 1.0,
         "wasted_suppressant": 9.6,
         "communication": 44.3,
-        "runtime_s": 9.625429993320722e-05
+        "runtime_s": 0.00010151939932256937
       },
       "Zhang": {
         "fire_loss": 2488147.629310286,
@@ -842,7 +956,7 @@
         "success_rate": 1.0,
         "wasted_suppressant": 11.1,
         "communication": 79,
-        "runtime_s": 0.0001172708996818983
+        "runtime_s": 0.00011573289975785883
       },
       "Optimal": {
         "fire_loss": 1055343.9304698925,
@@ -851,7 +965,7 @@
         "success_rate": 1.0,
         "wasted_suppressant": 9.6,
         "communication": 43.8,
-        "runtime_s": 8.290729992950218e-05
+        "runtime_s": 9.326409999630414e-05
       }
     },
     "comparisons": {
@@ -905,6 +1019,32 @@
           "t": -2.5443108189025354,
           "p_paired_t": 0.03148728707590954,
           "p_wilcoxon": 0.04671047872793377
+        }
+      },
+      "GreedyRC": {
+        "fire_loss": {
+          "delta": 82836.55990568758,
+          "t": 1.192262159546809,
+          "p_paired_t": 0.263645038149544,
+          "p_wilcoxon": 0.37109336952269767
+        },
+        "high_risk_loss": {
+          "delta": -5722.8404847003985,
+          "t": -1.0,
+          "p_paired_t": 0.34343639613791765,
+          "p_wilcoxon": 1.0
+        },
+        "makespan": {
+          "delta": 21.700000000000003,
+          "t": 1.379184668351178,
+          "p_paired_t": 0.20114100516013222,
+          "p_wilcoxon": 0.37109336952269767
+        },
+        "wasted_suppressant": {
+          "delta": -0.29999999999999893,
+          "t": -1.4055638569974547,
+          "p_paired_t": 0.1934220596033358,
+          "p_wilcoxon": 0.37109336952269767
         }
       },
       "C-CNP-zero": {

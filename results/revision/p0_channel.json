@@ -12,6 +12,17 @@
         "delivered_contracts": 37.6,
         "retransmission_rate": 0.0
       },
+      "GreedyRC": {
+        "fire_loss": 2822087.9243179085,
+        "high_risk_loss": 2115572.7075656913,
+        "makespan": 92.2,
+        "success_rate": 1.0,
+        "wasted_suppressant": 13.6,
+        "communication": 78,
+        "dropped_contracts": 0,
+        "delivered_contracts": 39,
+        "retransmission_rate": 0.0
+      },
       "C-CNP-zero": {
         "fire_loss": 3175596.7640489377,
         "high_risk_loss": 2090100.707565691,
@@ -57,6 +68,17 @@
         "dropped_contracts": 1.8,
         "delivered_contracts": 41.5,
         "retransmission_rate": 0.039161652222082455
+      },
+      "GreedyRC": {
+        "fire_loss": 2898714.6018001707,
+        "high_risk_loss": 2182292.7075656913,
+        "makespan": 93.8,
+        "success_rate": 1.0,
+        "wasted_suppressant": 14.2,
+        "communication": 81.8,
+        "dropped_contracts": 1.5,
+        "delivered_contracts": 39.4,
+        "retransmission_rate": 0.03407103958817545
       },
       "C-CNP-zero": {
         "fire_loss": 18111013.764048938,
@@ -104,6 +126,17 @@
         "delivered_contracts": 46.8,
         "retransmission_rate": 0.10102024782393028
       },
+      "GreedyRC": {
+        "fire_loss": 2902075.9108452913,
+        "high_risk_loss": 2142244.7075656913,
+        "makespan": 98.8,
+        "success_rate": 1.0,
+        "wasted_suppressant": 10.5,
+        "communication": 90.2,
+        "dropped_contracts": 4.3,
+        "delivered_contracts": 40.8,
+        "retransmission_rate": 0.09221432648331629
+      },
       "C-CNP-zero": {
         "fire_loss": 25305807.764048938,
         "high_risk_loss": 19243636.70756569,
@@ -149,6 +182,17 @@
         "dropped_contracts": 12.5,
         "delivered_contracts": 51.2,
         "retransmission_rate": 0.19485327701425903
+      },
+      "GreedyRC": {
+        "fire_loss": 3033827.597170785,
+        "high_risk_loss": 2225780.7075656913,
+        "makespan": 100.5,
+        "success_rate": 1.0,
+        "wasted_suppressant": 12.7,
+        "communication": 101.6,
+        "dropped_contracts": 9.8,
+        "delivered_contracts": 41,
+        "retransmission_rate": 0.18953463399105827
       },
       "C-CNP-zero": {
         "fire_loss": 43973696.26404894,
@@ -196,6 +240,17 @@
         "delivered_contracts": 37.6,
         "retransmission_rate": 0.0
       },
+      "GreedyRC": {
+        "fire_loss": 2964095.3650590596,
+        "high_risk_loss": 2211636.7075656913,
+        "makespan": 94.2,
+        "success_rate": 1.0,
+        "wasted_suppressant": 13.6,
+        "communication": 78,
+        "dropped_contracts": 0,
+        "delivered_contracts": 39,
+        "retransmission_rate": 0.0
+      },
       "C-CNP-zero": {
         "fire_loss": 3327352.8464076426,
         "high_risk_loss": 2187092.707565691,
@@ -240,6 +295,17 @@
         "communication": 897.2,
         "dropped_contracts": 0,
         "delivered_contracts": 37.6,
+        "retransmission_rate": 0.0
+      },
+      "GreedyRC": {
+        "fire_loss": 2822087.9243179085,
+        "high_risk_loss": 2115572.7075656913,
+        "makespan": 92.2,
+        "success_rate": 1.0,
+        "wasted_suppressant": 13.6,
+        "communication": 78,
+        "dropped_contracts": 0,
+        "delivered_contracts": 39,
         "retransmission_rate": 0.0
       },
       "C-CNP-zero": {
@@ -290,6 +356,17 @@
         "delivered_contracts": 30.6,
         "retransmission_rate": 0.0
       },
+      "GreedyRC": {
+        "fire_loss": 691765.3649690482,
+        "high_risk_loss": 476788.7075656912,
+        "makespan": 42.3,
+        "success_rate": 1.0,
+        "wasted_suppressant": 15.3,
+        "communication": 60.4,
+        "dropped_contracts": 0,
+        "delivered_contracts": 30.2,
+        "retransmission_rate": 0.0
+      },
       "C-CNP-zero": {
         "fire_loss": 1067547.2292097937,
         "high_risk_loss": 733108.1321896669,
@@ -335,6 +412,17 @@
         "dropped_contracts": 1.1,
         "delivered_contracts": 31,
         "retransmission_rate": 0.03321557606424779
+      },
+      "GreedyRC": {
+        "fire_loss": 696365.5774944696,
+        "high_risk_loss": 474308.7075656912,
+        "makespan": 43.5,
+        "success_rate": 1.0,
+        "wasted_suppressant": 15.9,
+        "communication": 63,
+        "dropped_contracts": 1.1,
+        "delivered_contracts": 30.4,
+        "retransmission_rate": 0.03375273129779771
       },
       "C-CNP-zero": {
         "fire_loss": 10133805.089345766,
@@ -382,6 +470,17 @@
         "delivered_contracts": 34,
         "retransmission_rate": 0.08819375516956163
       },
+      "GreedyRC": {
+        "fire_loss": 708154.8847730291,
+        "high_risk_loss": 457392.9453001391,
+        "makespan": 53.4,
+        "success_rate": 1.0,
+        "wasted_suppressant": 13.3,
+        "communication": 73.6,
+        "dropped_contracts": 3.4,
+        "delivered_contracts": 33.4,
+        "retransmission_rate": 0.08958785837818095
+      },
       "C-CNP-zero": {
         "fire_loss": 25290922.089345768,
         "high_risk_loss": 20372740.13218967,
@@ -427,6 +526,17 @@
         "dropped_contracts": 10.7,
         "delivered_contracts": 42.9,
         "retransmission_rate": 0.1909117052450182
+      },
+      "GreedyRC": {
+        "fire_loss": 805192.2513570102,
+        "high_risk_loss": 511715.0756504758,
+        "makespan": 61.3,
+        "success_rate": 1.0,
+        "wasted_suppressant": 14.5,
+        "communication": 88.4,
+        "dropped_contracts": 8.6,
+        "delivered_contracts": 35.6,
+        "retransmission_rate": 0.1881198092350745
       },
       "C-CNP-zero": {
         "fire_loss": 43706567.539318375,
@@ -474,6 +584,17 @@
         "delivered_contracts": 30.6,
         "retransmission_rate": 0.0
       },
+      "GreedyRC": {
+        "fire_loss": 777787.5798605245,
+        "high_risk_loss": 533012.7075656912,
+        "makespan": 44.3,
+        "success_rate": 1.0,
+        "wasted_suppressant": 15.3,
+        "communication": 60.4,
+        "dropped_contracts": 0,
+        "delivered_contracts": 30.2,
+        "retransmission_rate": 0.0
+      },
       "C-CNP-zero": {
         "fire_loss": 1164629.4409197976,
         "high_risk_loss": 796607.2612505733,
@@ -518,6 +639,17 @@
         "communication": 661.3,
         "dropped_contracts": 0,
         "delivered_contracts": 30.6,
+        "retransmission_rate": 0.0
+      },
+      "GreedyRC": {
+        "fire_loss": 691765.3649690482,
+        "high_risk_loss": 476788.7075656912,
+        "makespan": 42.3,
+        "success_rate": 1.0,
+        "wasted_suppressant": 15.3,
+        "communication": 60.4,
+        "dropped_contracts": 0,
+        "delivered_contracts": 30.2,
         "retransmission_rate": 0.0
       },
       "C-CNP-zero": {
@@ -568,6 +700,17 @@
         "delivered_contracts": 31.6,
         "retransmission_rate": 0.0
       },
+      "GreedyRC": {
+        "fire_loss": 1398481.5647353143,
+        "high_risk_loss": 871312.9767612647,
+        "makespan": 60.7,
+        "success_rate": 1.0,
+        "wasted_suppressant": 10.9,
+        "communication": 64.4,
+        "dropped_contracts": 0,
+        "delivered_contracts": 32.2,
+        "retransmission_rate": 0.0
+      },
       "C-CNP-zero": {
         "fire_loss": 1725272.4370330793,
         "high_risk_loss": 1268395.4276854766,
@@ -613,6 +756,17 @@
         "dropped_contracts": 1.7,
         "delivered_contracts": 43.9,
         "retransmission_rate": 0.030974566156130773
+      },
+      "GreedyRC": {
+        "fire_loss": 1618389.2674750122,
+        "high_risk_loss": 987762.7944677914,
+        "makespan": 82.5,
+        "success_rate": 1.0,
+        "wasted_suppressant": 11.7,
+        "communication": 91,
+        "dropped_contracts": 1.7,
+        "delivered_contracts": 43.8,
+        "retransmission_rate": 0.031024666943713704
       },
       "C-CNP-zero": {
         "fire_loss": 18088613.253928274,
@@ -660,6 +814,17 @@
         "delivered_contracts": 46.5,
         "retransmission_rate": 0.08907415501165501
       },
+      "GreedyRC": {
+        "fire_loss": 1703880.6634209035,
+        "high_risk_loss": 939409.9061270927,
+        "makespan": 93.4,
+        "success_rate": 1.0,
+        "wasted_suppressant": 11.6,
+        "communication": 105.6,
+        "dropped_contracts": 5.2,
+        "delivered_contracts": 47.6,
+        "retransmission_rate": 0.09089019100983209
+      },
       "C-CNP-zero": {
         "fire_loss": 30393857.427914135,
         "high_risk_loss": 25227899.427685477,
@@ -705,6 +870,17 @@
         "dropped_contracts": 13.3,
         "delivered_contracts": 54.5,
         "retransmission_rate": 0.19129519305466483
+      },
+      "GreedyRC": {
+        "fire_loss": 1912741.1912900866,
+        "high_risk_loss": 986156.3160261753,
+        "makespan": 120.8,
+        "success_rate": 1.0,
+        "wasted_suppressant": 12.1,
+        "communication": 141.8,
+        "dropped_contracts": 13.8,
+        "delivered_contracts": 57.1,
+        "retransmission_rate": 0.18986667140682534
       },
       "C-CNP-zero": {
         "fire_loss": 58282814.583211,
@@ -752,6 +928,17 @@
         "delivered_contracts": 31.6,
         "retransmission_rate": 0.0
       },
+      "GreedyRC": {
+        "fire_loss": 1532615.8076916132,
+        "high_risk_loss": 967243.4276854765,
+        "makespan": 62.7,
+        "success_rate": 1.0,
+        "wasted_suppressant": 10.9,
+        "communication": 64.4,
+        "dropped_contracts": 0,
+        "delivered_contracts": 32.2,
+        "retransmission_rate": 0.0
+      },
       "C-CNP-zero": {
         "fire_loss": 1868916.1380160446,
         "high_risk_loss": 1376180.1447357396,
@@ -796,6 +983,17 @@
         "communication": 609.1,
         "dropped_contracts": 0,
         "delivered_contracts": 31.6,
+        "retransmission_rate": 0.0
+      },
+      "GreedyRC": {
+        "fire_loss": 1398481.5647353143,
+        "high_risk_loss": 871312.9767612647,
+        "makespan": 60.7,
+        "success_rate": 1.0,
+        "wasted_suppressant": 10.9,
+        "communication": 64.4,
+        "dropped_contracts": 0,
+        "delivered_contracts": 32.2,
         "retransmission_rate": 0.0
       },
       "C-CNP-zero": {

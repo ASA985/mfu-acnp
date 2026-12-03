@@ -28,6 +28,7 @@ from statistics import mean
 
 from src.fire import FireStatus, FireRiskLevel
 from src.uav import UAVStatus, UAVType
+from src.scheduler.greedy_risk_capability_scheduler import GreedyRiskCapabilityScheduler
 
 import revision_p0_utility as p0
 import revision_p0_baselines as baselines
@@ -54,6 +55,8 @@ def make_scheduler(name, env):
         return baselines.make_scheduler('Zhang', env)
     if name == 'CBBA':
         return baselines.make_scheduler('CBBA', env)
+    if name == 'GreedyRC':
+        return GreedyRiskCapabilityScheduler(env)
     raise ValueError(name)
 
 
@@ -220,7 +223,7 @@ def run_repeated(alg, scenario, seed):
 
 def main():
     os.makedirs(OUT_DIR, exist_ok=True)
-    algorithms = ('MFU', 'MFU-noCooldown', 'C-CNP-zero', 'Zhang', 'CBBA')
+    algorithms = ('MFU', 'MFU-noCooldown', 'GreedyRC', 'C-CNP-zero', 'Zhang', 'CBBA')
     metrics = ('fire_loss', 'makespan', 'success_rate', 'failures_injected',
                'recovery_success', 'cooldown_defers', 'accelerated_fallbacks',
                'oscillation_events', 'mean_recovery_time', 'unresolved_fires')

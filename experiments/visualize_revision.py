@@ -22,10 +22,11 @@ RESULT_DIR = os.path.join(ROOT, 'output', 'revision')
 FIG_DIR = os.path.join(RESULT_DIR, 'figures')
 MANU_DIR = os.path.join(ROOT, 'lunwen', 'IEEE_Access', 'manuscript', 'figures_revision')
 
-ALGS = ['MFU-soft', 'MFU-strict', 'C-CNP-zero', 'Zhang', 'CBBA']
+ALGS = ['MFU-soft', 'GreedyRC', 'MFU-strict', 'C-CNP-zero', 'Zhang', 'CBBA']
 COLORS = {
     'MFU-soft': '#1f4e79',
     'MFU-strict': '#8faadc',
+    'GreedyRC': '#00b0f0',
     'C-CNP-zero': '#c00000',
     'Zhang': '#ed7d31',
     'CBBA': '#70ad47',

@@ -34,6 +34,7 @@ from src.scheduler.mfu_acnp_scheduler import MFU_ACNPScheduler
 from src.scheduler.ccnp_scheduler import CCNPScheduler
 from src.scheduler.dcta_scheduler import DCTAScheduler
 from src.scheduler.greedy_scheduler import GreedyScheduler
+from src.scheduler.greedy_risk_capability_scheduler import GreedyRiskCapabilityScheduler
 from src.scheduler.cbba_scheduler import CBBAScheduler
 from src.scheduler.zhang_cnp_scheduler import ZhangCNPScheduler
 from src.scheduler.optimal_scheduler import OptimalScheduler
@@ -72,6 +73,8 @@ def make_scheduler(name, env):
         return MFU_ACNPScheduler(env, max_iterations=10, candidate_policy='type_strict')
     if name == 'Greedy':
         return GreedyScheduler(env)
+    if name == 'GreedyRC':
+        return GreedyRiskCapabilityScheduler(env)
     if name == 'C-CNP':
         return CCNPScheduler(env)
     if name == 'C-CNP-zero':
@@ -132,10 +135,10 @@ def main():
     os.makedirs(OUT_DIR, exist_ok=True)
 
     scenarios = {
-        'stock': ['MFU-soft', 'MFU-strict', 'Greedy', 'C-CNP', 'C-CNP-zero', 'DCTA', 'CBBA', 'Zhang'],
-        'dispersed': ['MFU-soft', 'MFU-strict', 'Greedy', 'C-CNP', 'C-CNP-zero', 'DCTA', 'CBBA', 'Zhang'],
-        'scarce_heavy': ['MFU-soft', 'MFU-strict', 'Greedy', 'C-CNP', 'C-CNP-zero', 'DCTA', 'CBBA', 'Zhang'],
-        'small': ['MFU-soft', 'MFU-strict', 'Greedy', 'C-CNP-zero', 'DCTA', 'CBBA', 'Zhang', 'Optimal'],
+        'stock': ['MFU-soft', 'MFU-strict', 'Greedy', 'GreedyRC', 'C-CNP', 'C-CNP-zero', 'DCTA', 'CBBA', 'Zhang'],
+        'dispersed': ['MFU-soft', 'MFU-strict', 'Greedy', 'GreedyRC', 'C-CNP', 'C-CNP-zero', 'DCTA', 'CBBA', 'Zhang'],
+        'scarce_heavy': ['MFU-soft', 'MFU-strict', 'Greedy', 'GreedyRC', 'C-CNP', 'C-CNP-zero', 'DCTA', 'CBBA', 'Zhang'],
+        'small': ['MFU-soft', 'MFU-strict', 'Greedy', 'GreedyRC', 'C-CNP-zero', 'DCTA', 'CBBA', 'Zhang', 'Optimal'],
     }
     metrics = ('fire_loss', 'high_risk_loss', 'makespan', 'success_rate',
                'wasted_suppressant', 'communication', 'runtime_s')

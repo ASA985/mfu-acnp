@@ -36,7 +36,7 @@ SEEDS = list(range(42, 52))
 OUT_DIR = ROOT + '/output/revision'
 
 SCENARIOS = ('stock', 'dispersed', 'scarce_heavy')
-ALGORITHMS = ('MFU-soft', 'C-CNP-zero', 'Zhang', 'CBBA')
+ALGORITHMS = ('MFU-soft', 'GreedyRC', 'C-CNP-zero', 'Zhang', 'CBBA')
 CONDITIONS = {
     'ideal': dict(loss_rate=0.0, latency=0.0, bandwidth=None),
     'loss5': dict(loss_rate=0.05, latency=0.0, bandwidth=None),

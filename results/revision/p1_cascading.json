@@ -25,6 +25,18 @@
         "mean_recovery_time": 16.203333333333333,
         "unresolved_fires": 0
       },
+      "GreedyRC": {
+        "fire_loss": 3228094.960918345,
+        "makespan": 108.4,
+        "success_rate": 1.0,
+        "failures_injected": 6,
+        "recovery_success": 0,
+        "cooldown_defers": 0,
+        "accelerated_fallbacks": 0,
+        "oscillation_events": 0,
+        "mean_recovery_time": 2.8733333333333335,
+        "unresolved_fires": 0
+      },
       "C-CNP-zero": {
         "fire_loss": 3899736.1310056495,
         "makespan": 114.5,
@@ -87,6 +99,18 @@
         "mean_recovery_time": 25.109920634920634,
         "unresolved_fires": 0
       },
+      "GreedyRC": {
+        "fire_loss": 3688742.029717149,
+        "makespan": 147.3,
+        "success_rate": 1.0,
+        "failures_injected": 10,
+        "recovery_success": 0,
+        "cooldown_defers": 0,
+        "accelerated_fallbacks": 0,
+        "oscillation_events": 0,
+        "mean_recovery_time": 7.273333333333333,
+        "unresolved_fires": 0
+      },
       "C-CNP-zero": {
         "fire_loss": 7341232.264048938,
         "makespan": 173.7,
@@ -147,6 +171,18 @@
         "accelerated_fallbacks": 19.9,
         "oscillation_events": 0,
         "mean_recovery_time": 91.54648351648352,
+        "unresolved_fires": 0
+      },
+      "GreedyRC": {
+        "fire_loss": 13111599.32387853,
+        "makespan": 384.4,
+        "success_rate": 1.0,
+        "failures_injected": 20,
+        "recovery_success": 0,
+        "cooldown_defers": 0,
+        "accelerated_fallbacks": 0,
+        "oscillation_events": 0,
+        "mean_recovery_time": 63.482606658047835,
         "unresolved_fires": 0
       },
       "C-CNP-zero": {
@@ -213,6 +249,18 @@
         "mean_recovery_time": 5.001666666666667,
         "unresolved_fires": 0
       },
+      "GreedyRC": {
+        "fire_loss": 1034955.2489980932,
+        "makespan": 82.2,
+        "success_rate": 1.0,
+        "failures_injected": 5.2,
+        "recovery_success": 0,
+        "cooldown_defers": 0,
+        "accelerated_fallbacks": 0,
+        "oscillation_events": 0,
+        "mean_recovery_time": 3.625,
+        "unresolved_fires": 0
+      },
       "C-CNP-zero": {
         "fire_loss": 1384566.689713793,
         "makespan": 73.1,
@@ -275,6 +323,18 @@
         "mean_recovery_time": 7.859523809523809,
         "unresolved_fires": 0
       },
+      "GreedyRC": {
+        "fire_loss": 1568150.76686105,
+        "makespan": 103.3,
+        "success_rate": 1.0,
+        "failures_injected": 8,
+        "recovery_success": 0,
+        "cooldown_defers": 0,
+        "accelerated_fallbacks": 0,
+        "oscillation_events": 0,
+        "mean_recovery_time": 7.291428571428571,
+        "unresolved_fires": 0
+      },
       "C-CNP-zero": {
         "fire_loss": 1768306.0955223213,
         "makespan": 87.2,
@@ -335,6 +395,18 @@
         "accelerated_fallbacks": 13.4,
         "oscillation_events": 0,
         "mean_recovery_time": 13.860238095238095,
+        "unresolved_fires": 0
+      },
+      "GreedyRC": {
+        "fire_loss": 4215636.665390686,
+        "makespan": 204.7,
+        "success_rate": 1.0,
+        "failures_injected": 14.5,
+        "recovery_success": 0,
+        "cooldown_defers": 0,
+        "accelerated_fallbacks": 0,
+        "oscillation_events": 0,
+        "mean_recovery_time": 27.172867965367967,
         "unresolved_fires": 0
       },
       "C-CNP-zero": {
@@ -401,6 +473,18 @@
         "mean_recovery_time": 11.39,
         "unresolved_fires": 0
       },
+      "GreedyRC": {
+        "fire_loss": 2101886.7905107257,
+        "makespan": 120.3,
+        "success_rate": 1.0,
+        "failures_injected": 6,
+        "recovery_success": 0,
+        "cooldown_defers": 0,
+        "accelerated_fallbacks": 0,
+        "oscillation_events": 0,
+        "mean_recovery_time": 12.771666666666667,
+        "unresolved_fires": 0
+      },
       "C-CNP-zero": {
         "fire_loss": 5035771.990301378,
         "makespan": 206.9,
@@ -463,6 +547,18 @@
         "mean_recovery_time": 17.1359126984127,
         "unresolved_fires": 0
       },
+      "GreedyRC": {
+        "fire_loss": 3120158.574797315,
+        "makespan": 150.6,
+        "success_rate": 1.0,
+        "failures_injected": 10,
+        "recovery_success": 0,
+        "cooldown_defers": 0,
+        "accelerated_fallbacks": 0,
+        "oscillation_events": 0,
+        "mean_recovery_time": 17.056944444444444,
+        "unresolved_fires": 0
+      },
       "C-CNP-zero": {
         "fire_loss": 13260773.655143019,
         "makespan": 463.4,
@@ -523,6 +619,18 @@
         "accelerated_fallbacks": 17.7,
         "oscillation_events": 0,
         "mean_recovery_time": 56.705188145188146,
+        "unresolved_fires": 0
+      },
+      "GreedyRC": {
+        "fire_loss": 14687977.943717223,
+        "makespan": 325.2,
+        "success_rate": 1.0,
+        "failures_injected": 18.4,
+        "recovery_success": 0,
+        "cooldown_defers": 0,
+        "accelerated_fallbacks": 0,
+        "oscillation_events": 0,
+        "mean_recovery_time": 78.38384615384615,
         "unresolved_fires": 0
       },
       "C-CNP-zero": {
