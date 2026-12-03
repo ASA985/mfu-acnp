@@ -1,0 +1,13 @@
+**/__pycache__/
+output/
+.*
+.pip_packages/
+.venv/
+*.aux
+*.log
+*.out
+texput.log
+*Zone.Identifier
+~$*
+
+TSP_template*
