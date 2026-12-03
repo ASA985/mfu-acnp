@@ -44,6 +44,7 @@ CONDITIONS = {
     'loss20': dict(loss_rate=0.20, latency=0.0, bandwidth=None),
     'latency2': dict(loss_rate=0.0, latency=2.0, bandwidth=None),
     'bw20': dict(loss_rate=0.0, latency=0.0, bandwidth=20),
+    'disconnect': dict(loss_rate=0.0, latency=0.0, bandwidth=None, disconnect_window=(0, 500), disconnect_fraction=0.3),
 }
 
 
@@ -56,6 +57,8 @@ def run_once(alg, scenario, condition, seed):
         loss_rate=spec['loss_rate'],
         latency=spec['latency'],
         bandwidth=spec['bandwidth'],
+        disconnect_window=spec.get('disconnect_window'),
+        disconnect_fraction=spec.get('disconnect_fraction', 0.0),
         rng=random.Random(seed * 1000 + 7),
     )
 

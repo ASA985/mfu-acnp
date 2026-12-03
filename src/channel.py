@@ -14,11 +14,18 @@ from .fire import Fire
 class ChannelAwareScheduler:
     def __init__(self, scheduler, loss_rate: float = 0.0,
                  latency: float = 0.0, bandwidth: int = None,
+                 disconnect_window=None, disconnect_fraction: float = 0.0,
                  rng: random.Random = None):
         self.scheduler = scheduler
         self.loss_rate = loss_rate
         self.latency = latency
         self.bandwidth = bandwidth
+        # 间歇连接：在 disconnect_window 时间窗内，disconnect_fraction 比例的
+        # UAV 暂时离线，其新合同被丢弃（近似链路中断/节点失联）。
+        self.disconnect_window = disconnect_window
+        self.disconnect_fraction = disconnect_fraction
+        self._offline_ids = set()
+        self._offline_initialized = False
         self.rng = rng or random.Random()
         self._history_len = 0
         self.dropped_contracts = 0
@@ -47,6 +54,26 @@ class ChannelAwareScheduler:
 
         new_assignments = self.scheduler.assignment_history[self._history_len:]
         self._history_len = len(self.scheduler.assignment_history)
+
+        # 间歇连接：时间窗内部分 UAV 离线，其新合同视为不可达而丢弃。
+        if self.disconnect_window is not None and self.disconnect_fraction > 0:
+            start, end = self.disconnect_window
+            now = self.scheduler.env.current_time
+            if start <= now <= end:
+                if not self._offline_initialized:
+                    ids = [u.id for u in self.scheduler.env.uavs.values()]
+                    k = int(round(len(ids) * self.disconnect_fraction))
+                    self._offline_ids = set(self.rng.sample(ids, k))
+                    self._offline_initialized = True
+                if self._offline_ids:
+                    kept = []
+                    for fire_id, uav_id in new_assignments:
+                        if uav_id in self._offline_ids:
+                            self.dropped_contracts += 1
+                            self._cancel(fire_id, uav_id)
+                        else:
+                            kept.append((fire_id, uav_id))
+                    new_assignments = kept
 
         # 带宽限制：单步最多交付 B 个合同，超出部分丢弃并在后续重试。
         if self.bandwidth is not None and len(new_assignments) > self.bandwidth:
