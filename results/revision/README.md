@@ -27,3 +27,5 @@ python experiments/revision_p1_energy.py
 python experiments/revision_p1_perception.py
 python experiments/revision_stats.py
 ```
+
+Zenodo DOI：10.5281/zenodo.24779393；GitHub：https://github.com/ASA985/mfu-acnp

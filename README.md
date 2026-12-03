@@ -1,5 +1,7 @@
 # MFU-ACNP: Multi-Factor Utility Adaptive Contract Net Protocol
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24779393.svg)](https://doi.org/10.5281/zenodo.24779393)
+
 异构无人机（UAV）森林火灾调度的仿真与实验代码。该分支为**纯代码分支**，
 不包含论文、投稿材料、模板与生成的图表。
 
