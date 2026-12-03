@@ -123,12 +123,18 @@ def fig_comm_scaling(data):
     for alg, (color, marker, ls) in styles.items():
         vals = [data[str(n)][alg]['communication'] for n in ns]
         ax.plot(ns, vals, marker=marker, color=color, linestyle=ls, label=alg)
+    # event-driven mode (only computed for N=100/200)
+    event_ns = [100, 200]
+    for alg, color, marker in [('MFU-K10', '#1f4e79', 'o'), ('MFU-K20', '#2e75b6', 's')]:
+        vals = [data['event_driven_mode'][str(n)][alg]['communication'] for n in event_ns]
+        ax.plot(event_ns, vals, marker=marker, color=color, linestyle='--',
+                markerfacecolor='white', label=alg + ' (event)')
     ax.set_xlabel('Number of UAVs N')
     ax.set_ylabel('Cumulative communication messages')
     ax.set_xticks(ns)
     ax.grid(alpha=0.3)
     ax.legend(frameon=False, fontsize=8)
-    ax.set_title('Communication scaling (quality mode)')
+    ax.set_title('Communication scaling (solid: quality; dashed: event-driven)')
     fig.tight_layout()
     save(fig, 'fig_revision_comm_scaling')
 
@@ -138,7 +144,7 @@ def fig_channel_robustness(data):
         return
     conditions = [('ideal', 0.0), ('loss5', 5.0), ('loss10', 10.0), ('loss20', 20.0)]
     fig, axes = plt.subplots(1, 2, figsize=(11, 3.8))
-    for alg in ['MFU-soft', 'C-CNP-zero', 'Zhang', 'CBBA']:
+    for alg in ['MFU-soft', 'GreedyRC', 'C-CNP-zero', 'Zhang', 'CBBA']:
         losses = [data['stock'][c]['summary'][alg]['fire_loss'] if 'summary' in data['stock'][c]
                   else data['stock'][c][alg]['fire_loss'] for c, _ in conditions]
         success = [data['stock'][c]['summary'][alg]['success_rate'] * 100 if 'summary' in data['stock'][c]
@@ -187,7 +193,7 @@ def fig_cascading(data):
     counts = [3, 5, 10]
     fig, axes = plt.subplots(1, 2, figsize=(11, 3.8))
     for ax, scenario in zip(axes, ['stock', 'scarce_heavy']):
-        for alg in ['MFU', 'MFU-noCooldown', 'C-CNP-zero', 'Zhang', 'CBBA']:
+        for alg in ['MFU', 'MFU-noCooldown', 'GreedyRC', 'C-CNP-zero', 'Zhang', 'CBBA']:
             vals = [data[scenario][str(c)][alg]['success_rate'] * 100 for c in counts]
             ax.plot(counts, vals, marker='o', label=alg)
         ax.set_xticks(counts)
