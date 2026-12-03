@@ -1,0 +1,248 @@
+{
+  "30": {
+    "MFU-K10": {
+      "communication": 1013.8,
+      "runtime_s": 0.004076562598675082,
+      "makespan": 163.8,
+      "fire_loss": 3314455.289973559,
+      "success_rate": 1.0
+    },
+    "MFU-K20": {
+      "communication": 916.6,
+      "runtime_s": 0.002531662598994444,
+      "makespan": 93.2,
+      "fire_loss": 2642880.165519312,
+      "success_rate": 1.0
+    },
+    "MFU-K50": {
+      "communication": 1045.4,
+      "runtime_s": 0.0033502943995699754,
+      "makespan": 90.4,
+      "fire_loss": 2784031.110518983,
+      "success_rate": 1.0
+    },
+    "MFU-strict": {
+      "communication": 615,
+      "runtime_s": 0.0021496379995369352,
+      "makespan": 96.2,
+      "fire_loss": 2981281.204780857,
+      "success_rate": 1.0
+    },
+    "C-CNP": {
+      "communication": 380.4,
+      "runtime_s": 0.0018095972018272732,
+      "makespan": 500,
+      "fire_loss": 68791739.28997356,
+      "success_rate": 0.6666666666666666
+    },
+    "C-CNP-zero": {
+      "communication": 380.4,
+      "runtime_s": 0.0004260954010533169,
+      "makespan": 83.8,
+      "fire_loss": 2968375.8001383194,
+      "success_rate": 1.0
+    },
+    "Greedy": {
+      "communication": 329.6,
+      "runtime_s": 0.009976175400151988,
+      "makespan": 500,
+      "fire_loss": 67343603.29990482,
+      "success_rate": 0.5166666666666666
+    },
+    "CBBA": {
+      "communication": 751.8,
+      "runtime_s": 0.0014212681993740262,
+      "makespan": 96.2,
+      "fire_loss": 2990802.1912765787,
+      "success_rate": 1.0
+    },
+    "Zhang": {
+      "communication": 1181.4,
+      "runtime_s": 0.0011220727996260394,
+      "makespan": 94.6,
+      "fire_loss": 2981749.3896797923,
+      "success_rate": 1.0
+    }
+  },
+  "100": {
+    "MFU-K10": {
+      "communication": 2808.2,
+      "runtime_s": 0.018266019800284992,
+      "makespan": 119.8,
+      "fire_loss": 2909325.289973559,
+      "success_rate": 1.0
+    },
+    "MFU-K20": {
+      "communication": 3077.6,
+      "runtime_s": 0.011542310600998463,
+      "makespan": 74.4,
+      "fire_loss": 2073379.4976494631,
+      "success_rate": 1.0
+    },
+    "MFU-K50": {
+      "communication": 4230.6,
+      "runtime_s": 0.01074521580048895,
+      "makespan": 67.4,
+      "fire_loss": 1791347.225877134,
+      "success_rate": 1.0
+    },
+    "MFU-strict": {
+      "communication": 3227.8,
+      "runtime_s": 0.009876142398752563,
+      "makespan": 91.4,
+      "fire_loss": 2691134.7598888744,
+      "success_rate": 1.0
+    },
+    "C-CNP": {
+      "communication": 1223.4,
+      "runtime_s": 0.00412002840457717,
+      "makespan": 500,
+      "fire_loss": 96698364.28997356,
+      "success_rate": 0.25
+    },
+    "C-CNP-zero": {
+      "communication": 1223.4,
+      "runtime_s": 0.0011545931994987769,
+      "makespan": 89.4,
+      "fire_loss": 3253973.8001383194,
+      "success_rate": 1.0
+    },
+    "Greedy": {
+      "communication": 974,
+      "runtime_s": 0.04073246240277513,
+      "makespan": 500,
+      "fire_loss": 65382103.25448485,
+      "success_rate": 0.5166666666666666
+    },
+    "CBBA": {
+      "communication": 5972,
+      "runtime_s": 0.01108711499855417,
+      "makespan": 87.4,
+      "fire_loss": 2585150.7598888744,
+      "success_rate": 1.0
+    },
+    "Zhang": {
+      "communication": 10745.6,
+      "runtime_s": 0.010697720201278571,
+      "makespan": 74.8,
+      "fire_loss": 1968093.2960113583,
+      "success_rate": 1.0
+    }
+  },
+  "200": {
+    "MFU-K10": {
+      "communication": 3791.6,
+      "runtime_s": 0.04248410699492524,
+      "makespan": 108,
+      "fire_loss": 2712077.6718833186,
+      "success_rate": 1.0
+    },
+    "MFU-K20": {
+      "communication": 5679.8,
+      "runtime_s": 0.03223222139768041,
+      "makespan": 71.8,
+      "fire_loss": 1974943.7123647719,
+      "success_rate": 1.0
+    },
+    "MFU-K50": {
+      "communication": 8595.6,
+      "runtime_s": 0.028774869601329557,
+      "makespan": 66.4,
+      "fire_loss": 1721174.1663627753,
+      "success_rate": 1.0
+    },
+    "MFU-strict": {
+      "communication": 6825,
+      "runtime_s": 0.02734190199898876,
+      "makespan": 90.4,
+      "fire_loss": 2659116.607867852,
+      "success_rate": 1.0
+    },
+    "C-CNP": {
+      "communication": 2423.4,
+      "runtime_s": 0.00768898160495155,
+      "makespan": 500,
+      "fire_loss": 101836980.28997356,
+      "success_rate": 0.08333333333333333
+    },
+    "C-CNP-zero": {
+      "communication": 2423.4,
+      "runtime_s": 0.002222586999596388,
+      "makespan": 89.4,
+      "fire_loss": 3253973.8001383194,
+      "success_rate": 1.0
+    },
+    "Greedy": {
+      "communication": 2028,
+      "runtime_s": 0.076457896800639,
+      "makespan": 500,
+      "fire_loss": 65636510.37000472,
+      "success_rate": 0.5166666666666666
+    },
+    "CBBA": {
+      "communication": 21871.2,
+      "runtime_s": 0.03955875759893388,
+      "makespan": 85.6,
+      "fire_loss": 2482296.7598888744,
+      "success_rate": 1.0
+    },
+    "Zhang": {
+      "communication": 41136.6,
+      "runtime_s": 0.04165708880082093,
+      "makespan": 72.6,
+      "fire_loss": 1864793.6113342838,
+      "success_rate": 1.0
+    }
+  },
+  "communication_saving_vs_CCNP": {
+    "30": {
+      "MFU-K10": -1.6650893796004205,
+      "MFU-K20": -1.4095688748685595,
+      "MFU-K50": -1.7481598317560465
+    },
+    "100": {
+      "MFU-K10": -1.2954062448912862,
+      "MFU-K20": -1.5156122282164457,
+      "MFU-K50": -2.4580676802354096
+    },
+    "200": {
+      "MFU-K10": -0.5645786910951556,
+      "MFU-K20": -1.343731946851531,
+      "MFU-K50": -2.546917553849963
+    }
+  },
+  "event_driven_mode": {
+    "100": {
+      "MFU-K10": {
+        "communication": 431.2,
+        "runtime_s": 0.06705923839817843,
+        "makespan": 393,
+        "fire_loss": 8388848.289973559,
+        "success_rate": 1.0
+      },
+      "MFU-K20": {
+        "communication": 623.6,
+        "runtime_s": 0.022468850802579255,
+        "makespan": 93.6,
+        "fire_loss": 3048971.165519312,
+        "success_rate": 1.0
+      }
+    },
+    "200": {
+      "MFU-K10": {
+        "communication": 386,
+        "runtime_s": 0.09380918980041315,
+        "makespan": 313.6,
+        "fire_loss": 7195827.289973559,
+        "success_rate": 1.0
+      },
+      "MFU-K20": {
+        "communication": 602,
+        "runtime_s": 0.04333047459949739,
+        "makespan": 92,
+        "fire_loss": 2851325.516130571,
+        "success_rate": 1.0
+      }
+    }
+  }
+}

@@ -1,0 +1,1042 @@
+{
+  "stock": {
+    "summary": {
+      "MFU-soft": {
+        "fire_loss": 2809233.397942007,
+        "high_risk_loss": 1990484.707565691,
+        "makespan": 92.8,
+        "success_rate": 1.0,
+        "wasted_suppressant": 16.8,
+        "communication": 897.2,
+        "runtime_s": 0.0024998238994157875
+      },
+      "MFU-strict": {
+        "fire_loss": 3248139.9683355424,
+        "high_risk_loss": 2595732.707565691,
+        "makespan": 103,
+        "success_rate": 1.0,
+        "wasted_suppressant": 14.1,
+        "communication": 608.1,
+        "runtime_s": 0.0020538807999400887
+      },
+      "Greedy": {
+        "fire_loss": 68188818.11452499,
+        "high_risk_loss": 46929956.707565695,
+        "makespan": 500,
+        "success_rate": 0.48333333333333334,
+        "wasted_suppressant": 4.6,
+        "communication": 298.8,
+        "runtime_s": 0.011212227799660468
+      },
+      "C-CNP": {
+        "fire_loss": 69674129.84640765,
+        "high_risk_loss": 47344804.707565695,
+        "makespan": 500,
+        "success_rate": 0.6666666666666666,
+        "wasted_suppressant": 0.9,
+        "communication": 379.9,
+        "runtime_s": 0.0018968463033161242
+      },
+      "C-CNP-zero": {
+        "fire_loss": 3175596.7640489377,
+        "high_risk_loss": 2090100.707565691,
+        "makespan": 86.3,
+        "success_rate": 1.0,
+        "wasted_suppressant": 6.3,
+        "communication": 379.9,
+        "runtime_s": 0.00043548700068640755
+      },
+      "DCTA": {
+        "fire_loss": 3621350.1829488776,
+        "high_risk_loss": 2750836.707565691,
+        "makespan": 105.1,
+        "success_rate": 1.0,
+        "wasted_suppressant": 14.6,
+        "communication": 520.8,
+        "runtime_s": 0.0006647118998444057
+      },
+      "CBBA": {
+        "fire_loss": 3258932.8860911597,
+        "high_risk_loss": 2595732.707565691,
+        "makespan": 103,
+        "success_rate": 1.0,
+        "wasted_suppressant": 15.5,
+        "communication": 747,
+        "runtime_s": 0.001602521299810178
+      },
+      "Zhang": {
+        "fire_loss": 3217098.571301382,
+        "high_risk_loss": 2465764.707565691,
+        "makespan": 100.4,
+        "success_rate": 1.0,
+        "wasted_suppressant": 22.4,
+        "communication": 1172.7,
+        "runtime_s": 0.0012068337003256601
+      }
+    },
+    "comparisons": {
+      "MFU-strict": {
+        "fire_loss": {
+          "delta": -438906.5703935353,
+          "t": -5.812050512796319,
+          "p_paired_t": 0.00025558883170144747,
+          "p_wilcoxon": 0.005921537024148549
+        },
+        "high_risk_loss": {
+          "delta": -605247.9999999998,
+          "t": -7.932986641703707,
+          "p_paired_t": 2.3672048773795644e-05,
+          "p_wilcoxon": 0.005921537024148549
+        },
+        "makespan": {
+          "delta": -10.200000000000003,
+          "t": -3.572660638081428,
+          "p_paired_t": 0.005999218200611611,
+          "p_wilcoxon": 0.01436928944360294
+        },
+        "wasted_suppressant": {
+          "delta": 2.700000000000001,
+          "t": 1.232233143062373,
+          "p_paired_t": 0.24908246359241037,
+          "p_wilcoxon": 0.41330237952262117
+        }
+      },
+      "Greedy": {
+        "fire_loss": {
+          "delta": -65379584.716582984,
+          "t": -16.59767587486608,
+          "p_paired_t": 4.6700023973985655e-08,
+          "p_wilcoxon": 0.005921537024148549
+        },
+        "high_risk_loss": {
+          "delta": -44939472.00000001,
+          "t": -11.464078504454815,
+          "p_paired_t": 1.1352268802249824e-06,
+          "p_wilcoxon": 0.005921537024148549
+        },
+        "makespan": {
+          "delta": -407.2,
+          "t": -220.9796844563056,
+          "p_paired_t": 4.04922837473306e-18,
+          "p_wilcoxon": 0.005889270041817607
+        },
+        "wasted_suppressant": {
+          "delta": 12.200000000000001,
+          "t": 4.627353897431187,
+          "p_paired_t": 0.0012413253203675668,
+          "p_wilcoxon": 0.008004309762240425
+        }
+      },
+      "C-CNP": {
+        "fire_loss": {
+          "delta": -66864896.448465645,
+          "t": -30.851427780727573,
+          "p_paired_t": 1.9349589593978682e-10,
+          "p_wilcoxon": 0.005921537024148549
+        },
+        "high_risk_loss": {
+          "delta": -45354320.00000001,
+          "t": -16.940644007254953,
+          "p_paired_t": 3.905068140405926e-08,
+          "p_wilcoxon": 0.005921537024148549
+        },
+        "makespan": {
+          "delta": -407.2,
+          "t": -220.9796844563056,
+          "p_paired_t": 4.04922837473306e-18,
+          "p_wilcoxon": 0.005889270041817607
+        },
+        "wasted_suppressant": {
+          "delta": 15.9,
+          "t": 7.216512308380109,
+          "p_paired_t": 4.993293491580353e-05,
+          "p_wilcoxon": 0.005857099085284201
+        }
+      },
+      "C-CNP-zero": {
+        "fire_loss": {
+          "delta": -366363.36610693065,
+          "t": -5.236034525822779,
+          "p_paired_t": 0.0005375908877516422,
+          "p_wilcoxon": 0.008045237486561607
+        },
+        "high_risk_loss": {
+          "delta": -99616.0,
+          "t": -1.6192125577338052,
+          "p_paired_t": 0.13985422360724545,
+          "p_wilcoxon": 0.15357639654998367
+        },
+        "makespan": {
+          "delta": 6.5,
+          "t": 3.036145882229939,
+          "p_paired_t": 0.014105629814342555,
+          "p_wilcoxon": 0.0242652761737836
+        },
+        "wasted_suppressant": {
+          "delta": 10.5,
+          "t": 5.366806544105886,
+          "p_paired_t": 0.00045225395698968607,
+          "p_wilcoxon": 0.0079634892065501
+        }
+      },
+      "DCTA": {
+        "fire_loss": {
+          "delta": -812116.7850068705,
+          "t": -8.671932160604966,
+          "p_paired_t": 1.155667557456526e-05,
+          "p_wilcoxon": 0.005921537024148549
+        },
+        "high_risk_loss": {
+          "delta": -760351.9999999998,
+          "t": -7.569252874508231,
+          "p_paired_t": 3.4348030111518426e-05,
+          "p_wilcoxon": 0.005921537024148549
+        },
+        "makespan": {
+          "delta": -12.299999999999997,
+          "t": -4.763372584657845,
+          "p_paired_t": 0.0010248222758141143,
+          "p_wilcoxon": 0.009029910762692328
+        },
+        "wasted_suppressant": {
+          "delta": 2.200000000000001,
+          "t": 1.091542982731777,
+          "p_paired_t": 0.303391718303033,
+          "p_wilcoxon": 0.32098601280631645
+        }
+      },
+      "CBBA": {
+        "fire_loss": {
+          "delta": -449699.4881491526,
+          "t": -5.949747951046945,
+          "p_paired_t": 0.00021540735449426923,
+          "p_wilcoxon": 0.005921537024148549
+        },
+        "high_risk_loss": {
+          "delta": -605247.9999999998,
+          "t": -7.932986641703707,
+          "p_paired_t": 2.3672048773795644e-05,
+          "p_wilcoxon": 0.005921537024148549
+        },
+        "makespan": {
+          "delta": -10.200000000000003,
+          "t": -3.572660638081428,
+          "p_paired_t": 0.005999218200611611,
+          "p_wilcoxon": 0.01436928944360294
+        },
+        "wasted_suppressant": {
+          "delta": 1.3000000000000007,
+          "t": 0.5813130873948553,
+          "p_paired_t": 0.5752969327272847,
+          "p_wilcoxon": 0.719349055744894
+        }
+      },
+      "Zhang": {
+        "fire_loss": {
+          "delta": -407865.173359375,
+          "t": -7.0101638263127395,
+          "p_paired_t": 6.254209506853877e-05,
+          "p_wilcoxon": 0.005921537024148549
+        },
+        "high_risk_loss": {
+          "delta": -475279.99999999977,
+          "t": -8.027971647240236,
+          "p_paired_t": 2.152586422284903e-05,
+          "p_wilcoxon": 0.005921537024148549
+        },
+        "makespan": {
+          "delta": -7.6000000000000085,
+          "t": -3.142511724593836,
+          "p_paired_t": 0.01187988559437004,
+          "p_wilcoxon": 0.02165321327013392
+        },
+        "wasted_suppressant": {
+          "delta": -5.599999999999998,
+          "t": -1.5718104959867514,
+          "p_paired_t": 0.15044371891339944,
+          "p_wilcoxon": 0.1551315687271142
+        }
+      }
+    }
+  },
+  "dispersed": {
+    "summary": {
+      "MFU-soft": {
+        "fire_loss": 585189.2529522536,
+        "high_risk_loss": 394683.9905154281,
+        "makespan": 40.4,
+        "success_rate": 1.0,
+        "wasted_suppressant": 23.7,
+        "communication": 661.3,
+        "runtime_s": 0.0015066888000546895
+      },
+      "MFU-strict": {
+        "fire_loss": 733221.8740024831,
+        "high_risk_loss": 530676.7075656912,
+        "makespan": 43.9,
+        "success_rate": 1.0,
+        "wasted_suppressant": 14.8,
+        "communication": 553.3,
+        "runtime_s": 0.0011648864001472248
+      },
+      "Greedy": {
+        "fire_loss": 22445397.584314443,
+        "high_risk_loss": 18153947.729789026,
+        "makespan": 418.6,
+        "success_rate": 0.875,
+        "wasted_suppressant": 51.4,
+        "communication": 107.4,
+        "runtime_s": 0.007385564503692876
+      },
+      "C-CNP": {
+        "fire_loss": 64132933.846407644,
+        "high_risk_loss": 44155236.707565695,
+        "makespan": 500,
+        "success_rate": 0.7416666666666667,
+        "wasted_suppressant": 24.1,
+        "communication": 378.7,
+        "runtime_s": 0.0018324595900594432
+      },
+      "C-CNP-zero": {
+        "fire_loss": 1067547.2292097937,
+        "high_risk_loss": 733108.1321896669,
+        "makespan": 57.2,
+        "success_rate": 1.0,
+        "wasted_suppressant": 9.8,
+        "communication": 378.7,
+        "runtime_s": 0.00040966369952002426
+      },
+      "DCTA": {
+        "fire_loss": 1069630.2545748411,
+        "high_risk_loss": 730996.7075656912,
+        "makespan": 51.9,
+        "success_rate": 1.0,
+        "wasted_suppressant": 14.0,
+        "communication": 494.1,
+        "runtime_s": 0.0007192792001660564
+      },
+      "CBBA": {
+        "fire_loss": 729761.804813224,
+        "high_risk_loss": 527748.7075656912,
+        "makespan": 44.1,
+        "success_rate": 1.0,
+        "wasted_suppressant": 15.5,
+        "communication": 679.9,
+        "runtime_s": 0.0014758901998902728
+      },
+      "Zhang": {
+        "fire_loss": 740001.3355865602,
+        "high_risk_loss": 526616.6071071211,
+        "makespan": 48.7,
+        "success_rate": 1.0,
+        "wasted_suppressant": 21.0,
+        "communication": 1134.1,
+        "runtime_s": 0.0012306235003961773
+      }
+    },
+    "comparisons": {
+      "MFU-strict": {
+        "fire_loss": {
+          "delta": -148032.62105022953,
+          "t": -6.497103022707168,
+          "p_paired_t": 0.00011182696004772102,
+          "p_wilcoxon": 0.005921537024148549
+        },
+        "high_risk_loss": {
+          "delta": -135992.71705026313,
+          "t": -4.6420101947472805,
+          "p_paired_t": 0.0012157952200401207,
+          "p_wilcoxon": 0.008045237486561607
+        },
+        "makespan": {
+          "delta": -3.5,
+          "t": -1.2404555361618959,
+          "p_paired_t": 0.24616993517921648,
+          "p_wilcoxon": 0.20174092228917928
+        },
+        "wasted_suppressant": {
+          "delta": 8.899999999999999,
+          "t": 3.6575342465753424,
+          "p_paired_t": 0.005255616656783542,
+          "p_wilcoxon": 0.02165321327013392
+        }
+      },
+      "Greedy": {
+        "fire_loss": {
+          "delta": -21860208.331362188,
+          "t": -3.652543246337339,
+          "p_paired_t": 0.005296543699049225,
+          "p_wilcoxon": 0.005921537024148549
+        },
+        "high_risk_loss": {
+          "delta": -17759263.739273597,
+          "t": -3.2835444969647716,
+          "p_paired_t": 0.009475488607121042,
+          "p_wilcoxon": 0.008045237486561607
+        },
+        "makespan": {
+          "delta": -378.20000000000005,
+          "t": -7.04805336407052,
+          "p_paired_t": 5.998764155953028e-05,
+          "p_wilcoxon": 0.005889270041817607
+        },
+        "wasted_suppressant": {
+          "delta": -27.7,
+          "t": -1.2407394366462392,
+          "p_paired_t": 0.24606987401953506,
+          "p_wilcoxon": 0.7211030967617673
+        }
+      },
+      "C-CNP": {
+        "fire_loss": {
+          "delta": -63547744.59345539,
+          "t": -29.287941852190578,
+          "p_paired_t": 3.076988818399647e-10,
+          "p_wilcoxon": 0.005921537024148549
+        },
+        "high_risk_loss": {
+          "delta": -43760552.71705027,
+          "t": -16.418699281371683,
+          "p_paired_t": 5.1340685655966076e-08,
+          "p_wilcoxon": 0.005921537024148549
+        },
+        "makespan": {
+          "delta": -459.6,
+          "t": -249.09034505576486,
+          "p_paired_t": 1.3784819713019986e-18,
+          "p_wilcoxon": 0.005857099085284201
+        },
+        "wasted_suppressant": {
+          "delta": -0.40000000000000213,
+          "t": -0.021366524178803928,
+          "p_paired_t": 0.9834194872197466,
+          "p_wilcoxon": 0.0831311427008039
+        }
+      },
+      "C-CNP-zero": {
+        "fire_loss": {
+          "delta": -482357.97625754017,
+          "t": -9.388120395959097,
+          "p_paired_t": 6.036695317169147e-06,
+          "p_wilcoxon": 0.005921537024148549
+        },
+        "high_risk_loss": {
+          "delta": -338424.1416742388,
+          "t": -4.782581265906573,
+          "p_paired_t": 0.00099767239202193,
+          "p_wilcoxon": 0.008045237486561607
+        },
+        "makespan": {
+          "delta": -16.800000000000004,
+          "t": -7.018981247317445,
+          "p_paired_t": 6.193719383953568e-05,
+          "p_wilcoxon": 0.005889270041817607
+        },
+        "wasted_suppressant": {
+          "delta": 13.899999999999999,
+          "t": 5.0387460634811765,
+          "p_paired_t": 0.0007009798617111868,
+          "p_wilcoxon": 0.005857099085284201
+        }
+      },
+      "DCTA": {
+        "fire_loss": {
+          "delta": -484441.00162258756,
+          "t": -17.202136925995475,
+          "p_paired_t": 3.414975886391941e-08,
+          "p_wilcoxon": 0.005921537024148549
+        },
+        "high_risk_loss": {
+          "delta": -336312.71705026313,
+          "t": -9.820714408414803,
+          "p_paired_t": 4.158894060719125e-06,
+          "p_wilcoxon": 0.005921537024148549
+        },
+        "makespan": {
+          "delta": -11.5,
+          "t": -4.075782475960515,
+          "p_paired_t": 0.0027754905275869184,
+          "p_wilcoxon": 0.005857099085284201
+        },
+        "wasted_suppressant": {
+          "delta": 9.7,
+          "t": 4.366692421283427,
+          "p_paired_t": 0.0018057681324320943,
+          "p_wilcoxon": 0.008004309762240425
+        }
+      },
+      "CBBA": {
+        "fire_loss": {
+          "delta": -144572.55186097044,
+          "t": -6.359677737361036,
+          "p_paired_t": 0.00013136570383922758,
+          "p_wilcoxon": 0.005921537024148549
+        },
+        "high_risk_loss": {
+          "delta": -133064.71705026313,
+          "t": -4.6284226436532805,
+          "p_paired_t": 0.0012394443536124153,
+          "p_wilcoxon": 0.008045237486561607
+        },
+        "makespan": {
+          "delta": -3.700000000000003,
+          "t": -1.411866413344835,
+          "p_paired_t": 0.19161599342573865,
+          "p_wilcoxon": 0.1909532812713559
+        },
+        "wasted_suppressant": {
+          "delta": 8.2,
+          "t": 3.7796982657574625,
+          "p_paired_t": 0.004351033360295862,
+          "p_wilcoxon": 0.014242591156109707
+        }
+      },
+      "Zhang": {
+        "fire_loss": {
+          "delta": -154812.08263430663,
+          "t": -1.1965715965149262,
+          "p_paired_t": 0.2620424795504238,
+          "p_wilcoxon": 0.15357639654998367
+        },
+        "high_risk_loss": {
+          "delta": -131932.61659169308,
+          "t": -1.0412127685950725,
+          "p_paired_t": 0.324938175839386,
+          "p_wilcoxon": 0.6102986559765544
+        },
+        "makespan": {
+          "delta": -8.300000000000004,
+          "t": -1.2095219303773321,
+          "p_paired_t": 0.2572740932850234,
+          "p_wilcoxon": 0.2838764745722946
+        },
+        "wasted_suppressant": {
+          "delta": 2.6999999999999993,
+          "t": 0.8785166782337324,
+          "p_paired_t": 0.40250810438283113,
+          "p_wilcoxon": 0.2395896880692705
+        }
+      }
+    }
+  },
+  "scarce_heavy": {
+    "summary": {
+      "MFU-soft": {
+        "fire_loss": 1247554.0920294237,
+        "high_risk_loss": 820854.9858216228,
+        "makespan": 56.1,
+        "success_rate": 1.0,
+        "wasted_suppressant": 11.8,
+        "communication": 609.1,
+        "runtime_s": 0.001377988500007632
+      },
+      "MFU-strict": {
+        "fire_loss": 5937284.9498885125,
+        "high_risk_loss": 5781236.14473574,
+        "makespan": 137.7,
+        "success_rate": 1.0,
+        "wasted_suppressant": 14.1,
+        "communication": 803.1,
+        "runtime_s": 0.0035238237011981253
+      },
+      "Greedy": {
+        "fire_loss": 35276755.18943356,
+        "high_risk_loss": 30695868.359746058,
+        "makespan": 433.7,
+        "success_rate": 0.8416666666666667,
+        "wasted_suppressant": 79.6,
+        "communication": 142.2,
+        "runtime_s": 0.009519845097111101
+      },
+      "C-CNP": {
+        "fire_loss": 85587431.17136888,
+        "high_risk_loss": 66618212.144735746,
+        "makespan": 500,
+        "success_rate": 0.7166666666666667,
+        "wasted_suppressant": 43.0,
+        "communication": 383.7,
+        "runtime_s": 0.0016852655988259357
+      },
+      "C-CNP-zero": {
+        "fire_loss": 1725272.4370330793,
+        "high_risk_loss": 1268395.4276854766,
+        "makespan": 61.2,
+        "success_rate": 1.0,
+        "wasted_suppressant": 6.5,
+        "communication": 383.7,
+        "runtime_s": 0.00034724009901765385
+      },
+      "DCTA": {
+        "fire_loss": 2404289.983035365,
+        "high_risk_loss": 1987028.1447357396,
+        "makespan": 79.3,
+        "success_rate": 1.0,
+        "wasted_suppressant": 12.1,
+        "communication": 441.3,
+        "runtime_s": 0.0004734812996503024
+      },
+      "CBBA": {
+        "fire_loss": 2584376.5477575352,
+        "high_risk_loss": 2401099.4276854764,
+        "makespan": 100.8,
+        "success_rate": 1.0,
+        "wasted_suppressant": 11.1,
+        "communication": 753,
+        "runtime_s": 0.0016039938998801517
+      },
+      "Zhang": {
+        "fire_loss": 1635928.923763243,
+        "high_risk_loss": 1341878.2992451685,
+        "makespan": 65,
+        "success_rate": 1.0,
+        "wasted_suppressant": 11.4,
+        "communication": 1111.9,
+        "runtime_s": 0.0011348351995366102
+      }
+    },
+    "comparisons": {
+      "MFU-strict": {
+        "fire_loss": {
+          "delta": -4689730.857859089,
+          "t": -29.77688981234528,
+          "p_paired_t": 2.6546828133271065e-10,
+          "p_wilcoxon": 0.005921537024148549
+        },
+        "high_risk_loss": {
+          "delta": -4960381.158914117,
+          "t": -30.561716615594147,
+          "p_paired_t": 2.1049047023840616e-10,
+          "p_wilcoxon": 0.005921537024148549
+        },
+        "makespan": {
+          "delta": -81.6,
+          "t": -24.0,
+          "p_paired_t": 1.8089268587034357e-09,
+          "p_wilcoxon": 0.005857099085284201
+        },
+        "wasted_suppressant": {
+          "delta": -2.299999999999999,
+          "t": -1.6829268292682926,
+          "p_paired_t": 0.12668054879261448,
+          "p_wilcoxon": 0.2008578736441775
+        }
+      },
+      "Greedy": {
+        "fire_loss": {
+          "delta": -34029201.09740414,
+          "t": -4.239023576410792,
+          "p_paired_t": 0.002177424406883411,
+          "p_wilcoxon": 0.005921537024148549
+        },
+        "high_risk_loss": {
+          "delta": -29875013.373924434,
+          "t": -3.869024121844703,
+          "p_paired_t": 0.0037944164674145794,
+          "p_wilcoxon": 0.005921537024148549
+        },
+        "makespan": {
+          "delta": -377.59999999999997,
+          "t": -8.60256955735617,
+          "p_paired_t": 1.2335166986081807e-05,
+          "p_wilcoxon": 0.005921537024148549
+        },
+        "wasted_suppressant": {
+          "delta": -67.8,
+          "t": -2.0548222169168247,
+          "p_paired_t": 0.07006490373844595,
+          "p_wilcoxon": 0.05263321233144813
+        }
+      },
+      "C-CNP": {
+        "fire_loss": {
+          "delta": -84339877.07933946,
+          "t": -39.540984655825056,
+          "p_paired_t": 2.1049672528468125e-11,
+          "p_wilcoxon": 0.005921537024148549
+        },
+        "high_risk_loss": {
+          "delta": -65797357.15891413,
+          "t": -21.580051134459357,
+          "p_paired_t": 4.6385927054065495e-09,
+          "p_wilcoxon": 0.005921537024148549
+        },
+        "makespan": {
+          "delta": -443.9,
+          "t": -288.6147809454299,
+          "p_paired_t": 3.6627878157678075e-19,
+          "p_wilcoxon": 0.005889270041817607
+        },
+        "wasted_suppressant": {
+          "delta": -31.2,
+          "t": -1.6895306859205774,
+          "p_paired_t": 0.12538176692272276,
+          "p_wilcoxon": 0.5405548641319784
+        }
+      },
+      "C-CNP-zero": {
+        "fire_loss": {
+          "delta": -477718.34500365565,
+          "t": -6.804580994668488,
+          "p_paired_t": 7.864705014099942e-05,
+          "p_wilcoxon": 0.008045237486561607
+        },
+        "high_risk_loss": {
+          "delta": -447540.44186385383,
+          "t": -5.488553465480571,
+          "p_paired_t": 0.00038586245427500384,
+          "p_wilcoxon": 0.008045237486561607
+        },
+        "makespan": {
+          "delta": -5.100000000000001,
+          "t": -1.7117692489635787,
+          "p_paired_t": 0.12109705533990864,
+          "p_wilcoxon": 0.15331664756856966
+        },
+        "wasted_suppressant": {
+          "delta": 5.300000000000001,
+          "t": 3.554459580378672,
+          "p_paired_t": 0.0061726113538966235,
+          "p_wilcoxon": 0.014978337753424942
+        }
+      },
+      "DCTA": {
+        "fire_loss": {
+          "delta": -1156735.8910059414,
+          "t": -4.818022268223671,
+          "p_paired_t": 0.000949586842659072,
+          "p_wilcoxon": 0.005921537024148549
+        },
+        "high_risk_loss": {
+          "delta": -1166173.1589141167,
+          "t": -4.627401346075749,
+          "p_paired_t": 0.0012412417470364532,
+          "p_wilcoxon": 0.005921537024148549
+        },
+        "makespan": {
+          "delta": -23.199999999999996,
+          "t": -2.280606977135867,
+          "p_paired_t": 0.04851430372879935,
+          "p_wilcoxon": 0.041226833337163704
+        },
+        "wasted_suppressant": {
+          "delta": -0.29999999999999893,
+          "t": -0.13505234292629154,
+          "p_paired_t": 0.8955426740920387,
+          "p_wilcoxon": 0.6343945488229776
+        }
+      },
+      "CBBA": {
+        "fire_loss": {
+          "delta": -1336822.4557281116,
+          "t": -6.437405828144897,
+          "p_paired_t": 0.00011989516097499674,
+          "p_wilcoxon": 0.005921537024148549
+        },
+        "high_risk_loss": {
+          "delta": -1580244.4418638535,
+          "t": -7.828636312460517,
+          "p_paired_t": 2.6304148315530695e-05,
+          "p_wilcoxon": 0.005921537024148549
+        },
+        "makespan": {
+          "delta": -44.699999999999996,
+          "t": -6.800800964058036,
+          "p_paired_t": 7.898271222784288e-05,
+          "p_wilcoxon": 0.005889270041817607
+        },
+        "wasted_suppressant": {
+          "delta": 0.7000000000000011,
+          "t": 0.33035042472810605,
+          "p_paired_t": 0.7486953778407569,
+          "p_wilcoxon": 0.8125422341993518
+        }
+      },
+      "Zhang": {
+        "fire_loss": {
+          "delta": -388374.83173381933,
+          "t": -2.4424233114944984,
+          "p_paired_t": 0.037216406590500795,
+          "p_wilcoxon": 0.014432823938841821
+        },
+        "high_risk_loss": {
+          "delta": -521023.3134235457,
+          "t": -3.166628172973442,
+          "p_paired_t": 0.01142775929264908,
+          "p_wilcoxon": 0.005921537024148549
+        },
+        "makespan": {
+          "delta": -8.899999999999999,
+          "t": -1.323648747787894,
+          "p_paired_t": 0.21825432948318468,
+          "p_wilcoxon": 0.38596207926442716
+        },
+        "wasted_suppressant": {
+          "delta": 0.40000000000000036,
+          "t": 0.22268088570756167,
+          "p_paired_t": 0.8287554138218172,
+          "p_wilcoxon": 0.766699058155792
+        }
+      }
+    }
+  },
+  "small": {
+    "summary": {
+      "MFU-soft": {
+        "fire_loss": 1168860.589985192,
+        "high_risk_loss": 784168.2190759573,
+        "makespan": 94.3,
+        "success_rate": 1.0,
+        "wasted_suppressant": 9.3,
+        "communication": 84,
+        "runtime_s": 0.00021395809990281122
+      },
+      "MFU-strict": {
+        "fire_loss": 1099160.0300795045,
+        "high_risk_loss": 789891.0595606577,
+        "makespan": 79.3,
+        "success_rate": 1.0,
+        "wasted_suppressant": 9.4,
+        "communication": 41.7,
+        "runtime_s": 0.0001596830999915255
+      },
+      "Greedy": {
+        "fire_loss": 20652472.131070312,
+        "high_risk_loss": 14822773.588417057,
+        "makespan": 415.2,
+        "success_rate": 0.75,
+        "wasted_suppressant": 53.6,
+        "communication": 28.4,
+        "runtime_s": 0.0016861732000506891
+      },
+      "C-CNP-zero": {
+        "fire_loss": 20721342.664871812,
+        "high_risk_loss": 15807971.059560658,
+        "makespan": 456.5,
+        "success_rate": 0.7,
+        "wasted_suppressant": 24.1,
+        "communication": 42,
+        "runtime_s": 0.0005568742000832572
+      },
+      "DCTA": {
+        "fire_loss": 1380078.977533031,
+        "high_risk_loss": 997379.0595606576,
+        "makespan": 80.6,
+        "success_rate": 1.0,
+        "wasted_suppressant": 9.6,
+        "communication": 28.4,
+        "runtime_s": 4.789420017914381e-05
+      },
+      "CBBA": {
+        "fire_loss": 1106369.1891432921,
+        "high_risk_loss": 807363.0595606577,
+        "makespan": 75.5,
+        "success_rate": 1.0,
+        "wasted_suppressant": 9.6,
+        "communication": 44.3,
+        "runtime_s": 9.625429993320722e-05
+      },
+      "Zhang": {
+        "fire_loss": 2488147.629310286,
+        "high_risk_loss": 1970323.0595606575,
+        "makespan": 133,
+        "success_rate": 1.0,
+        "wasted_suppressant": 11.1,
+        "communication": 79,
+        "runtime_s": 0.0001172708996818983
+      },
+      "Optimal": {
+        "fire_loss": 1055343.9304698925,
+        "high_risk_loss": 763299.0595606577,
+        "makespan": 69.7,
+        "success_rate": 1.0,
+        "wasted_suppressant": 9.6,
+        "communication": 43.8,
+        "runtime_s": 8.290729992950218e-05
+      }
+    },
+    "comparisons": {
+      "MFU-strict": {
+        "fire_loss": {
+          "delta": 69700.55990568758,
+          "t": 0.9999999999999998,
+          "p_paired_t": 0.34343639613791765,
+          "p_wilcoxon": 1.0
+        },
+        "high_risk_loss": {
+          "delta": -5722.8404847003985,
+          "t": -1.0,
+          "p_paired_t": 0.34343639613791765,
+          "p_wilcoxon": 1.0
+        },
+        "makespan": {
+          "delta": 15.0,
+          "t": 1.0,
+          "p_paired_t": 0.34343639613791765,
+          "p_wilcoxon": 1.0
+        },
+        "wasted_suppressant": {
+          "delta": -0.09999999999999964,
+          "t": -1.0,
+          "p_paired_t": 0.34343639613791765,
+          "p_wilcoxon": 1.0
+        }
+      },
+      "Greedy": {
+        "fire_loss": {
+          "delta": -19483611.54108512,
+          "t": -3.953905071632713,
+          "p_paired_t": 0.0033349184779209885,
+          "p_wilcoxon": 0.005921537024148549
+        },
+        "high_risk_loss": {
+          "delta": -14038605.3693411,
+          "t": -3.186654221661672,
+          "p_paired_t": 0.011065866509148736,
+          "p_wilcoxon": 0.009151688852650164
+        },
+        "makespan": {
+          "delta": -320.9,
+          "t": -6.99113792227886,
+          "p_paired_t": 6.38694523901296e-05,
+          "p_wilcoxon": 0.005889270041817607
+        },
+        "wasted_suppressant": {
+          "delta": -44.3,
+          "t": -2.5443108189025354,
+          "p_paired_t": 0.03148728707590954,
+          "p_wilcoxon": 0.04671047872793377
+        }
+      },
+      "C-CNP-zero": {
+        "fire_loss": {
+          "delta": -19552482.07488662,
+          "t": -4.606056904799706,
+          "p_paired_t": 0.0012794527706993088,
+          "p_wilcoxon": 0.008045237486561607
+        },
+        "high_risk_loss": {
+          "delta": -15023802.840484701,
+          "t": -3.234323722347543,
+          "p_paired_t": 0.01025140950041427,
+          "p_wilcoxon": 0.05278700063222441
+        },
+        "makespan": {
+          "delta": -362.2,
+          "t": -6.185620619402813,
+          "p_paired_t": 0.000161634171582853,
+          "p_wilcoxon": 0.008004309762240425
+        },
+        "wasted_suppressant": {
+          "delta": -14.8,
+          "t": -1.0436346302215158,
+          "p_paired_t": 0.32387518737832555,
+          "p_wilcoxon": 0.4392541254123927
+        }
+      },
+      "DCTA": {
+        "fire_loss": {
+          "delta": -211218.38754783897,
+          "t": -2.7642848571280627,
+          "p_paired_t": 0.021957751843038206,
+          "p_wilcoxon": 0.0831311427008039
+        },
+        "high_risk_loss": {
+          "delta": -213210.84048470028,
+          "t": -21.822970820660842,
+          "p_paired_t": 4.201261419440325e-09,
+          "p_wilcoxon": 0.005921537024148549
+        },
+        "makespan": {
+          "delta": 13.700000000000003,
+          "t": 0.8707294910788542,
+          "p_paired_t": 0.40652731079623583,
+          "p_wilcoxon": 0.387632500952952
+        },
+        "wasted_suppressant": {
+          "delta": -0.29999999999999893,
+          "t": -1.4055638569974547,
+          "p_paired_t": 0.1934220596033358,
+          "p_wilcoxon": 0.37109336952269767
+        }
+      },
+      "CBBA": {
+        "fire_loss": {
+          "delta": 62491.400841899915,
+          "t": 0.8212576379551588,
+          "p_paired_t": 0.4327148447490533,
+          "p_wilcoxon": 0.7998461056624733
+        },
+        "high_risk_loss": {
+          "delta": -23194.8404847004,
+          "t": -0.8683553678998814,
+          "p_paired_t": 0.4077582439446624,
+          "p_wilcoxon": 0.5838824207703652
+        },
+        "makespan": {
+          "delta": 18.799999999999997,
+          "t": 1.157362059870368,
+          "p_paired_t": 0.27691676694969536,
+          "p_wilcoxon": 0.7874064906662692
+        },
+        "wasted_suppressant": {
+          "delta": -0.29999999999999893,
+          "t": -1.4055638569974547,
+          "p_paired_t": 0.1934220596033358,
+          "p_wilcoxon": 0.37109336952269767
+        }
+      },
+      "Zhang": {
+        "fire_loss": {
+          "delta": -1319287.039325094,
+          "t": -3.7673081440983416,
+          "p_paired_t": 0.004434801490793492,
+          "p_wilcoxon": 0.014266186701446859
+        },
+        "high_risk_loss": {
+          "delta": -1186154.8404847002,
+          "t": -3.8041530508633445,
+          "p_paired_t": 0.004190559271974297,
+          "p_wilcoxon": 0.022494271222449624
+        },
+        "makespan": {
+          "delta": -38.7,
+          "t": -1.8592761865203762,
+          "p_paired_t": 0.09592391642057325,
+          "p_wilcoxon": 0.1414821214827935
+        },
+        "wasted_suppressant": {
+          "delta": -1.799999999999999,
+          "t": -2.7136021011998723,
+          "p_paired_t": 0.023856384540110395,
+          "p_wilcoxon": 0.04105611426242062
+        }
+      },
+      "Optimal": {
+        "fire_loss": {
+          "delta": 113516.6595152996,
+          "t": 1.608490146317919,
+          "p_paired_t": 0.14218915245152294,
+          "p_wilcoxon": 0.07592696298255763
+        },
+        "high_risk_loss": {
+          "delta": 20869.1595152996,
+          "t": 0.7853790554769032,
+          "p_paired_t": 0.45241005263849843,
+          "p_wilcoxon": 0.5838824207703652
+        },
+        "makespan": {
+          "delta": 24.599999999999994,
+          "t": 1.4817484808062122,
+          "p_paired_t": 0.1725488595640765,
+          "p_wilcoxon": 0.17752985241215358
+        },
+        "wasted_suppressant": {
+          "delta": -0.29999999999999893,
+          "t": -1.4055638569974547,
+          "p_paired_t": 0.1934220596033358,
+          "p_wilcoxon": 0.37109336952269767
+        }
+      }
+    }
+  }
+}

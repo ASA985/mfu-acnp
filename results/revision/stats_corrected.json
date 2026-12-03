@@ -1,0 +1,1996 @@
+{
+  "p0_baselines": {
+    "stock": {
+      "fire_loss": [
+        {
+          "label": "MFU-strict:fire_loss:paired_t",
+          "p": 0.00025558883170144747,
+          "p_holm": 0.002300299485313027,
+          "p_bh": 0.0005963739406367108
+        },
+        {
+          "label": "MFU-strict:fire_loss:wilcoxon",
+          "p": 0.005921537024148549,
+          "p_holm": 0.04145075916903984,
+          "p_bh": 0.0063770398721599755
+        },
+        {
+          "label": "Greedy:fire_loss:paired_t",
+          "p": 4.6700023973985655e-08,
+          "p_holm": 6.071003116618136e-07,
+          "p_bh": 3.269001678178996e-07
+        },
+        {
+          "label": "Greedy:fire_loss:wilcoxon",
+          "p": 0.005921537024148549,
+          "p_holm": 0.04145075916903984,
+          "p_bh": 0.0063770398721599755
+        },
+        {
+          "label": "C-CNP:fire_loss:paired_t",
+          "p": 1.9349589593978682e-10,
+          "p_holm": 2.7089425431570156e-09,
+          "p_bh": 2.7089425431570156e-09
+        },
+        {
+          "label": "C-CNP:fire_loss:wilcoxon",
+          "p": 0.005921537024148549,
+          "p_holm": 0.04145075916903984,
+          "p_bh": 0.0063770398721599755
+        },
+        {
+          "label": "C-CNP-zero:fire_loss:paired_t",
+          "p": 0.0005375908877516422,
+          "p_holm": 0.004300727102013137,
+          "p_bh": 0.0010751817755032843
+        },
+        {
+          "label": "C-CNP-zero:fire_loss:wilcoxon",
+          "p": 0.008045237486561607,
+          "p_holm": 0.04145075916903984,
+          "p_bh": 0.008045237486561607
+        },
+        {
+          "label": "DCTA:fire_loss:paired_t",
+          "p": 1.155667557456526e-05,
+          "p_holm": 0.0001386801068947831,
+          "p_bh": 5.3931152681304546e-05
+        },
+        {
+          "label": "DCTA:fire_loss:wilcoxon",
+          "p": 0.005921537024148549,
+          "p_holm": 0.04145075916903984,
+          "p_bh": 0.0063770398721599755
+        },
+        {
+          "label": "CBBA:fire_loss:paired_t",
+          "p": 0.00021540735449426923,
+          "p_holm": 0.0021540735449426924,
+          "p_bh": 0.0005963739406367108
+        },
+        {
+          "label": "CBBA:fire_loss:wilcoxon",
+          "p": 0.005921537024148549,
+          "p_holm": 0.04145075916903984,
+          "p_bh": 0.0063770398721599755
+        },
+        {
+          "label": "Zhang:fire_loss:paired_t",
+          "p": 6.254209506853877e-05,
+          "p_holm": 0.0006879630457539265,
+          "p_bh": 0.0002188973327398857
+        },
+        {
+          "label": "Zhang:fire_loss:wilcoxon",
+          "p": 0.005921537024148549,
+          "p_holm": 0.04145075916903984,
+          "p_bh": 0.0063770398721599755
+        }
+      ],
+      "high_risk_loss": [
+        {
+          "label": "MFU-strict:high_risk_loss:paired_t",
+          "p": 2.3672048773795644e-05,
+          "p_holm": 0.0002603925365117521,
+          "p_bh": 6.62817365666278e-05
+        },
+        {
+          "label": "MFU-strict:high_risk_loss:wilcoxon",
+          "p": 0.005921537024148549,
+          "p_holm": 0.04737229619318839,
+          "p_bh": 0.006908459861506641
+        },
+        {
+          "label": "Greedy:high_risk_loss:paired_t",
+          "p": 1.1352268802249824e-06,
+          "p_holm": 1.475794944292477e-05,
+          "p_bh": 7.946588161574877e-06
+        },
+        {
+          "label": "Greedy:high_risk_loss:wilcoxon",
+          "p": 0.005921537024148549,
+          "p_holm": 0.04737229619318839,
+          "p_bh": 0.006908459861506641
+        },
+        {
+          "label": "C-CNP:high_risk_loss:paired_t",
+          "p": 3.905068140405926e-08,
+          "p_holm": 5.467095396568296e-07,
+          "p_bh": 5.467095396568296e-07
+        },
+        {
+          "label": "C-CNP:high_risk_loss:wilcoxon",
+          "p": 0.005921537024148549,
+          "p_holm": 0.04737229619318839,
+          "p_bh": 0.006908459861506641
+        },
+        {
+          "label": "C-CNP-zero:high_risk_loss:paired_t",
+          "p": 0.13985422360724545,
+          "p_holm": 0.2797084472144909,
+          "p_bh": 0.15061224080780278
+        },
+        {
+          "label": "C-CNP-zero:high_risk_loss:wilcoxon",
+          "p": 0.15357639654998367,
+          "p_holm": 0.2797084472144909,
+          "p_bh": 0.15357639654998367
+        },
+        {
+          "label": "DCTA:high_risk_loss:paired_t",
+          "p": 3.4348030111518426e-05,
+          "p_holm": 0.00030913227100366585,
+          "p_bh": 8.0145403593543e-05
+        },
+        {
+          "label": "DCTA:high_risk_loss:wilcoxon",
+          "p": 0.005921537024148549,
+          "p_holm": 0.04737229619318839,
+          "p_bh": 0.006908459861506641
+        },
+        {
+          "label": "CBBA:high_risk_loss:paired_t",
+          "p": 2.3672048773795644e-05,
+          "p_holm": 0.0002603925365117521,
+          "p_bh": 6.62817365666278e-05
+        },
+        {
+          "label": "CBBA:high_risk_loss:wilcoxon",
+          "p": 0.005921537024148549,
+          "p_holm": 0.04737229619318839,
+          "p_bh": 0.006908459861506641
+        },
+        {
+          "label": "Zhang:high_risk_loss:paired_t",
+          "p": 2.152586422284903e-05,
+          "p_holm": 0.0002583103706741884,
+          "p_bh": 6.62817365666278e-05
+        },
+        {
+          "label": "Zhang:high_risk_loss:wilcoxon",
+          "p": 0.005921537024148549,
+          "p_holm": 0.04737229619318839,
+          "p_bh": 0.006908459861506641
+        }
+      ],
+      "makespan": [
+        {
+          "label": "MFU-strict:makespan:paired_t",
+          "p": 0.005999218200611611,
+          "p_holm": 0.06478197045999368,
+          "p_bh": 0.011998436401223223
+        },
+        {
+          "label": "MFU-strict:makespan:wilcoxon",
+          "p": 0.01436928944360294,
+          "p_holm": 0.07127931356622025,
+          "p_bh": 0.016764171017536765
+        },
+        {
+          "label": "Greedy:makespan:paired_t",
+          "p": 4.04922837473306e-18,
+          "p_holm": 5.668919724626284e-17,
+          "p_bh": 2.834459862313142e-17
+        },
+        {
+          "label": "Greedy:makespan:wilcoxon",
+          "p": 0.005889270041817607,
+          "p_holm": 0.06478197045999368,
+          "p_bh": 0.011998436401223223
+        },
+        {
+          "label": "C-CNP:makespan:paired_t",
+          "p": 4.04922837473306e-18,
+          "p_holm": 5.668919724626284e-17,
+          "p_bh": 2.834459862313142e-17
+        },
+        {
+          "label": "C-CNP:makespan:wilcoxon",
+          "p": 0.005889270041817607,
+          "p_holm": 0.06478197045999368,
+          "p_bh": 0.011998436401223223
+        },
+        {
+          "label": "C-CNP-zero:makespan:paired_t",
+          "p": 0.014105629814342555,
+          "p_holm": 0.07127931356622025,
+          "p_bh": 0.016764171017536765
+        },
+        {
+          "label": "C-CNP-zero:makespan:wilcoxon",
+          "p": 0.0242652761737836,
+          "p_holm": 0.07127931356622025,
+          "p_bh": 0.0242652761737836
+        },
+        {
+          "label": "DCTA:makespan:paired_t",
+          "p": 0.0010248222758141143,
+          "p_holm": 0.01229786730976937,
+          "p_bh": 0.004782503953799201
+        },
+        {
+          "label": "DCTA:makespan:wilcoxon",
+          "p": 0.009029910762692328,
+          "p_holm": 0.06478197045999368,
+          "p_bh": 0.015802343834711574
+        },
+        {
+          "label": "CBBA:makespan:paired_t",
+          "p": 0.005999218200611611,
+          "p_holm": 0.06478197045999368,
+          "p_bh": 0.011998436401223223
+        },
+        {
+          "label": "CBBA:makespan:wilcoxon",
+          "p": 0.01436928944360294,
+          "p_holm": 0.07127931356622025,
+          "p_bh": 0.016764171017536765
+        },
+        {
+          "label": "Zhang:makespan:paired_t",
+          "p": 0.01187988559437004,
+          "p_holm": 0.07127931356622025,
+          "p_bh": 0.016764171017536765
+        },
+        {
+          "label": "Zhang:makespan:wilcoxon",
+          "p": 0.02165321327013392,
+          "p_holm": 0.07127931356622025,
+          "p_bh": 0.02331884506014422
+        }
+      ],
+      "wasted_suppressant": [
+        {
+          "label": "MFU-strict:wasted_suppressant:paired_t",
+          "p": 0.24908246359241037,
+          "p_holm": 1.0,
+          "p_bh": 0.38746161003263835
+        },
+        {
+          "label": "MFU-strict:wasted_suppressant:wilcoxon",
+          "p": 0.41330237952262117,
+          "p_holm": 1.0,
+          "p_bh": 0.48218610944305806
+        },
+        {
+          "label": "Greedy:wasted_suppressant:paired_t",
+          "p": 0.0012413253203675668,
+          "p_holm": 0.014895903844410802,
+          "p_bh": 0.005792851495048645
+        },
+        {
+          "label": "Greedy:wasted_suppressant:wilcoxon",
+          "p": 0.008004309762240425,
+          "p_holm": 0.079634892065501,
+          "p_bh": 0.018676722778560993
+        },
+        {
+          "label": "C-CNP:wasted_suppressant:paired_t",
+          "p": 4.993293491580353e-05,
+          "p_holm": 0.0006990610888212494,
+          "p_bh": 0.0006990610888212494
+        },
+        {
+          "label": "C-CNP:wasted_suppressant:wilcoxon",
+          "p": 0.005857099085284201,
+          "p_holm": 0.06442808993812621,
+          "p_bh": 0.018676722778560993
+        },
+        {
+          "label": "C-CNP-zero:wasted_suppressant:paired_t",
+          "p": 0.00045225395698968607,
+          "p_holm": 0.005879301440865919,
+          "p_bh": 0.0031657776989278026
+        },
+        {
+          "label": "C-CNP-zero:wasted_suppressant:wilcoxon",
+          "p": 0.0079634892065501,
+          "p_holm": 0.079634892065501,
+          "p_bh": 0.018676722778560993
+        },
+        {
+          "label": "DCTA:wasted_suppressant:paired_t",
+          "p": 0.303391718303033,
+          "p_holm": 1.0,
+          "p_bh": 0.40852765266258456
+        },
+        {
+          "label": "DCTA:wasted_suppressant:wilcoxon",
+          "p": 0.32098601280631645,
+          "p_holm": 1.0,
+          "p_bh": 0.40852765266258456
+        },
+        {
+          "label": "CBBA:wasted_suppressant:paired_t",
+          "p": 0.5752969327272847,
+          "p_holm": 1.0,
+          "p_bh": 0.6195505429370758
+        },
+        {
+          "label": "CBBA:wasted_suppressant:wilcoxon",
+          "p": 0.719349055744894,
+          "p_holm": 1.0,
+          "p_bh": 0.719349055744894
+        },
+        {
+          "label": "Zhang:wasted_suppressant:paired_t",
+          "p": 0.15044371891339944,
+          "p_holm": 1.0,
+          "p_bh": 0.27148024527244985
+        },
+        {
+          "label": "Zhang:wasted_suppressant:wilcoxon",
+          "p": 0.1551315687271142,
+          "p_holm": 1.0,
+          "p_bh": 0.27148024527244985
+        }
+      ]
+    },
+    "dispersed": {
+      "fire_loss": [
+        {
+          "label": "MFU-strict:fire_loss:paired_t",
+          "p": 0.00011182696004772102,
+          "p_holm": 0.0012300965605249311,
+          "p_bh": 0.0003678239707498372
+        },
+        {
+          "label": "MFU-strict:fire_loss:wilcoxon",
+          "p": 0.005921537024148549,
+          "p_holm": 0.04766889329144302,
+          "p_bh": 0.006908459861506641
+        },
+        {
+          "label": "Greedy:fire_loss:paired_t",
+          "p": 0.005296543699049225,
+          "p_holm": 0.04766889329144302,
+          "p_bh": 0.006908459861506641
+        },
+        {
+          "label": "Greedy:fire_loss:wilcoxon",
+          "p": 0.005921537024148549,
+          "p_holm": 0.04766889329144302,
+          "p_bh": 0.006908459861506641
+        },
+        {
+          "label": "C-CNP:fire_loss:paired_t",
+          "p": 3.076988818399647e-10,
+          "p_holm": 4.307784345759506e-09,
+          "p_bh": 4.307784345759506e-09
+        },
+        {
+          "label": "C-CNP:fire_loss:wilcoxon",
+          "p": 0.005921537024148549,
+          "p_holm": 0.04766889329144302,
+          "p_bh": 0.006908459861506641
+        },
+        {
+          "label": "C-CNP-zero:fire_loss:paired_t",
+          "p": 6.036695317169147e-06,
+          "p_holm": 7.244034380602977e-05,
+          "p_bh": 2.8171244813456022e-05
+        },
+        {
+          "label": "C-CNP-zero:fire_loss:wilcoxon",
+          "p": 0.005921537024148549,
+          "p_holm": 0.04766889329144302,
+          "p_bh": 0.006908459861506641
+        },
+        {
+          "label": "DCTA:fire_loss:paired_t",
+          "p": 3.414975886391941e-08,
+          "p_holm": 4.4394686523095233e-07,
+          "p_bh": 2.390483120474359e-07
+        },
+        {
+          "label": "DCTA:fire_loss:wilcoxon",
+          "p": 0.005921537024148549,
+          "p_holm": 0.04766889329144302,
+          "p_bh": 0.006908459861506641
+        },
+        {
+          "label": "CBBA:fire_loss:paired_t",
+          "p": 0.00013136570383922758,
+          "p_holm": 0.0013136570383922759,
+          "p_bh": 0.0003678239707498372
+        },
+        {
+          "label": "CBBA:fire_loss:wilcoxon",
+          "p": 0.005921537024148549,
+          "p_holm": 0.04766889329144302,
+          "p_bh": 0.006908459861506641
+        },
+        {
+          "label": "Zhang:fire_loss:paired_t",
+          "p": 0.2620424795504238,
+          "p_holm": 0.30715279309996735,
+          "p_bh": 0.2620424795504238
+        },
+        {
+          "label": "Zhang:fire_loss:wilcoxon",
+          "p": 0.15357639654998367,
+          "p_holm": 0.30715279309996735,
+          "p_bh": 0.16538996551536703
+        }
+      ],
+      "high_risk_loss": [
+        {
+          "label": "MFU-strict:high_risk_loss:paired_t",
+          "p": 0.0012157952200401207,
+          "p_holm": 0.013373747420441328,
+          "p_bh": 0.0034704441901147625
+        },
+        {
+          "label": "MFU-strict:high_risk_loss:wilcoxon",
+          "p": 0.008045237486561607,
+          "p_holm": 0.05631666240593125,
+          "p_bh": 0.010239393164714772
+        },
+        {
+          "label": "Greedy:high_risk_loss:paired_t",
+          "p": 0.009475488607121042,
+          "p_holm": 0.05631666240593125,
+          "p_bh": 0.011054736708307882
+        },
+        {
+          "label": "Greedy:high_risk_loss:wilcoxon",
+          "p": 0.008045237486561607,
+          "p_holm": 0.05631666240593125,
+          "p_bh": 0.010239393164714772
+        },
+        {
+          "label": "C-CNP:high_risk_loss:paired_t",
+          "p": 5.1340685655966076e-08,
+          "p_holm": 7.187695991835251e-07,
+          "p_bh": 7.187695991835251e-07
+        },
+        {
+          "label": "C-CNP:high_risk_loss:wilcoxon",
+          "p": 0.005921537024148549,
+          "p_holm": 0.05329383321733694,
+          "p_bh": 0.010239393164714772
+        },
+        {
+          "label": "C-CNP-zero:high_risk_loss:paired_t",
+          "p": 0.00099767239202193,
+          "p_holm": 0.011972068704263159,
+          "p_bh": 0.0034704441901147625
+        },
+        {
+          "label": "C-CNP-zero:high_risk_loss:wilcoxon",
+          "p": 0.008045237486561607,
+          "p_holm": 0.05631666240593125,
+          "p_bh": 0.010239393164714772
+        },
+        {
+          "label": "DCTA:high_risk_loss:paired_t",
+          "p": 4.158894060719125e-06,
+          "p_holm": 5.406562278934863e-05,
+          "p_bh": 2.9112258425033876e-05
+        },
+        {
+          "label": "DCTA:high_risk_loss:wilcoxon",
+          "p": 0.005921537024148549,
+          "p_holm": 0.05329383321733694,
+          "p_bh": 0.010239393164714772
+        },
+        {
+          "label": "CBBA:high_risk_loss:paired_t",
+          "p": 0.0012394443536124153,
+          "p_holm": 0.013373747420441328,
+          "p_bh": 0.0034704441901147625
+        },
+        {
+          "label": "CBBA:high_risk_loss:wilcoxon",
+          "p": 0.008045237486561607,
+          "p_holm": 0.05631666240593125,
+          "p_bh": 0.010239393164714772
+        },
+        {
+          "label": "Zhang:high_risk_loss:paired_t",
+          "p": 0.324938175839386,
+          "p_holm": 0.649876351678772,
+          "p_bh": 0.3499334201347234
+        },
+        {
+          "label": "Zhang:high_risk_loss:wilcoxon",
+          "p": 0.6102986559765544,
+          "p_holm": 0.649876351678772,
+          "p_bh": 0.6102986559765544
+        }
+      ],
+      "makespan": [
+        {
+          "label": "MFU-strict:makespan:paired_t",
+          "p": 0.24616993517921648,
+          "p_holm": 1.0,
+          "p_bh": 0.27706440815310207
+        },
+        {
+          "label": "MFU-strict:makespan:wilcoxon",
+          "p": 0.20174092228917928,
+          "p_holm": 1.0,
+          "p_bh": 0.2567611738225918
+        },
+        {
+          "label": "Greedy:makespan:paired_t",
+          "p": 5.998764155953028e-05,
+          "p_holm": 0.0007798393402738936,
+          "p_bh": 0.0002890402379178332
+        },
+        {
+          "label": "Greedy:makespan:wilcoxon",
+          "p": 0.005889270041817607,
+          "p_holm": 0.05857099085284201,
+          "p_bh": 0.010306222573180812
+        },
+        {
+          "label": "C-CNP:makespan:paired_t",
+          "p": 1.3784819713019986e-18,
+          "p_holm": 1.929874759822798e-17,
+          "p_bh": 1.929874759822798e-17
+        },
+        {
+          "label": "C-CNP:makespan:wilcoxon",
+          "p": 0.005857099085284201,
+          "p_holm": 0.05857099085284201,
+          "p_bh": 0.010306222573180812
+        },
+        {
+          "label": "C-CNP-zero:makespan:paired_t",
+          "p": 6.193719383953568e-05,
+          "p_holm": 0.0007798393402738936,
+          "p_bh": 0.0002890402379178332
+        },
+        {
+          "label": "C-CNP-zero:makespan:wilcoxon",
+          "p": 0.005889270041817607,
+          "p_holm": 0.05857099085284201,
+          "p_bh": 0.010306222573180812
+        },
+        {
+          "label": "DCTA:makespan:paired_t",
+          "p": 0.0027754905275869184,
+          "p_holm": 0.030530395803456102,
+          "p_bh": 0.009714216846554215
+        },
+        {
+          "label": "DCTA:makespan:wilcoxon",
+          "p": 0.005857099085284201,
+          "p_holm": 0.05857099085284201,
+          "p_bh": 0.010306222573180812
+        },
+        {
+          "label": "CBBA:makespan:paired_t",
+          "p": 0.19161599342573865,
+          "p_holm": 1.0,
+          "p_bh": 0.2567611738225918
+        },
+        {
+          "label": "CBBA:makespan:wilcoxon",
+          "p": 0.1909532812713559,
+          "p_holm": 1.0,
+          "p_bh": 0.2567611738225918
+        },
+        {
+          "label": "Zhang:makespan:paired_t",
+          "p": 0.2572740932850234,
+          "p_holm": 1.0,
+          "p_bh": 0.27706440815310207
+        },
+        {
+          "label": "Zhang:makespan:wilcoxon",
+          "p": 0.2838764745722946,
+          "p_holm": 1.0,
+          "p_bh": 0.2838764745722946
+        }
+      ],
+      "wasted_suppressant": [
+        {
+          "label": "MFU-strict:wasted_suppressant:paired_t",
+          "p": 0.005255616656783542,
+          "p_holm": 0.05781178322461896,
+          "p_bh": 0.01639987743879576
+        },
+        {
+          "label": "MFU-strict:wasted_suppressant:wilcoxon",
+          "p": 0.02165321327013392,
+          "p_holm": 0.15157249289093744,
+          "p_bh": 0.03789312322273436
+        },
+        {
+          "label": "Greedy:wasted_suppressant:paired_t",
+          "p": 0.24606987401953506,
+          "p_holm": 1.0,
+          "p_bh": 0.3131798396612264
+        },
+        {
+          "label": "Greedy:wasted_suppressant:wilcoxon",
+          "p": 0.7211030967617673,
+          "p_holm": 1.0,
+          "p_bh": 0.7765725657434417
+        },
+        {
+          "label": "C-CNP:wasted_suppressant:paired_t",
+          "p": 0.9834194872197466,
+          "p_holm": 1.0,
+          "p_bh": 0.9834194872197466
+        },
+        {
+          "label": "C-CNP:wasted_suppressant:wilcoxon",
+          "p": 0.0831311427008039,
+          "p_holm": 0.49878685620482344,
+          "p_bh": 0.1293151108679172
+        },
+        {
+          "label": "C-CNP-zero:wasted_suppressant:paired_t",
+          "p": 0.0007009798617111868,
+          "p_holm": 0.009813718063956615,
+          "p_bh": 0.009813718063956615
+        },
+        {
+          "label": "C-CNP-zero:wasted_suppressant:wilcoxon",
+          "p": 0.005857099085284201,
+          "p_holm": 0.05857099085284201,
+          "p_bh": 0.01639987743879576
+        },
+        {
+          "label": "DCTA:wasted_suppressant:paired_t",
+          "p": 0.0018057681324320943,
+          "p_holm": 0.023474985721617225,
+          "p_bh": 0.01264037692702466
+        },
+        {
+          "label": "DCTA:wasted_suppressant:wilcoxon",
+          "p": 0.008004309762240425,
+          "p_holm": 0.07203878786016382,
+          "p_bh": 0.018676722778560993
+        },
+        {
+          "label": "CBBA:wasted_suppressant:paired_t",
+          "p": 0.004351033360295862,
+          "p_holm": 0.052212400323550345,
+          "p_bh": 0.01639987743879576
+        },
+        {
+          "label": "CBBA:wasted_suppressant:wilcoxon",
+          "p": 0.014242591156109707,
+          "p_holm": 0.11394072924887766,
+          "p_bh": 0.028485182312219415
+        },
+        {
+          "label": "Zhang:wasted_suppressant:paired_t",
+          "p": 0.40250810438283113,
+          "p_holm": 1.0,
+          "p_bh": 0.4695927884466364
+        },
+        {
+          "label": "Zhang:wasted_suppressant:wilcoxon",
+          "p": 0.2395896880692705,
+          "p_holm": 1.0,
+          "p_bh": 0.3131798396612264
+        }
+      ]
+    },
+    "scarce_heavy": {
+      "fire_loss": [
+        {
+          "label": "MFU-strict:fire_loss:paired_t",
+          "p": 2.6546828133271065e-10,
+          "p_holm": 3.4510876573252385e-09,
+          "p_bh": 1.8582779693289745e-09
+        },
+        {
+          "label": "MFU-strict:fire_loss:wilcoxon",
+          "p": 0.005921537024148549,
+          "p_holm": 0.04737229619318839,
+          "p_bh": 0.007536501667098153
+        },
+        {
+          "label": "Greedy:fire_loss:paired_t",
+          "p": 0.002177424406883411,
+          "p_holm": 0.019596819661950697,
+          "p_bh": 0.005080656949394626
+        },
+        {
+          "label": "Greedy:fire_loss:wilcoxon",
+          "p": 0.005921537024148549,
+          "p_holm": 0.04737229619318839,
+          "p_bh": 0.007536501667098153
+        },
+        {
+          "label": "C-CNP:fire_loss:paired_t",
+          "p": 2.1049672528468125e-11,
+          "p_holm": 2.9469541539855374e-10,
+          "p_bh": 2.9469541539855374e-10
+        },
+        {
+          "label": "C-CNP:fire_loss:wilcoxon",
+          "p": 0.005921537024148549,
+          "p_holm": 0.04737229619318839,
+          "p_bh": 0.007536501667098153
+        },
+        {
+          "label": "C-CNP-zero:fire_loss:paired_t",
+          "p": 7.864705014099942e-05,
+          "p_holm": 0.000943764601691993,
+          "p_bh": 0.000367019567324664
+        },
+        {
+          "label": "C-CNP-zero:fire_loss:wilcoxon",
+          "p": 0.008045237486561607,
+          "p_holm": 0.04737229619318839,
+          "p_bh": 0.009386110400988542
+        },
+        {
+          "label": "DCTA:fire_loss:paired_t",
+          "p": 0.000949586842659072,
+          "p_holm": 0.009495868426590719,
+          "p_bh": 0.0026588431594454015
+        },
+        {
+          "label": "DCTA:fire_loss:wilcoxon",
+          "p": 0.005921537024148549,
+          "p_holm": 0.04737229619318839,
+          "p_bh": 0.007536501667098153
+        },
+        {
+          "label": "CBBA:fire_loss:paired_t",
+          "p": 0.00011989516097499674,
+          "p_holm": 0.0013188467707249641,
+          "p_bh": 0.00041963306341248857
+        },
+        {
+          "label": "CBBA:fire_loss:wilcoxon",
+          "p": 0.005921537024148549,
+          "p_holm": 0.04737229619318839,
+          "p_bh": 0.007536501667098153
+        },
+        {
+          "label": "Zhang:fire_loss:paired_t",
+          "p": 0.037216406590500795,
+          "p_holm": 0.04737229619318839,
+          "p_bh": 0.037216406590500795
+        },
+        {
+          "label": "Zhang:fire_loss:wilcoxon",
+          "p": 0.014432823938841821,
+          "p_holm": 0.04737229619318839,
+          "p_bh": 0.015543041164906575
+        }
+      ],
+      "high_risk_loss": [
+        {
+          "label": "MFU-strict:high_risk_loss:paired_t",
+          "p": 2.1049047023840616e-10,
+          "p_holm": 2.946866583337686e-09,
+          "p_bh": 2.946866583337686e-09
+        },
+        {
+          "label": "MFU-strict:high_risk_loss:wilcoxon",
+          "p": 0.005921537024148549,
+          "p_holm": 0.04737229619318839,
+          "p_bh": 0.006908459861506641
+        },
+        {
+          "label": "Greedy:high_risk_loss:paired_t",
+          "p": 0.0037944164674145794,
+          "p_holm": 0.034149748206731216,
+          "p_bh": 0.006908459861506641
+        },
+        {
+          "label": "Greedy:high_risk_loss:wilcoxon",
+          "p": 0.005921537024148549,
+          "p_holm": 0.04737229619318839,
+          "p_bh": 0.006908459861506641
+        },
+        {
+          "label": "C-CNP:high_risk_loss:paired_t",
+          "p": 4.6385927054065495e-09,
+          "p_holm": 6.030170517028514e-08,
+          "p_bh": 3.2470148937845844e-08
+        },
+        {
+          "label": "C-CNP:high_risk_loss:wilcoxon",
+          "p": 0.005921537024148549,
+          "p_holm": 0.04737229619318839,
+          "p_bh": 0.006908459861506641
+        },
+        {
+          "label": "C-CNP-zero:high_risk_loss:paired_t",
+          "p": 0.00038586245427500384,
+          "p_holm": 0.004244486997025042,
+          "p_bh": 0.0013505185899625135
+        },
+        {
+          "label": "C-CNP-zero:high_risk_loss:wilcoxon",
+          "p": 0.008045237486561607,
+          "p_holm": 0.04737229619318839,
+          "p_bh": 0.008664101908604808
+        },
+        {
+          "label": "DCTA:high_risk_loss:paired_t",
+          "p": 0.0012412417470364532,
+          "p_holm": 0.012412417470364532,
+          "p_bh": 0.003475476891702069
+        },
+        {
+          "label": "DCTA:high_risk_loss:wilcoxon",
+          "p": 0.005921537024148549,
+          "p_holm": 0.04737229619318839,
+          "p_bh": 0.006908459861506641
+        },
+        {
+          "label": "CBBA:high_risk_loss:paired_t",
+          "p": 2.6304148315530695e-05,
+          "p_holm": 0.00031564977978636833,
+          "p_bh": 0.00012275269213914326
+        },
+        {
+          "label": "CBBA:high_risk_loss:wilcoxon",
+          "p": 0.005921537024148549,
+          "p_holm": 0.04737229619318839,
+          "p_bh": 0.006908459861506641
+        },
+        {
+          "label": "Zhang:high_risk_loss:paired_t",
+          "p": 0.01142775929264908,
+          "p_holm": 0.04737229619318839,
+          "p_bh": 0.01142775929264908
+        },
+        {
+          "label": "Zhang:high_risk_loss:wilcoxon",
+          "p": 0.005921537024148549,
+          "p_holm": 0.04737229619318839,
+          "p_bh": 0.006908459861506641
+        }
+      ],
+      "makespan": [
+        {
+          "label": "MFU-strict:makespan:paired_t",
+          "p": 1.8089268587034357e-09,
+          "p_holm": 2.3516049163144663e-08,
+          "p_bh": 1.266248801092405e-08
+        },
+        {
+          "label": "MFU-strict:makespan:wilcoxon",
+          "p": 0.005857099085284201,
+          "p_holm": 0.05857099085284201,
+          "p_bh": 0.01036268979225996
+        },
+        {
+          "label": "Greedy:makespan:paired_t",
+          "p": 1.2335166986081807e-05,
+          "p_holm": 0.0001480220038329817,
+          "p_bh": 5.75641126017151e-05
+        },
+        {
+          "label": "Greedy:makespan:wilcoxon",
+          "p": 0.005921537024148549,
+          "p_holm": 0.05857099085284201,
+          "p_bh": 0.01036268979225996
+        },
+        {
+          "label": "C-CNP:makespan:paired_t",
+          "p": 3.6627878157678075e-19,
+          "p_holm": 5.12790294207493e-18,
+          "p_bh": 5.12790294207493e-18
+        },
+        {
+          "label": "C-CNP:makespan:wilcoxon",
+          "p": 0.005889270041817607,
+          "p_holm": 0.05857099085284201,
+          "p_bh": 0.01036268979225996
+        },
+        {
+          "label": "C-CNP-zero:makespan:paired_t",
+          "p": 0.12109705533990864,
+          "p_holm": 0.48438822135963455,
+          "p_bh": 0.15412352497806553
+        },
+        {
+          "label": "C-CNP-zero:makespan:wilcoxon",
+          "p": 0.15331664756856966,
+          "p_holm": 0.48438822135963455,
+          "p_bh": 0.1788694221633313
+        },
+        {
+          "label": "DCTA:makespan:paired_t",
+          "p": 0.04851430372879935,
+          "p_holm": 0.24736100002298222,
+          "p_bh": 0.06792002522031908
+        },
+        {
+          "label": "DCTA:makespan:wilcoxon",
+          "p": 0.041226833337163704,
+          "p_holm": 0.24736100002298222,
+          "p_bh": 0.06413062963558798
+        },
+        {
+          "label": "CBBA:makespan:paired_t",
+          "p": 7.898271222784288e-05,
+          "p_holm": 0.0008688098345062716,
+          "p_bh": 0.00027643949279745005
+        },
+        {
+          "label": "CBBA:makespan:wilcoxon",
+          "p": 0.005889270041817607,
+          "p_holm": 0.05857099085284201,
+          "p_bh": 0.01036268979225996
+        },
+        {
+          "label": "Zhang:makespan:paired_t",
+          "p": 0.21825432948318468,
+          "p_holm": 0.48438822135963455,
+          "p_bh": 0.23504312405881425
+        },
+        {
+          "label": "Zhang:makespan:wilcoxon",
+          "p": 0.38596207926442716,
+          "p_holm": 0.48438822135963455,
+          "p_bh": 0.38596207926442716
+        }
+      ],
+      "wasted_suppressant": [
+        {
+          "label": "MFU-strict:wasted_suppressant:paired_t",
+          "p": 0.12668054879261448,
+          "p_holm": 1.0,
+          "p_bh": 0.29558794718276715
+        },
+        {
+          "label": "MFU-strict:wasted_suppressant:wilcoxon",
+          "p": 0.2008578736441775,
+          "p_holm": 1.0,
+          "p_bh": 0.401715747288355
+        },
+        {
+          "label": "Greedy:wasted_suppressant:paired_t",
+          "p": 0.07006490373844595,
+          "p_holm": 0.7707139411229055,
+          "p_bh": 0.24522716308456083
+        },
+        {
+          "label": "Greedy:wasted_suppressant:wilcoxon",
+          "p": 0.05263321233144813,
+          "p_holm": 0.6315985479773776,
+          "p_bh": 0.24522716308456083
+        },
+        {
+          "label": "C-CNP:wasted_suppressant:paired_t",
+          "p": 0.12538176692272276,
+          "p_holm": 1.0,
+          "p_bh": 0.29558794718276715
+        },
+        {
+          "label": "C-CNP:wasted_suppressant:wilcoxon",
+          "p": 0.5405548641319784,
+          "p_holm": 1.0,
+          "p_bh": 0.8925058302696492
+        },
+        {
+          "label": "C-CNP-zero:wasted_suppressant:paired_t",
+          "p": 0.0061726113538966235,
+          "p_holm": 0.08641655895455273,
+          "p_bh": 0.08641655895455273
+        },
+        {
+          "label": "C-CNP-zero:wasted_suppressant:wilcoxon",
+          "p": 0.014978337753424942,
+          "p_holm": 0.19471839079452424,
+          "p_bh": 0.10484836427397459
+        },
+        {
+          "label": "DCTA:wasted_suppressant:paired_t",
+          "p": 0.8955426740920387,
+          "p_holm": 1.0,
+          "p_bh": 0.8955426740920387
+        },
+        {
+          "label": "DCTA:wasted_suppressant:wilcoxon",
+          "p": 0.6343945488229776,
+          "p_holm": 1.0,
+          "p_bh": 0.8925058302696492
+        },
+        {
+          "label": "CBBA:wasted_suppressant:paired_t",
+          "p": 0.7486953778407569,
+          "p_holm": 1.0,
+          "p_bh": 0.8925058302696492
+        },
+        {
+          "label": "CBBA:wasted_suppressant:wilcoxon",
+          "p": 0.8125422341993518,
+          "p_holm": 1.0,
+          "p_bh": 0.8925058302696492
+        },
+        {
+          "label": "Zhang:wasted_suppressant:paired_t",
+          "p": 0.8287554138218172,
+          "p_holm": 1.0,
+          "p_bh": 0.8925058302696492
+        },
+        {
+          "label": "Zhang:wasted_suppressant:wilcoxon",
+          "p": 0.766699058155792,
+          "p_holm": 1.0,
+          "p_bh": 0.8925058302696492
+        }
+      ]
+    },
+    "small": {
+      "fire_loss": [
+        {
+          "label": "MFU-strict:fire_loss:paired_t",
+          "p": 0.34343639613791765,
+          "p_holm": 1.0,
+          "p_bh": 0.43710086781189517
+        },
+        {
+          "label": "MFU-strict:fire_loss:wilcoxon",
+          "p": 1.0,
+          "p_holm": 1.0,
+          "p_bh": 1.0
+        },
+        {
+          "label": "Greedy:fire_loss:paired_t",
+          "p": 0.0033349184779209885,
+          "p_holm": 0.04335394021297285,
+          "p_bh": 0.020695740290369632
+        },
+        {
+          "label": "Greedy:fire_loss:wilcoxon",
+          "p": 0.005921537024148549,
+          "p_holm": 0.06513690726563404,
+          "p_bh": 0.02072537958451992
+        },
+        {
+          "label": "C-CNP-zero:fire_loss:paired_t",
+          "p": 0.0012794527706993088,
+          "p_holm": 0.017912338789790323,
+          "p_bh": 0.017912338789790323
+        },
+        {
+          "label": "C-CNP-zero:fire_loss:wilcoxon",
+          "p": 0.008045237486561607,
+          "p_holm": 0.08045237486561607,
+          "p_bh": 0.0225266649623725
+        },
+        {
+          "label": "DCTA:fire_loss:paired_t",
+          "p": 0.021957751843038206,
+          "p_holm": 0.17566201474430565,
+          "p_bh": 0.04391550368607641
+        },
+        {
+          "label": "DCTA:fire_loss:wilcoxon",
+          "p": 0.0831311427008039,
+          "p_holm": 0.5314887408779034,
+          "p_bh": 0.1293151108679172
+        },
+        {
+          "label": "CBBA:fire_loss:paired_t",
+          "p": 0.4327148447490533,
+          "p_holm": 1.0,
+          "p_bh": 0.5048339855405622
+        },
+        {
+          "label": "CBBA:fire_loss:wilcoxon",
+          "p": 0.7998461056624733,
+          "p_holm": 1.0,
+          "p_bh": 0.8613727291749712
+        },
+        {
+          "label": "Zhang:fire_loss:paired_t",
+          "p": 0.004434801490793492,
+          "p_holm": 0.05321761788952191,
+          "p_bh": 0.020695740290369632
+        },
+        {
+          "label": "Zhang:fire_loss:wilcoxon",
+          "p": 0.014266186701446859,
+          "p_holm": 0.12839568031302173,
+          "p_bh": 0.033287768970042673
+        },
+        {
+          "label": "Optimal:fire_loss:paired_t",
+          "p": 0.14218915245152294,
+          "p_holm": 0.7109457622576147,
+          "p_bh": 0.19906481343213211
+        },
+        {
+          "label": "Optimal:fire_loss:wilcoxon",
+          "p": 0.07592696298255763,
+          "p_holm": 0.5314887408779034,
+          "p_bh": 0.1293151108679172
+        }
+      ],
+      "high_risk_loss": [
+        {
+          "label": "MFU-strict:high_risk_loss:paired_t",
+          "p": 0.34343639613791765,
+          "p_holm": 1.0,
+          "p_bh": 0.5342343939923163
+        },
+        {
+          "label": "MFU-strict:high_risk_loss:wilcoxon",
+          "p": 1.0,
+          "p_holm": 1.0,
+          "p_bh": 1.0
+        },
+        {
+          "label": "Greedy:high_risk_loss:paired_t",
+          "p": 0.011065866509148736,
+          "p_holm": 0.1025140950041427,
+          "p_bh": 0.02582035518801372
+        },
+        {
+          "label": "Greedy:high_risk_loss:wilcoxon",
+          "p": 0.009151688852650164,
+          "p_holm": 0.1006685773791518,
+          "p_bh": 0.02582035518801372
+        },
+        {
+          "label": "C-CNP-zero:high_risk_loss:paired_t",
+          "p": 0.01025140950041427,
+          "p_holm": 0.1025140950041427,
+          "p_bh": 0.02582035518801372
+        },
+        {
+          "label": "C-CNP-zero:high_risk_loss:wilcoxon",
+          "p": 0.05278700063222441,
+          "p_holm": 0.3695090044255709,
+          "p_bh": 0.09237725110639272
+        },
+        {
+          "label": "DCTA:high_risk_loss:paired_t",
+          "p": 4.201261419440325e-09,
+          "p_holm": 5.8817659872164545e-08,
+          "p_bh": 5.8817659872164545e-08
+        },
+        {
+          "label": "DCTA:high_risk_loss:wilcoxon",
+          "p": 0.005921537024148549,
+          "p_holm": 0.07105844428978259,
+          "p_bh": 0.02582035518801372
+        },
+        {
+          "label": "CBBA:high_risk_loss:paired_t",
+          "p": 0.4077582439446624,
+          "p_holm": 1.0,
+          "p_bh": 0.5708615415225273
+        },
+        {
+          "label": "CBBA:high_risk_loss:wilcoxon",
+          "p": 0.5838824207703652,
+          "p_holm": 1.0,
+          "p_bh": 0.6287964531373164
+        },
+        {
+          "label": "Zhang:high_risk_loss:paired_t",
+          "p": 0.004190559271974297,
+          "p_holm": 0.05447727053566587,
+          "p_bh": 0.02582035518801372
+        },
+        {
+          "label": "Zhang:high_risk_loss:wilcoxon",
+          "p": 0.022494271222449624,
+          "p_holm": 0.179954169779597,
+          "p_bh": 0.04498854244489925
+        },
+        {
+          "label": "Optimal:high_risk_loss:paired_t",
+          "p": 0.45241005263849843,
+          "p_holm": 1.0,
+          "p_bh": 0.575794612448998
+        },
+        {
+          "label": "Optimal:high_risk_loss:wilcoxon",
+          "p": 0.5838824207703652,
+          "p_holm": 1.0,
+          "p_bh": 0.6287964531373164
+        }
+      ],
+      "makespan": [
+        {
+          "label": "MFU-strict:makespan:paired_t",
+          "p": 0.34343639613791765,
+          "p_holm": 1.0,
+          "p_bh": 0.4742818625956085
+        },
+        {
+          "label": "MFU-strict:makespan:wilcoxon",
+          "p": 1.0,
+          "p_holm": 1.0,
+          "p_bh": 1.0
+        },
+        {
+          "label": "Greedy:makespan:paired_t",
+          "p": 6.38694523901296e-05,
+          "p_holm": 0.0008941723334618143,
+          "p_bh": 0.0008941723334618143
+        },
+        {
+          "label": "Greedy:makespan:wilcoxon",
+          "p": 0.005889270041817607,
+          "p_holm": 0.07067124050181128,
+          "p_bh": 0.027483260195148834
+        },
+        {
+          "label": "C-CNP-zero:makespan:paired_t",
+          "p": 0.000161634171582853,
+          "p_holm": 0.002101244230577089,
+          "p_bh": 0.001131439201079971
+        },
+        {
+          "label": "C-CNP-zero:makespan:wilcoxon",
+          "p": 0.008004309762240425,
+          "p_holm": 0.08804740738464467,
+          "p_bh": 0.028015084167841486
+        },
+        {
+          "label": "DCTA:makespan:paired_t",
+          "p": 0.40652731079623583,
+          "p_holm": 1.0,
+          "p_bh": 0.4742818625956085
+        },
+        {
+          "label": "DCTA:makespan:wilcoxon",
+          "p": 0.387632500952952,
+          "p_holm": 1.0,
+          "p_bh": 0.4742818625956085
+        },
+        {
+          "label": "CBBA:makespan:paired_t",
+          "p": 0.27691676694969536,
+          "p_holm": 1.0,
+          "p_bh": 0.43075941525508166
+        },
+        {
+          "label": "CBBA:makespan:wilcoxon",
+          "p": 0.7874064906662692,
+          "p_holm": 1.0,
+          "p_bh": 0.8479762207175207
+        },
+        {
+          "label": "Zhang:makespan:paired_t",
+          "p": 0.09592391642057325,
+          "p_holm": 0.9592391642057325,
+          "p_bh": 0.2685869659776051
+        },
+        {
+          "label": "Zhang:makespan:wilcoxon",
+          "p": 0.1414821214827935,
+          "p_holm": 1.0,
+          "p_bh": 0.31067724172126876
+        },
+        {
+          "label": "Optimal:makespan:paired_t",
+          "p": 0.1725488595640765,
+          "p_holm": 1.0,
+          "p_bh": 0.31067724172126876
+        },
+        {
+          "label": "Optimal:makespan:wilcoxon",
+          "p": 0.17752985241215358,
+          "p_holm": 1.0,
+          "p_bh": 0.31067724172126876
+        }
+      ],
+      "wasted_suppressant": [
+        {
+          "label": "MFU-strict:wasted_suppressant:paired_t",
+          "p": 0.34343639613791765,
+          "p_holm": 1.0,
+          "p_bh": 0.4329422644431473
+        },
+        {
+          "label": "MFU-strict:wasted_suppressant:wilcoxon",
+          "p": 1.0,
+          "p_holm": 1.0,
+          "p_bh": 1.0
+        },
+        {
+          "label": "Greedy:wasted_suppressant:paired_t",
+          "p": 0.03148728707590954,
+          "p_holm": 0.409334731986824,
+          "p_bh": 0.1634866755477682
+        },
+        {
+          "label": "Greedy:wasted_suppressant:wilcoxon",
+          "p": 0.04671047872793377,
+          "p_holm": 0.5138152660072715,
+          "p_bh": 0.1634866755477682
+        },
+        {
+          "label": "C-CNP-zero:wasted_suppressant:paired_t",
+          "p": 0.32387518737832555,
+          "p_holm": 1.0,
+          "p_bh": 0.4329422644431473
+        },
+        {
+          "label": "C-CNP-zero:wasted_suppressant:wilcoxon",
+          "p": 0.4392541254123927,
+          "p_holm": 1.0,
+          "p_bh": 0.4730429042902691
+        },
+        {
+          "label": "DCTA:wasted_suppressant:paired_t",
+          "p": 0.1934220596033358,
+          "p_holm": 1.0,
+          "p_bh": 0.3868441192066716
+        },
+        {
+          "label": "DCTA:wasted_suppressant:wilcoxon",
+          "p": 0.37109336952269767,
+          "p_holm": 1.0,
+          "p_bh": 0.4329422644431473
+        },
+        {
+          "label": "CBBA:wasted_suppressant:paired_t",
+          "p": 0.1934220596033358,
+          "p_holm": 1.0,
+          "p_bh": 0.3868441192066716
+        },
+        {
+          "label": "CBBA:wasted_suppressant:wilcoxon",
+          "p": 0.37109336952269767,
+          "p_holm": 1.0,
+          "p_bh": 0.4329422644431473
+        },
+        {
+          "label": "Zhang:wasted_suppressant:paired_t",
+          "p": 0.023856384540110395,
+          "p_holm": 0.3339893835615455,
+          "p_bh": 0.1634866755477682
+        },
+        {
+          "label": "Zhang:wasted_suppressant:wilcoxon",
+          "p": 0.04105611426242062,
+          "p_holm": 0.4926733711490474,
+          "p_bh": 0.1634866755477682
+        },
+        {
+          "label": "Optimal:wasted_suppressant:paired_t",
+          "p": 0.1934220596033358,
+          "p_holm": 1.0,
+          "p_bh": 0.3868441192066716
+        },
+        {
+          "label": "Optimal:wasted_suppressant:wilcoxon",
+          "p": 0.37109336952269767,
+          "p_holm": 1.0,
+          "p_bh": 0.4329422644431473
+        }
+      ]
+    }
+  },
+  "p0_utility": {
+    "stock": {
+      "fire_loss": [
+        {
+          "label": "mixed_default_vs_strict:fire_loss:paired_t",
+          "p": 0.0037221093644238487,
+          "p_holm": 0.018610546822119243,
+          "p_bh": 0.006767470884741198
+        },
+        {
+          "label": "mixed_default_vs_strict:fire_loss:wilcoxon",
+          "p": 0.005921537024148549,
+          "p_holm": 0.023686148096594195,
+          "p_bh": 0.006767470884741198
+        },
+        {
+          "label": "mixed_default_vs_type_distance_baseline:fire_loss:paired_t",
+          "p": 0.00019689917093450564,
+          "p_holm": 0.0013782941965415395,
+          "p_bh": 0.0007875966837380226
+        },
+        {
+          "label": "mixed_default_vs_type_distance_baseline:fire_loss:wilcoxon",
+          "p": 0.005921537024148549,
+          "p_holm": 0.023686148096594195,
+          "p_bh": 0.006767470884741198
+        },
+        {
+          "label": "mixed_capability_vs_default:fire_loss:paired_t",
+          "p": 0.002048180465790659,
+          "p_holm": 0.012289082794743953,
+          "p_bh": 0.0054618145754417565
+        },
+        {
+          "label": "mixed_capability_vs_default:fire_loss:wilcoxon",
+          "p": 0.010826921277131252,
+          "p_holm": 0.023686148096594195,
+          "p_bh": 0.010826921277131252
+        },
+        {
+          "label": "mixed_distance_vs_default:fire_loss:paired_t",
+          "p": 1.7806628361384435e-05,
+          "p_holm": 0.00014245302689107548,
+          "p_bh": 0.00014245302689107548
+        },
+        {
+          "label": "mixed_distance_vs_default:fire_loss:wilcoxon",
+          "p": 0.005921537024148549,
+          "p_holm": 0.023686148096594195,
+          "p_bh": 0.006767470884741198
+        }
+      ],
+      "high_risk_loss": [
+        {
+          "label": "mixed_default_vs_strict:high_risk_loss:paired_t",
+          "p": 0.0011456887841148173,
+          "p_holm": 0.006874132704688904,
+          "p_bh": 0.002623431558953608
+        },
+        {
+          "label": "mixed_default_vs_strict:high_risk_loss:wilcoxon",
+          "p": 0.005921537024148549,
+          "p_holm": 0.023686148096594195,
+          "p_bh": 0.006767470884741198
+        },
+        {
+          "label": "mixed_default_vs_type_distance_baseline:high_risk_loss:paired_t",
+          "p": 0.001311715779476804,
+          "p_holm": 0.006874132704688904,
+          "p_bh": 0.002623431558953608
+        },
+        {
+          "label": "mixed_default_vs_type_distance_baseline:high_risk_loss:wilcoxon",
+          "p": 0.005921537024148549,
+          "p_holm": 0.023686148096594195,
+          "p_bh": 0.006767470884741198
+        },
+        {
+          "label": "mixed_capability_vs_default:high_risk_loss:paired_t",
+          "p": 0.0006834382944851683,
+          "p_holm": 0.004784068061396178,
+          "p_bh": 0.002623431558953608
+        },
+        {
+          "label": "mixed_capability_vs_default:high_risk_loss:wilcoxon",
+          "p": 0.008045237486561607,
+          "p_holm": 0.023686148096594195,
+          "p_bh": 0.008045237486561607
+        },
+        {
+          "label": "mixed_distance_vs_default:high_risk_loss:paired_t",
+          "p": 2.6290281868322286e-06,
+          "p_holm": 2.103222549465783e-05,
+          "p_bh": 2.103222549465783e-05
+        },
+        {
+          "label": "mixed_distance_vs_default:high_risk_loss:wilcoxon",
+          "p": 0.005921537024148549,
+          "p_holm": 0.023686148096594195,
+          "p_bh": 0.006767470884741198
+        }
+      ],
+      "makespan": [
+        {
+          "label": "mixed_default_vs_strict:makespan:paired_t",
+          "p": 0.051895217010140715,
+          "p_holm": 0.2594760850507036,
+          "p_bh": 0.0772096872230629
+        },
+        {
+          "label": "mixed_default_vs_strict:makespan:wilcoxon",
+          "p": 0.05790726541729718,
+          "p_holm": 0.2594760850507036,
+          "p_bh": 0.0772096872230629
+        },
+        {
+          "label": "mixed_default_vs_type_distance_baseline:makespan:paired_t",
+          "p": 0.04091014149153559,
+          "p_holm": 0.24546084894921352,
+          "p_bh": 0.0772096872230629
+        },
+        {
+          "label": "mixed_default_vs_type_distance_baseline:makespan:wilcoxon",
+          "p": 0.05790726541729718,
+          "p_holm": 0.2594760850507036,
+          "p_bh": 0.0772096872230629
+        },
+        {
+          "label": "mixed_capability_vs_default:makespan:paired_t",
+          "p": 0.12910821962264993,
+          "p_holm": 0.2594760850507036,
+          "p_bh": 0.12910821962264993
+        },
+        {
+          "label": "mixed_capability_vs_default:makespan:wilcoxon",
+          "p": 0.12578642463893996,
+          "p_holm": 0.2594760850507036,
+          "p_bh": 0.12910821962264993
+        },
+        {
+          "label": "mixed_distance_vs_default:makespan:paired_t",
+          "p": 0.007326466117354168,
+          "p_holm": 0.058611728938833346,
+          "p_bh": 0.058611728938833346
+        },
+        {
+          "label": "mixed_distance_vs_default:makespan:wilcoxon",
+          "p": 0.02165321327013392,
+          "p_holm": 0.15157249289093744,
+          "p_bh": 0.0772096872230629
+        }
+      ],
+      "wasted_suppressant": [
+        {
+          "label": "mixed_default_vs_strict:wasted_suppressant:paired_t",
+          "p": 0.0016266728336330094,
+          "p_holm": 0.013013382669064075,
+          "p_bh": 0.013013382669064075
+        },
+        {
+          "label": "mixed_default_vs_strict:wasted_suppressant:wilcoxon",
+          "p": 0.008969327408959282,
+          "p_holm": 0.06278529186271498,
+          "p_bh": 0.03587730963583713
+        },
+        {
+          "label": "mixed_default_vs_type_distance_baseline:wasted_suppressant:paired_t",
+          "p": 0.052600904668851894,
+          "p_holm": 0.31560542801311137,
+          "p_bh": 0.13097363616980928
+        },
+        {
+          "label": "mixed_default_vs_type_distance_baseline:wasted_suppressant:wilcoxon",
+          "p": 0.06548681808490464,
+          "p_holm": 0.3274340904245232,
+          "p_bh": 0.13097363616980928
+        },
+        {
+          "label": "mixed_capability_vs_default:wasted_suppressant:paired_t",
+          "p": 0.9533642566434746,
+          "p_holm": 1.0,
+          "p_bh": 0.9591944787097266
+        },
+        {
+          "label": "mixed_capability_vs_default:wasted_suppressant:wilcoxon",
+          "p": 0.9591944787097266,
+          "p_holm": 1.0,
+          "p_bh": 0.9591944787097266
+        },
+        {
+          "label": "mixed_distance_vs_default:wasted_suppressant:paired_t",
+          "p": 0.09905617798210199,
+          "p_holm": 0.36870796919214577,
+          "p_bh": 0.13207490397613597
+        },
+        {
+          "label": "mixed_distance_vs_default:wasted_suppressant:wilcoxon",
+          "p": 0.09217699229803644,
+          "p_holm": 0.36870796919214577,
+          "p_bh": 0.13207490397613597
+        }
+      ]
+    },
+    "dispersed": {
+      "fire_loss": [
+        {
+          "label": "mixed_default_vs_strict:fire_loss:paired_t",
+          "p": 3.210982223452281e-05,
+          "p_holm": 0.00022476875564165968,
+          "p_bh": 0.00012843928893809125
+        },
+        {
+          "label": "mixed_default_vs_strict:fire_loss:wilcoxon",
+          "p": 0.005921537024148549,
+          "p_holm": 0.03552922214489129,
+          "p_bh": 0.011843074048297098
+        },
+        {
+          "label": "mixed_default_vs_type_distance_baseline:fire_loss:paired_t",
+          "p": 2.3908628721213195e-06,
+          "p_holm": 1.9126902976970556e-05,
+          "p_bh": 1.9126902976970556e-05
+        },
+        {
+          "label": "mixed_default_vs_type_distance_baseline:fire_loss:wilcoxon",
+          "p": 0.005921537024148549,
+          "p_holm": 0.03552922214489129,
+          "p_bh": 0.011843074048297098
+        },
+        {
+          "label": "mixed_capability_vs_default:fire_loss:paired_t",
+          "p": 0.0799160202250905,
+          "p_holm": 0.319664080900362,
+          "p_bh": 0.11084152360107187
+        },
+        {
+          "label": "mixed_capability_vs_default:fire_loss:wilcoxon",
+          "p": 0.0831311427008039,
+          "p_holm": 0.319664080900362,
+          "p_bh": 0.11084152360107187
+        },
+        {
+          "label": "mixed_distance_vs_default:fire_loss:paired_t",
+          "p": 0.4627076244312639,
+          "p_holm": 0.7179028717052525,
+          "p_bh": 0.4627076244312639
+        },
+        {
+          "label": "mixed_distance_vs_default:fire_loss:wilcoxon",
+          "p": 0.35895143585262623,
+          "p_holm": 0.7179028717052525,
+          "p_bh": 0.4102302124030014
+        }
+      ],
+      "high_risk_loss": [
+        {
+          "label": "mixed_default_vs_strict:high_risk_loss:paired_t",
+          "p": 0.0011402715646636004,
+          "p_holm": 0.009122172517308803,
+          "p_bh": 0.0045610862586544015
+        },
+        {
+          "label": "mixed_default_vs_strict:high_risk_loss:wilcoxon",
+          "p": 0.008045237486561607,
+          "p_holm": 0.040226187432808036,
+          "p_bh": 0.010726983315415476
+        },
+        {
+          "label": "mixed_default_vs_type_distance_baseline:high_risk_loss:paired_t",
+          "p": 0.0011402715646636004,
+          "p_holm": 0.009122172517308803,
+          "p_bh": 0.0045610862586544015
+        },
+        {
+          "label": "mixed_default_vs_type_distance_baseline:high_risk_loss:wilcoxon",
+          "p": 0.008045237486561607,
+          "p_holm": 0.040226187432808036,
+          "p_bh": 0.010726983315415476
+        },
+        {
+          "label": "mixed_capability_vs_default:high_risk_loss:paired_t",
+          "p": 0.3837193159486991,
+          "p_holm": 0.7674386318973982,
+          "p_bh": 0.43853636108422756
+        },
+        {
+          "label": "mixed_capability_vs_default:high_risk_loss:wilcoxon",
+          "p": 0.5408179042426178,
+          "p_holm": 0.7674386318973982,
+          "p_bh": 0.5408179042426178
+        },
+        {
+          "label": "mixed_distance_vs_default:high_risk_loss:paired_t",
+          "p": 0.0035730079491790995,
+          "p_holm": 0.021438047695074597,
+          "p_bh": 0.009528021197810932
+        },
+        {
+          "label": "mixed_distance_vs_default:high_risk_loss:wilcoxon",
+          "p": 0.008045237486561607,
+          "p_holm": 0.040226187432808036,
+          "p_bh": 0.010726983315415476
+        }
+      ],
+      "makespan": [
+        {
+          "label": "mixed_default_vs_strict:makespan:paired_t",
+          "p": 0.0010074600688812453,
+          "p_holm": 0.006044760413287472,
+          "p_bh": 0.0026865601836833205
+        },
+        {
+          "label": "mixed_default_vs_strict:makespan:wilcoxon",
+          "p": 0.013911159339847767,
+          "p_holm": 0.0417334780195433,
+          "p_bh": 0.018548212453130354
+        },
+        {
+          "label": "mixed_default_vs_type_distance_baseline:makespan:paired_t",
+          "p": 0.00016180425364979213,
+          "p_holm": 0.001294434029198337,
+          "p_bh": 0.0007407934660445941
+        },
+        {
+          "label": "mixed_default_vs_type_distance_baseline:makespan:wilcoxon",
+          "p": 0.005857099085284201,
+          "p_holm": 0.029285495426421004,
+          "p_bh": 0.011714198170568402
+        },
+        {
+          "label": "mixed_capability_vs_default:makespan:paired_t",
+          "p": 0.19756998419669491,
+          "p_holm": 0.39513996839338983,
+          "p_bh": 0.2257942676533656
+        },
+        {
+          "label": "mixed_capability_vs_default:makespan:wilcoxon",
+          "p": 0.3627265064850982,
+          "p_holm": 0.39513996839338983,
+          "p_bh": 0.3627265064850982
+        },
+        {
+          "label": "mixed_distance_vs_default:makespan:paired_t",
+          "p": 0.00018519836651114852,
+          "p_holm": 0.0012963885655780396,
+          "p_bh": 0.0007407934660445941
+        },
+        {
+          "label": "mixed_distance_vs_default:makespan:wilcoxon",
+          "p": 0.008004309762240425,
+          "p_holm": 0.0320172390489617,
+          "p_bh": 0.012806895619584681
+        }
+      ],
+      "wasted_suppressant": [
+        {
+          "label": "mixed_default_vs_strict:wasted_suppressant:paired_t",
+          "p": 0.015359424888227934,
+          "p_holm": 0.08469833249917524,
+          "p_bh": 0.030718849776455868
+        },
+        {
+          "label": "mixed_default_vs_strict:wasted_suppressant:wilcoxon",
+          "p": 0.008492038210400565,
+          "p_holm": 0.05944426747280396,
+          "p_bh": 0.030718849776455868
+        },
+        {
+          "label": "mixed_default_vs_type_distance_baseline:wasted_suppressant:paired_t",
+          "p": 0.006164094756359674,
+          "p_holm": 0.04931275805087739,
+          "p_bh": 0.030718849776455868
+        },
+        {
+          "label": "mixed_default_vs_type_distance_baseline:wasted_suppressant:wilcoxon",
+          "p": 0.01411638874986254,
+          "p_holm": 0.08469833249917524,
+          "p_bh": 0.030718849776455868
+        },
+        {
+          "label": "mixed_capability_vs_default:wasted_suppressant:paired_t",
+          "p": 0.03686984413613172,
+          "p_holm": 0.1474793765445269,
+          "p_bh": 0.058991750617810756
+        },
+        {
+          "label": "mixed_capability_vs_default:wasted_suppressant:wilcoxon",
+          "p": 0.04656776138686536,
+          "p_holm": 0.1474793765445269,
+          "p_bh": 0.06209034851582047
+        },
+        {
+          "label": "mixed_distance_vs_default:wasted_suppressant:paired_t",
+          "p": 0.9633356656972251,
+          "p_holm": 1.0,
+          "p_bh": 0.9633356656972251
+        },
+        {
+          "label": "mixed_distance_vs_default:wasted_suppressant:wilcoxon",
+          "p": 0.8782461752097386,
+          "p_holm": 1.0,
+          "p_bh": 0.9633356656972251
+        }
+      ]
+    },
+    "scarce_heavy": {
+      "fire_loss": [
+        {
+          "label": "mixed_default_vs_strict:fire_loss:paired_t",
+          "p": 1.513551170276231e-10,
+          "p_holm": 1.2108409362209848e-09,
+          "p_bh": 1.2108409362209848e-09
+        },
+        {
+          "label": "mixed_default_vs_strict:fire_loss:wilcoxon",
+          "p": 0.005921537024148549,
+          "p_holm": 0.03181353816264687,
+          "p_bh": 0.009474459238637678
+        },
+        {
+          "label": "mixed_default_vs_type_distance_baseline:fire_loss:paired_t",
+          "p": 1.2638288167566518e-09,
+          "p_holm": 8.846801717296563e-09,
+          "p_bh": 5.055315267026607e-09
+        },
+        {
+          "label": "mixed_default_vs_type_distance_baseline:fire_loss:wilcoxon",
+          "p": 0.005921537024148549,
+          "p_holm": 0.03181353816264687,
+          "p_bh": 0.009474459238637678
+        },
+        {
+          "label": "mixed_capability_vs_default:fire_loss:paired_t",
+          "p": 0.005302256360441145,
+          "p_holm": 0.03181353816264687,
+          "p_bh": 0.009474459238637678
+        },
+        {
+          "label": "mixed_capability_vs_default:fire_loss:wilcoxon",
+          "p": 0.008045237486561607,
+          "p_holm": 0.03181353816264687,
+          "p_bh": 0.010726983315415476
+        },
+        {
+          "label": "mixed_distance_vs_default:fire_loss:paired_t",
+          "p": 0.7090825122845154,
+          "p_holm": 1.0,
+          "p_bh": 0.810380014039446
+        },
+        {
+          "label": "mixed_distance_vs_default:fire_loss:wilcoxon",
+          "p": 0.8384637819224636,
+          "p_holm": 1.0,
+          "p_bh": 0.8384637819224636
+        }
+      ],
+      "high_risk_loss": [
+        {
+          "label": "mixed_default_vs_strict:high_risk_loss:paired_t",
+          "p": 1.4846716539647495e-10,
+          "p_holm": 1.1877373231717996e-09,
+          "p_bh": 1.1877373231717996e-09
+        },
+        {
+          "label": "mixed_default_vs_strict:high_risk_loss:wilcoxon",
+          "p": 0.005921537024148549,
+          "p_holm": 0.03552922214489129,
+          "p_bh": 0.011843074048297098
+        },
+        {
+          "label": "mixed_default_vs_type_distance_baseline:high_risk_loss:paired_t",
+          "p": 1.5336248143803375e-09,
+          "p_holm": 1.0735373700662361e-08,
+          "p_bh": 6.13449925752135e-09
+        },
+        {
+          "label": "mixed_default_vs_type_distance_baseline:high_risk_loss:wilcoxon",
+          "p": 0.005921537024148549,
+          "p_holm": 0.03552922214489129,
+          "p_bh": 0.011843074048297098
+        },
+        {
+          "label": "mixed_capability_vs_default:high_risk_loss:paired_t",
+          "p": 0.011259589097736937,
+          "p_holm": 0.04330768510852501,
+          "p_bh": 0.015012785463649248
+        },
+        {
+          "label": "mixed_capability_vs_default:high_risk_loss:wilcoxon",
+          "p": 0.010826921277131252,
+          "p_holm": 0.04330768510852501,
+          "p_bh": 0.015012785463649248
+        },
+        {
+          "label": "mixed_distance_vs_default:high_risk_loss:paired_t",
+          "p": 0.19344261365062476,
+          "p_holm": 0.3868852273012495,
+          "p_bh": 0.22107727274357114
+        },
+        {
+          "label": "mixed_distance_vs_default:high_risk_loss:wilcoxon",
+          "p": 0.2621926024067731,
+          "p_holm": 0.3868852273012495,
+          "p_bh": 0.2621926024067731
+        }
+      ],
+      "makespan": [
+        {
+          "label": "mixed_default_vs_strict:makespan:paired_t",
+          "p": 3.112590325711459e-08,
+          "p_holm": 2.490072260569167e-07,
+          "p_bh": 1.4297997971105833e-07
+        },
+        {
+          "label": "mixed_default_vs_strict:makespan:wilcoxon",
+          "p": 0.005889270041817607,
+          "p_holm": 0.03533562025090564,
+          "p_bh": 0.011778540083635214
+        },
+        {
+          "label": "mixed_default_vs_type_distance_baseline:makespan:paired_t",
+          "p": 3.574499492776458e-08,
+          "p_holm": 2.5021496449435206e-07,
+          "p_bh": 1.4297997971105833e-07
+        },
+        {
+          "label": "mixed_default_vs_type_distance_baseline:makespan:wilcoxon",
+          "p": 0.005889270041817607,
+          "p_holm": 0.03533562025090564,
+          "p_bh": 0.011778540083635214
+        },
+        {
+          "label": "mixed_capability_vs_default:makespan:paired_t",
+          "p": 0.12123246989012022,
+          "p_holm": 0.3636974096703607,
+          "p_bh": 0.16164329318682696
+        },
+        {
+          "label": "mixed_capability_vs_default:makespan:wilcoxon",
+          "p": 0.08988652243978379,
+          "p_holm": 0.35954608975913516,
+          "p_bh": 0.14381843590365406
+        },
+        {
+          "label": "mixed_distance_vs_default:makespan:paired_t",
+          "p": 0.35544654428294375,
+          "p_holm": 0.7108930885658875,
+          "p_bh": 0.40622462203765
+        },
+        {
+          "label": "mixed_distance_vs_default:makespan:wilcoxon",
+          "p": 0.5933057333639251,
+          "p_holm": 0.7108930885658875,
+          "p_bh": 0.5933057333639251
+        }
+      ],
+      "wasted_suppressant": [
+        {
+          "label": "mixed_default_vs_strict:wasted_suppressant:paired_t",
+          "p": 0.00946266863849401,
+          "p_holm": 0.07570134910795208,
+          "p_bh": 0.07570134910795208
+        },
+        {
+          "label": "mixed_default_vs_strict:wasted_suppressant:wilcoxon",
+          "p": 0.024370603757179587,
+          "p_holm": 0.1705942263002571,
+          "p_bh": 0.09748241502871835
+        },
+        {
+          "label": "mixed_default_vs_type_distance_baseline:wasted_suppressant:paired_t",
+          "p": 0.15327920315069676,
+          "p_holm": 0.9196752189041806,
+          "p_bh": 0.40874454173519137
+        },
+        {
+          "label": "mixed_default_vs_type_distance_baseline:wasted_suppressant:wilcoxon",
+          "p": 0.23366038889458673,
+          "p_holm": 1.0,
+          "p_bh": 0.46732077778917347
+        },
+        {
+          "label": "mixed_capability_vs_default:wasted_suppressant:paired_t",
+          "p": 0.6528869315400487,
+          "p_holm": 1.0,
+          "p_bh": 0.8783248501010348
+        },
+        {
+          "label": "mixed_capability_vs_default:wasted_suppressant:wilcoxon",
+          "p": 0.8783248501010348,
+          "p_holm": 1.0,
+          "p_bh": 0.8783248501010348
+        },
+        {
+          "label": "mixed_distance_vs_default:wasted_suppressant:paired_t",
+          "p": 0.752668486760054,
+          "p_holm": 1.0,
+          "p_bh": 0.8783248501010348
+        },
+        {
+          "label": "mixed_distance_vs_default:wasted_suppressant:wilcoxon",
+          "p": 0.7980880885473998,
+          "p_holm": 1.0,
+          "p_bh": 0.8783248501010348
+        }
+      ]
+    }
+  }
+}

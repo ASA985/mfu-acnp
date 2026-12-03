@@ -11,3 +11,13 @@ texput.log
 ~$*
 
 TSP_template*
+
+# Paper / submission artifacts (not part of the code release)
+lunwen/
+新建文件夹/
+Access-template/
+AGENTS.md
+scripts/
+docs/IEEE_Access_*.md
+mfu_acnp_code.bundle
+*.docx

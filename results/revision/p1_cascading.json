@@ -1,0 +1,622 @@
+{
+  "stock": {
+    "3": {
+      "MFU": {
+        "fire_loss": 3529162.4609524286,
+        "makespan": 145.9,
+        "success_rate": 1.0,
+        "failures_injected": 6,
+        "recovery_success": 0.1,
+        "cooldown_defers": 0,
+        "accelerated_fallbacks": 5.9,
+        "oscillation_events": 0,
+        "mean_recovery_time": 16.203333333333333,
+        "unresolved_fires": 0
+      },
+      "MFU-noCooldown": {
+        "fire_loss": 3529162.4609524286,
+        "makespan": 145.9,
+        "success_rate": 1.0,
+        "failures_injected": 6,
+        "recovery_success": 0.1,
+        "cooldown_defers": 0,
+        "accelerated_fallbacks": 5.9,
+        "oscillation_events": 0,
+        "mean_recovery_time": 16.203333333333333,
+        "unresolved_fires": 0
+      },
+      "C-CNP-zero": {
+        "fire_loss": 3899736.1310056495,
+        "makespan": 114.5,
+        "success_rate": 1.0,
+        "failures_injected": 6,
+        "recovery_success": 0,
+        "cooldown_defers": 0,
+        "accelerated_fallbacks": 0,
+        "oscillation_events": 0,
+        "mean_recovery_time": 1,
+        "unresolved_fires": 0
+      },
+      "Zhang": {
+        "fire_loss": 4397701.960335532,
+        "makespan": 132.4,
+        "success_rate": 1.0,
+        "failures_injected": 6,
+        "recovery_success": 0,
+        "cooldown_defers": 0,
+        "accelerated_fallbacks": 0,
+        "oscillation_events": 0,
+        "mean_recovery_time": 3.06,
+        "unresolved_fires": 0
+      },
+      "CBBA": {
+        "fire_loss": 3733112.721600546,
+        "makespan": 115.7,
+        "success_rate": 1.0,
+        "failures_injected": 6,
+        "recovery_success": 0,
+        "cooldown_defers": 0,
+        "accelerated_fallbacks": 0,
+        "oscillation_events": 0,
+        "mean_recovery_time": 2.09,
+        "unresolved_fires": 0
+      }
+    },
+    "5": {
+      "MFU": {
+        "fire_loss": 4509389.303500287,
+        "makespan": 187.4,
+        "success_rate": 1.0,
+        "failures_injected": 10,
+        "recovery_success": 0.1,
+        "cooldown_defers": 0,
+        "accelerated_fallbacks": 9.9,
+        "oscillation_events": 0,
+        "mean_recovery_time": 25.109920634920634,
+        "unresolved_fires": 0
+      },
+      "MFU-noCooldown": {
+        "fire_loss": 4509389.303500287,
+        "makespan": 187.4,
+        "success_rate": 1.0,
+        "failures_injected": 10,
+        "recovery_success": 0.1,
+        "cooldown_defers": 0,
+        "accelerated_fallbacks": 9.9,
+        "oscillation_events": 0,
+        "mean_recovery_time": 25.109920634920634,
+        "unresolved_fires": 0
+      },
+      "C-CNP-zero": {
+        "fire_loss": 7341232.264048938,
+        "makespan": 173.7,
+        "success_rate": 0.9916666666666667,
+        "failures_injected": 10,
+        "recovery_success": 0,
+        "cooldown_defers": 0,
+        "accelerated_fallbacks": 0,
+        "oscillation_events": 0,
+        "mean_recovery_time": 1,
+        "unresolved_fires": 0
+      },
+      "Zhang": {
+        "fire_loss": 5744941.906312179,
+        "makespan": 182.4,
+        "success_rate": 1.0,
+        "failures_injected": 10,
+        "recovery_success": 0,
+        "cooldown_defers": 0,
+        "accelerated_fallbacks": 0,
+        "oscillation_events": 0,
+        "mean_recovery_time": 12.320833333333333,
+        "unresolved_fires": 0
+      },
+      "CBBA": {
+        "fire_loss": 4030006.889767886,
+        "makespan": 126.9,
+        "success_rate": 1.0,
+        "failures_injected": 10,
+        "recovery_success": 0,
+        "cooldown_defers": 0,
+        "accelerated_fallbacks": 0,
+        "oscillation_events": 0,
+        "mean_recovery_time": 3.0530555555555554,
+        "unresolved_fires": 0
+      }
+    },
+    "10": {
+      "MFU": {
+        "fire_loss": 14431224.181461195,
+        "makespan": 413.7,
+        "success_rate": 0.9916666666666667,
+        "failures_injected": 20,
+        "recovery_success": 0.1,
+        "cooldown_defers": 0.2,
+        "accelerated_fallbacks": 19.7,
+        "oscillation_events": 0.2,
+        "mean_recovery_time": 91.54648351648352,
+        "unresolved_fires": 0
+      },
+      "MFU-noCooldown": {
+        "fire_loss": 14431224.181461195,
+        "makespan": 413.7,
+        "success_rate": 0.9916666666666667,
+        "failures_injected": 20,
+        "recovery_success": 0.1,
+        "cooldown_defers": 0,
+        "accelerated_fallbacks": 19.9,
+        "oscillation_events": 0,
+        "mean_recovery_time": 91.54648351648352,
+        "unresolved_fires": 0
+      },
+      "C-CNP-zero": {
+        "fire_loss": 50287268.63100565,
+        "makespan": 500,
+        "success_rate": 0.5666666666666667,
+        "failures_injected": 20,
+        "recovery_success": 0,
+        "cooldown_defers": 0,
+        "accelerated_fallbacks": 0,
+        "oscillation_events": 0,
+        "mean_recovery_time": 1.7851648351648353,
+        "unresolved_fires": 4
+      },
+      "Zhang": {
+        "fire_loss": 16691522.961711751,
+        "makespan": 374,
+        "success_rate": 0.9916666666666667,
+        "failures_injected": 20,
+        "recovery_success": 0,
+        "cooldown_defers": 0,
+        "accelerated_fallbacks": 0,
+        "oscillation_events": 0,
+        "mean_recovery_time": 56.34077380952381,
+        "unresolved_fires": 0
+      },
+      "CBBA": {
+        "fire_loss": 15514244.309056476,
+        "makespan": 297.6,
+        "success_rate": 1.0,
+        "failures_injected": 20,
+        "recovery_success": 0,
+        "cooldown_defers": 0,
+        "accelerated_fallbacks": 0,
+        "oscillation_events": 0,
+        "mean_recovery_time": 28.108027364792072,
+        "unresolved_fires": 0
+      }
+    }
+  },
+  "dispersed": {
+    "3": {
+      "MFU": {
+        "fire_loss": 1133808.3097400116,
+        "makespan": 89.7,
+        "success_rate": 1.0,
+        "failures_injected": 5.1,
+        "recovery_success": 0.1,
+        "cooldown_defers": 0.2,
+        "accelerated_fallbacks": 4.8,
+        "oscillation_events": 0.2,
+        "mean_recovery_time": 5.001666666666667,
+        "unresolved_fires": 0
+      },
+      "MFU-noCooldown": {
+        "fire_loss": 1133808.3097400116,
+        "makespan": 89.7,
+        "success_rate": 1.0,
+        "failures_injected": 5.1,
+        "recovery_success": 0.1,
+        "cooldown_defers": 0,
+        "accelerated_fallbacks": 5,
+        "oscillation_events": 0,
+        "mean_recovery_time": 5.001666666666667,
+        "unresolved_fires": 0
+      },
+      "C-CNP-zero": {
+        "fire_loss": 1384566.689713793,
+        "makespan": 73.1,
+        "success_rate": 1.0,
+        "failures_injected": 6,
+        "recovery_success": 0,
+        "cooldown_defers": 0,
+        "accelerated_fallbacks": 0,
+        "oscillation_events": 0,
+        "mean_recovery_time": 1,
+        "unresolved_fires": 0
+      },
+      "Zhang": {
+        "fire_loss": 1237402.7618341977,
+        "makespan": 74.3,
+        "success_rate": 1.0,
+        "failures_injected": 5.6,
+        "recovery_success": 0,
+        "cooldown_defers": 0,
+        "accelerated_fallbacks": 0,
+        "oscillation_events": 0,
+        "mean_recovery_time": 2.075,
+        "unresolved_fires": 0
+      },
+      "CBBA": {
+        "fire_loss": 1395237.5852523018,
+        "makespan": 95.6,
+        "success_rate": 1.0,
+        "failures_injected": 5.7,
+        "recovery_success": 0,
+        "cooldown_defers": 0,
+        "accelerated_fallbacks": 0,
+        "oscillation_events": 0,
+        "mean_recovery_time": 5.165,
+        "unresolved_fires": 0
+      }
+    },
+    "5": {
+      "MFU": {
+        "fire_loss": 1643455.6793548223,
+        "makespan": 106.4,
+        "success_rate": 1.0,
+        "failures_injected": 7.8,
+        "recovery_success": 0.1,
+        "cooldown_defers": 0.3,
+        "accelerated_fallbacks": 7.4,
+        "oscillation_events": 0.3,
+        "mean_recovery_time": 7.859523809523809,
+        "unresolved_fires": 0
+      },
+      "MFU-noCooldown": {
+        "fire_loss": 1643455.6793548223,
+        "makespan": 106.4,
+        "success_rate": 1.0,
+        "failures_injected": 7.8,
+        "recovery_success": 0.1,
+        "cooldown_defers": 0,
+        "accelerated_fallbacks": 7.7,
+        "oscillation_events": 0,
+        "mean_recovery_time": 7.859523809523809,
+        "unresolved_fires": 0
+      },
+      "C-CNP-zero": {
+        "fire_loss": 1768306.0955223213,
+        "makespan": 87.2,
+        "success_rate": 1.0,
+        "failures_injected": 10,
+        "recovery_success": 0,
+        "cooldown_defers": 0,
+        "accelerated_fallbacks": 0,
+        "oscillation_events": 0,
+        "mean_recovery_time": 1,
+        "unresolved_fires": 0
+      },
+      "Zhang": {
+        "fire_loss": 1549613.216544049,
+        "makespan": 98.4,
+        "success_rate": 1.0,
+        "failures_injected": 8.8,
+        "recovery_success": 0,
+        "cooldown_defers": 0,
+        "accelerated_fallbacks": 0,
+        "oscillation_events": 0,
+        "mean_recovery_time": 3.540714285714286,
+        "unresolved_fires": 0
+      },
+      "CBBA": {
+        "fire_loss": 1983342.6818625445,
+        "makespan": 111.5,
+        "success_rate": 1.0,
+        "failures_injected": 8.5,
+        "recovery_success": 0,
+        "cooldown_defers": 0,
+        "accelerated_fallbacks": 0,
+        "oscillation_events": 0,
+        "mean_recovery_time": 5.954166666666667,
+        "unresolved_fires": 0
+      }
+    },
+    "10": {
+      "MFU": {
+        "fire_loss": 2991173.1619408773,
+        "makespan": 148.3,
+        "success_rate": 1.0,
+        "failures_injected": 13.5,
+        "recovery_success": 0.1,
+        "cooldown_defers": 0.1,
+        "accelerated_fallbacks": 13.3,
+        "oscillation_events": 0.1,
+        "mean_recovery_time": 13.860238095238095,
+        "unresolved_fires": 0
+      },
+      "MFU-noCooldown": {
+        "fire_loss": 2991173.1619408773,
+        "makespan": 148.3,
+        "success_rate": 1.0,
+        "failures_injected": 13.5,
+        "recovery_success": 0.1,
+        "cooldown_defers": 0,
+        "accelerated_fallbacks": 13.4,
+        "oscillation_events": 0,
+        "mean_recovery_time": 13.860238095238095,
+        "unresolved_fires": 0
+      },
+      "C-CNP-zero": {
+        "fire_loss": 36631316.746910594,
+        "makespan": 500,
+        "success_rate": 0.725,
+        "failures_injected": 19.7,
+        "recovery_success": 0,
+        "cooldown_defers": 0,
+        "accelerated_fallbacks": 0,
+        "oscillation_events": 0,
+        "mean_recovery_time": 2.0652777777777778,
+        "unresolved_fires": 3.3
+      },
+      "Zhang": {
+        "fire_loss": 4407067.097274176,
+        "makespan": 193.8,
+        "success_rate": 1.0,
+        "failures_injected": 14.7,
+        "recovery_success": 0,
+        "cooldown_defers": 0,
+        "accelerated_fallbacks": 0,
+        "oscillation_events": 0,
+        "mean_recovery_time": 25.1047533022533,
+        "unresolved_fires": 0
+      },
+      "CBBA": {
+        "fire_loss": 3820400.4462888236,
+        "makespan": 143.4,
+        "success_rate": 1.0,
+        "failures_injected": 13.6,
+        "recovery_success": 0,
+        "cooldown_defers": 0,
+        "accelerated_fallbacks": 0,
+        "oscillation_events": 0,
+        "mean_recovery_time": 10.594444444444445,
+        "unresolved_fires": 0
+      }
+    }
+  },
+  "scarce_heavy": {
+    "3": {
+      "MFU": {
+        "fire_loss": 2093354.3884390069,
+        "makespan": 120.1,
+        "success_rate": 1.0,
+        "failures_injected": 6,
+        "recovery_success": 0,
+        "cooldown_defers": 0,
+        "accelerated_fallbacks": 6,
+        "oscillation_events": 0,
+        "mean_recovery_time": 11.39,
+        "unresolved_fires": 0
+      },
+      "MFU-noCooldown": {
+        "fire_loss": 2093354.3884390069,
+        "makespan": 120.1,
+        "success_rate": 1.0,
+        "failures_injected": 6,
+        "recovery_success": 0,
+        "cooldown_defers": 0,
+        "accelerated_fallbacks": 6,
+        "oscillation_events": 0,
+        "mean_recovery_time": 11.39,
+        "unresolved_fires": 0
+      },
+      "C-CNP-zero": {
+        "fire_loss": 5035771.990301378,
+        "makespan": 206.9,
+        "success_rate": 0.975,
+        "failures_injected": 6,
+        "recovery_success": 0,
+        "cooldown_defers": 0,
+        "accelerated_fallbacks": 0,
+        "oscillation_events": 0,
+        "mean_recovery_time": 1,
+        "unresolved_fires": 0.1
+      },
+      "Zhang": {
+        "fire_loss": 3057517.9102508654,
+        "makespan": 112.3,
+        "success_rate": 1.0,
+        "failures_injected": 6,
+        "recovery_success": 0,
+        "cooldown_defers": 0,
+        "accelerated_fallbacks": 0,
+        "oscillation_events": 0,
+        "mean_recovery_time": 5.4,
+        "unresolved_fires": 0
+      },
+      "CBBA": {
+        "fire_loss": 4259364.949937067,
+        "makespan": 136.7,
+        "success_rate": 1.0,
+        "failures_injected": 5.9,
+        "recovery_success": 0,
+        "cooldown_defers": 0,
+        "accelerated_fallbacks": 0,
+        "oscillation_events": 0,
+        "mean_recovery_time": 6.903333333333333,
+        "unresolved_fires": 0
+      }
+    },
+    "5": {
+      "MFU": {
+        "fire_loss": 3293083.6727255965,
+        "makespan": 151.5,
+        "success_rate": 1.0,
+        "failures_injected": 9.8,
+        "recovery_success": 0,
+        "cooldown_defers": 0,
+        "accelerated_fallbacks": 9.8,
+        "oscillation_events": 0,
+        "mean_recovery_time": 17.1359126984127,
+        "unresolved_fires": 0
+      },
+      "MFU-noCooldown": {
+        "fire_loss": 3293083.6727255965,
+        "makespan": 151.5,
+        "success_rate": 1.0,
+        "failures_injected": 9.8,
+        "recovery_success": 0,
+        "cooldown_defers": 0,
+        "accelerated_fallbacks": 9.8,
+        "oscillation_events": 0,
+        "mean_recovery_time": 17.1359126984127,
+        "unresolved_fires": 0
+      },
+      "C-CNP-zero": {
+        "fire_loss": 13260773.655143019,
+        "makespan": 463.4,
+        "success_rate": 0.875,
+        "failures_injected": 10,
+        "recovery_success": 0,
+        "cooldown_defers": 0,
+        "accelerated_fallbacks": 0,
+        "oscillation_events": 0,
+        "mean_recovery_time": 1.4333333333333333,
+        "unresolved_fires": 1
+      },
+      "Zhang": {
+        "fire_loss": 4446957.965136217,
+        "makespan": 142.8,
+        "success_rate": 1.0,
+        "failures_injected": 10,
+        "recovery_success": 0,
+        "cooldown_defers": 0,
+        "accelerated_fallbacks": 0,
+        "oscillation_events": 0,
+        "mean_recovery_time": 10.916984126984127,
+        "unresolved_fires": 0
+      },
+      "CBBA": {
+        "fire_loss": 6266746.291997695,
+        "makespan": 172.2,
+        "success_rate": 1.0,
+        "failures_injected": 9.3,
+        "recovery_success": 0,
+        "cooldown_defers": 0,
+        "accelerated_fallbacks": 0,
+        "oscillation_events": 0,
+        "mean_recovery_time": 10.952619047619047,
+        "unresolved_fires": 0
+      }
+    },
+    "10": {
+      "MFU": {
+        "fire_loss": 9951789.006423978,
+        "makespan": 290.8,
+        "success_rate": 1.0,
+        "failures_injected": 17.7,
+        "recovery_success": 0,
+        "cooldown_defers": 0,
+        "accelerated_fallbacks": 17.7,
+        "oscillation_events": 0,
+        "mean_recovery_time": 56.705188145188146,
+        "unresolved_fires": 0
+      },
+      "MFU-noCooldown": {
+        "fire_loss": 9951789.006423978,
+        "makespan": 290.8,
+        "success_rate": 1.0,
+        "failures_injected": 17.7,
+        "recovery_success": 0,
+        "cooldown_defers": 0,
+        "accelerated_fallbacks": 17.7,
+        "oscillation_events": 0,
+        "mean_recovery_time": 56.705188145188146,
+        "unresolved_fires": 0
+      },
+      "C-CNP-zero": {
+        "fire_loss": 70218100.93242371,
+        "makespan": 500,
+        "success_rate": 0.525,
+        "failures_injected": 19.9,
+        "recovery_success": 0,
+        "cooldown_defers": 0,
+        "accelerated_fallbacks": 0,
+        "oscillation_events": 0,
+        "mean_recovery_time": 3.0288383838383837,
+        "unresolved_fires": 4.8
+      },
+      "Zhang": {
+        "fire_loss": 17570753.174953282,
+        "makespan": 307.4,
+        "success_rate": 1.0,
+        "failures_injected": 17.6,
+        "recovery_success": 0,
+        "cooldown_defers": 0,
+        "accelerated_fallbacks": 0,
+        "oscillation_events": 0,
+        "mean_recovery_time": 55.41426406926407,
+        "unresolved_fires": 0
+      },
+      "CBBA": {
+        "fire_loss": 12707911.033876231,
+        "makespan": 245.8,
+        "success_rate": 1.0,
+        "failures_injected": 14.7,
+        "recovery_success": 0,
+        "cooldown_defers": 0,
+        "accelerated_fallbacks": 0,
+        "oscillation_events": 0,
+        "mean_recovery_time": 24.69010101010101,
+        "unresolved_fires": 0
+      }
+    }
+  },
+  "repeated_interruptions": {
+    "stock": {
+      "MFU": {
+        "fire_loss": 2260003.7675522394,
+        "makespan": 75.5,
+        "success_rate": 1.0,
+        "cooldown_defers": 4,
+        "replacements": 1,
+        "oscillation_events": 4
+      },
+      "MFU-noCooldown": {
+        "fire_loss": 2226323.7675522394,
+        "makespan": 75.5,
+        "success_rate": 1.0,
+        "cooldown_defers": 0,
+        "replacements": 5,
+        "oscillation_events": 0
+      }
+    },
+    "dispersed": {
+      "MFU": {
+        "fire_loss": 999459.7515054704,
+        "makespan": 65.5,
+        "success_rate": 1.0,
+        "cooldown_defers": 4,
+        "replacements": 1,
+        "oscillation_events": 4
+      },
+      "MFU-noCooldown": {
+        "fire_loss": 929779.7515054704,
+        "makespan": 60.2,
+        "success_rate": 1.0,
+        "cooldown_defers": 0,
+        "replacements": 4.9,
+        "oscillation_events": 0
+      }
+    },
+    "scarce_heavy": {
+      "MFU": {
+        "fire_loss": 1421021.369460407,
+        "makespan": 62.2,
+        "success_rate": 1.0,
+        "cooldown_defers": 4,
+        "replacements": 1,
+        "oscillation_events": 4
+      },
+      "MFU-noCooldown": {
+        "fire_loss": 1375709.0711870487,
+        "makespan": 59.4,
+        "success_rate": 1.0,
+        "cooldown_defers": 0,
+        "replacements": 4.8,
+        "oscillation_events": 0
+      }
+    }
+  }
+}

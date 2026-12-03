@@ -1,0 +1,214 @@
+{
+  "stock": {
+    "inf": {
+      "MFU-soft": {
+        "fire_loss": 2809233.397942007,
+        "makespan": 92.8,
+        "success_rate": 1.0,
+        "forced_returns": 0
+      },
+      "C-CNP-zero": {
+        "fire_loss": 3175596.7640489377,
+        "makespan": 86.3,
+        "success_rate": 1.0,
+        "forced_returns": 0
+      },
+      "Zhang": {
+        "fire_loss": 3217098.571301382,
+        "makespan": 100.4,
+        "success_rate": 1.0,
+        "forced_returns": 0
+      },
+      "CBBA": {
+        "fire_loss": 3258932.8860911597,
+        "makespan": 103,
+        "success_rate": 1.0,
+        "forced_returns": 0
+      }
+    },
+    "200": {
+      "MFU-soft": {
+        "fire_loss": 2809233.397942007,
+        "makespan": 92.8,
+        "success_rate": 1.0,
+        "forced_returns": 0
+      },
+      "C-CNP-zero": {
+        "fire_loss": 3175596.7640489377,
+        "makespan": 86.3,
+        "success_rate": 1.0,
+        "forced_returns": 0
+      },
+      "Zhang": {
+        "fire_loss": 3217098.571301382,
+        "makespan": 100.4,
+        "success_rate": 1.0,
+        "forced_returns": 0
+      },
+      "CBBA": {
+        "fire_loss": 3258932.8860911597,
+        "makespan": 103,
+        "success_rate": 1.0,
+        "forced_returns": 0
+      }
+    },
+    "100": {
+      "MFU-soft": {
+        "fire_loss": 2811265.397942007,
+        "makespan": 92.9,
+        "success_rate": 1.0,
+        "forced_returns": 0.2
+      },
+      "C-CNP-zero": {
+        "fire_loss": 3175596.7640489377,
+        "makespan": 86.3,
+        "success_rate": 1.0,
+        "forced_returns": 0
+      },
+      "Zhang": {
+        "fire_loss": 3655018.571301382,
+        "makespan": 118.1,
+        "success_rate": 1.0,
+        "forced_returns": 0.9
+      },
+      "CBBA": {
+        "fire_loss": 4101524.8860911597,
+        "makespan": 133.1,
+        "success_rate": 1.0,
+        "forced_returns": 1.7
+      }
+    },
+    "50": {
+      "MFU-soft": {
+        "fire_loss": 47354263.89794201,
+        "makespan": 491,
+        "success_rate": 0.65,
+        "forced_returns": 126.7
+      },
+      "C-CNP-zero": {
+        "fire_loss": 102461770.76404893,
+        "makespan": 500,
+        "success_rate": 0.058333333333333334,
+        "forced_returns": 19
+      },
+      "Zhang": {
+        "fire_loss": 44761676.571301386,
+        "makespan": 500,
+        "success_rate": 0.7,
+        "forced_returns": 116.1
+      },
+      "CBBA": {
+        "fire_loss": 54972181.386091165,
+        "makespan": 492.4,
+        "success_rate": 0.8,
+        "forced_returns": 108.5
+      }
+    }
+  },
+  "scarce_heavy": {
+    "inf": {
+      "MFU-soft": {
+        "fire_loss": 1247554.0920294237,
+        "makespan": 56.1,
+        "success_rate": 1.0,
+        "forced_returns": 0
+      },
+      "C-CNP-zero": {
+        "fire_loss": 1725272.4370330793,
+        "makespan": 61.2,
+        "success_rate": 1.0,
+        "forced_returns": 0
+      },
+      "Zhang": {
+        "fire_loss": 1635928.923763243,
+        "makespan": 65,
+        "success_rate": 1.0,
+        "forced_returns": 0
+      },
+      "CBBA": {
+        "fire_loss": 2584376.5477575352,
+        "makespan": 100.8,
+        "success_rate": 1.0,
+        "forced_returns": 0
+      }
+    },
+    "200": {
+      "MFU-soft": {
+        "fire_loss": 1247554.0920294237,
+        "makespan": 56.1,
+        "success_rate": 1.0,
+        "forced_returns": 0
+      },
+      "C-CNP-zero": {
+        "fire_loss": 1725272.4370330793,
+        "makespan": 61.2,
+        "success_rate": 1.0,
+        "forced_returns": 0
+      },
+      "Zhang": {
+        "fire_loss": 1635928.923763243,
+        "makespan": 65,
+        "success_rate": 1.0,
+        "forced_returns": 0
+      },
+      "CBBA": {
+        "fire_loss": 2584376.5477575352,
+        "makespan": 100.8,
+        "success_rate": 1.0,
+        "forced_returns": 0
+      }
+    },
+    "100": {
+      "MFU-soft": {
+        "fire_loss": 1247554.0920294237,
+        "makespan": 56.1,
+        "success_rate": 1.0,
+        "forced_returns": 0
+      },
+      "C-CNP-zero": {
+        "fire_loss": 1725272.4370330793,
+        "makespan": 61.2,
+        "success_rate": 1.0,
+        "forced_returns": 0
+      },
+      "Zhang": {
+        "fire_loss": 1635928.923763243,
+        "makespan": 65,
+        "success_rate": 1.0,
+        "forced_returns": 0
+      },
+      "CBBA": {
+        "fire_loss": 2584376.5477575352,
+        "makespan": 100.8,
+        "success_rate": 1.0,
+        "forced_returns": 0
+      }
+    },
+    "50": {
+      "MFU-soft": {
+        "fire_loss": 2448987.5920294235,
+        "makespan": 147.1,
+        "success_rate": 0.9916666666666667,
+        "forced_returns": 18.2
+      },
+      "C-CNP-zero": {
+        "fire_loss": 54605544.43703308,
+        "makespan": 500,
+        "success_rate": 0.6416666666666666,
+        "forced_returns": 9.4
+      },
+      "Zhang": {
+        "fire_loss": 6633892.9237632435,
+        "makespan": 178.6,
+        "success_rate": 0.9833333333333333,
+        "forced_returns": 28.8
+      },
+      "CBBA": {
+        "fire_loss": 8827352.547757536,
+        "makespan": 227.4,
+        "success_rate": 0.9833333333333333,
+        "forced_returns": 37.2
+      }
+    }
+  }
+}

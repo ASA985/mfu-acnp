@@ -1,0 +1,310 @@
+{
+  "stock": {
+    "0.0": {
+      "MFU-soft": {
+        "fire_loss": 2809233.397942007,
+        "high_risk_loss_true": 1990484.707565691,
+        "makespan": 92.8,
+        "success_rate": 1.0,
+        "misclassified": 0,
+        "type_match_true": 0.3416666666666667,
+        "type_match_perceived": 0.3416666666666667
+      },
+      "C-CNP-zero": {
+        "fire_loss": 3175596.7640489377,
+        "high_risk_loss_true": 2090100.707565691,
+        "makespan": 86.3,
+        "success_rate": 1.0,
+        "misclassified": 0,
+        "type_match_true": 0.35833333333333334,
+        "type_match_perceived": 0.35833333333333334
+      },
+      "Zhang": {
+        "fire_loss": 3217098.571301382,
+        "high_risk_loss_true": 2465764.707565691,
+        "makespan": 100.4,
+        "success_rate": 1.0,
+        "misclassified": 0,
+        "type_match_true": 0.43333333333333335,
+        "type_match_perceived": 0.43333333333333335
+      },
+      "CBBA": {
+        "fire_loss": 3258932.8860911597,
+        "high_risk_loss_true": 2595732.707565691,
+        "makespan": 103,
+        "success_rate": 1.0,
+        "misclassified": 0,
+        "type_match_true": 0.7833333333333333,
+        "type_match_perceived": 0.7833333333333333
+      }
+    },
+    "0.1": {
+      "MFU-soft": {
+        "fire_loss": 2787066.3866682695,
+        "high_risk_loss_true": 1948068.707565691,
+        "makespan": 90.5,
+        "success_rate": 1.0,
+        "misclassified": 1.3,
+        "type_match_true": 0.35,
+        "type_match_perceived": 0.35
+      },
+      "C-CNP-zero": {
+        "fire_loss": 3175596.7640489377,
+        "high_risk_loss_true": 2090100.707565691,
+        "makespan": 86.3,
+        "success_rate": 1.0,
+        "misclassified": 1.3,
+        "type_match_true": 0.35833333333333334,
+        "type_match_perceived": 0.35
+      },
+      "Zhang": {
+        "fire_loss": 3403006.129400839,
+        "high_risk_loss_true": 2647684.707565691,
+        "makespan": 104.3,
+        "success_rate": 1.0,
+        "misclassified": 1.3,
+        "type_match_true": 0.43333333333333335,
+        "type_match_perceived": 0.43333333333333335
+      },
+      "CBBA": {
+        "fire_loss": 3436729.507479854,
+        "high_risk_loss_true": 2743364.707565691,
+        "makespan": 106.1,
+        "success_rate": 1.0,
+        "misclassified": 1.3,
+        "type_match_true": 0.6166666666666667,
+        "type_match_perceived": 0.6583333333333333
+      }
+    },
+    "0.2": {
+      "MFU-soft": {
+        "fire_loss": 2809075.996935098,
+        "high_risk_loss_true": 1945748.707565691,
+        "makespan": 91.6,
+        "success_rate": 1.0,
+        "misclassified": 2.9,
+        "type_match_true": 0.3666666666666667,
+        "type_match_perceived": 0.45
+      },
+      "C-CNP-zero": {
+        "fire_loss": 3175596.7640489377,
+        "high_risk_loss_true": 2090100.707565691,
+        "makespan": 86.3,
+        "success_rate": 1.0,
+        "misclassified": 2.9,
+        "type_match_true": 0.35833333333333334,
+        "type_match_perceived": 0.31666666666666665
+      },
+      "Zhang": {
+        "fire_loss": 3718354.83344512,
+        "high_risk_loss_true": 2964612.707565691,
+        "makespan": 111.1,
+        "success_rate": 1.0,
+        "misclassified": 2.9,
+        "type_match_true": 0.43333333333333335,
+        "type_match_perceived": 0.4166666666666667
+      },
+      "CBBA": {
+        "fire_loss": 3705366.977104747,
+        "high_risk_loss_true": 2980564.707565691,
+        "makespan": 113.6,
+        "success_rate": 1.0,
+        "misclassified": 2.9,
+        "type_match_true": 0.6,
+        "type_match_perceived": 0.65
+      }
+    },
+    "0.3": {
+      "MFU-soft": {
+        "fire_loss": 2896208.378232054,
+        "high_risk_loss_true": 2016020.707565691,
+        "makespan": 95.5,
+        "success_rate": 1.0,
+        "misclassified": 4.2,
+        "type_match_true": 0.31666666666666665,
+        "type_match_perceived": 0.425
+      },
+      "C-CNP-zero": {
+        "fire_loss": 3175596.7640489377,
+        "high_risk_loss_true": 2090100.707565691,
+        "makespan": 86.3,
+        "success_rate": 1.0,
+        "misclassified": 4.2,
+        "type_match_true": 0.35833333333333334,
+        "type_match_perceived": 0.24166666666666667
+      },
+      "Zhang": {
+        "fire_loss": 3733362.423866453,
+        "high_risk_loss_true": 2976644.7075656913,
+        "makespan": 113.6,
+        "success_rate": 1.0,
+        "misclassified": 4.2,
+        "type_match_true": 0.425,
+        "type_match_perceived": 0.38333333333333336
+      },
+      "CBBA": {
+        "fire_loss": 3666984.4923160304,
+        "high_risk_loss_true": 2912116.7075656913,
+        "makespan": 112.2,
+        "success_rate": 1.0,
+        "misclassified": 4.2,
+        "type_match_true": 0.49166666666666664,
+        "type_match_perceived": 0.5416666666666666
+      }
+    }
+  },
+  "scarce_heavy": {
+    "0.0": {
+      "MFU-soft": {
+        "fire_loss": 1247554.0920294237,
+        "high_risk_loss_true": 820854.9858216228,
+        "makespan": 56.1,
+        "success_rate": 1.0,
+        "misclassified": 0,
+        "type_match_true": 0.35833333333333334,
+        "type_match_perceived": 0.35833333333333334
+      },
+      "C-CNP-zero": {
+        "fire_loss": 1725272.4370330793,
+        "high_risk_loss_true": 1268395.4276854766,
+        "makespan": 61.2,
+        "success_rate": 1.0,
+        "misclassified": 0,
+        "type_match_true": 0.4083333333333333,
+        "type_match_perceived": 0.4083333333333333
+      },
+      "Zhang": {
+        "fire_loss": 1635928.923763243,
+        "high_risk_loss_true": 1341878.2992451685,
+        "makespan": 65,
+        "success_rate": 1.0,
+        "misclassified": 0,
+        "type_match_true": 0.24166666666666667,
+        "type_match_perceived": 0.24166666666666667
+      },
+      "CBBA": {
+        "fire_loss": 2584376.5477575352,
+        "high_risk_loss_true": 2401099.4276854764,
+        "makespan": 100.8,
+        "success_rate": 1.0,
+        "misclassified": 0,
+        "type_match_true": 0.275,
+        "type_match_perceived": 0.275
+      }
+    },
+    "0.1": {
+      "MFU-soft": {
+        "fire_loss": 1349908.722607737,
+        "high_risk_loss_true": 948025.9713055171,
+        "makespan": 57.4,
+        "success_rate": 1.0,
+        "misclassified": 1.3,
+        "type_match_true": 0.325,
+        "type_match_perceived": 0.35833333333333334
+      },
+      "C-CNP-zero": {
+        "fire_loss": 1725272.4370330793,
+        "high_risk_loss_true": 1268395.4276854766,
+        "makespan": 61.2,
+        "success_rate": 1.0,
+        "misclassified": 1.3,
+        "type_match_true": 0.4083333333333333,
+        "type_match_perceived": 0.39166666666666666
+      },
+      "Zhang": {
+        "fire_loss": 1743968.198082678,
+        "high_risk_loss_true": 1448406.345076788,
+        "makespan": 71.4,
+        "success_rate": 1.0,
+        "misclassified": 1.3,
+        "type_match_true": 0.2583333333333333,
+        "type_match_perceived": 0.2583333333333333
+      },
+      "CBBA": {
+        "fire_loss": 2889333.395444675,
+        "high_risk_loss_true": 2686763.4276854764,
+        "makespan": 105.8,
+        "success_rate": 1.0,
+        "misclassified": 1.3,
+        "type_match_true": 0.3,
+        "type_match_perceived": 0.3
+      }
+    },
+    "0.2": {
+      "MFU-soft": {
+        "fire_loss": 1357324.1376613774,
+        "high_risk_loss_true": 976934.5844697092,
+        "makespan": 56.8,
+        "success_rate": 1.0,
+        "misclassified": 2.9,
+        "type_match_true": 0.3,
+        "type_match_perceived": 0.3416666666666667
+      },
+      "C-CNP-zero": {
+        "fire_loss": 1725272.4370330793,
+        "high_risk_loss_true": 1268395.4276854766,
+        "makespan": 61.2,
+        "success_rate": 1.0,
+        "misclassified": 2.9,
+        "type_match_true": 0.4083333333333333,
+        "type_match_perceived": 0.4
+      },
+      "Zhang": {
+        "fire_loss": 1917904.151695172,
+        "high_risk_loss_true": 1636662.345076788,
+        "makespan": 76.3,
+        "success_rate": 1.0,
+        "misclassified": 2.9,
+        "type_match_true": 0.29166666666666663,
+        "type_match_perceived": 0.3
+      },
+      "CBBA": {
+        "fire_loss": 2774374.6649613474,
+        "high_risk_loss_true": 2554820.1447357396,
+        "makespan": 103.9,
+        "success_rate": 1.0,
+        "misclassified": 2.9,
+        "type_match_true": 0.2916666666666667,
+        "type_match_perceived": 0.325
+      }
+    },
+    "0.3": {
+      "MFU-soft": {
+        "fire_loss": 1310307.888351595,
+        "high_risk_loss_true": 940789.6323548853,
+        "makespan": 55.4,
+        "success_rate": 1.0,
+        "misclassified": 4.2,
+        "type_match_true": 0.3416666666666667,
+        "type_match_perceived": 0.375
+      },
+      "C-CNP-zero": {
+        "fire_loss": 1725272.4370330793,
+        "high_risk_loss_true": 1268395.4276854766,
+        "makespan": 61.2,
+        "success_rate": 1.0,
+        "misclassified": 4.2,
+        "type_match_true": 0.4083333333333333,
+        "type_match_perceived": 0.3333333333333333
+      },
+      "Zhang": {
+        "fire_loss": 2381030.706354617,
+        "high_risk_loss_true": 2106661.9443569826,
+        "makespan": 96.9,
+        "success_rate": 1.0,
+        "misclassified": 4.2,
+        "type_match_true": 0.31666666666666665,
+        "type_match_perceived": 0.26666666666666666
+      },
+      "CBBA": {
+        "fire_loss": 3256157.010670999,
+        "high_risk_loss_true": 3052011.4276854764,
+        "makespan": 113.4,
+        "success_rate": 1.0,
+        "misclassified": 4.2,
+        "type_match_true": 0.26666666666666666,
+        "type_match_perceived": 0.2833333333333333
+      }
+    }
+  }
+}

@@ -1,0 +1,354 @@
+{
+  "legacy": {
+    "MFU-soft": {
+      "fire_loss": 2837924.4932944947,
+      "high_risk_loss": 2004656.3512039853,
+      "makespan": 92.8,
+      "success_rate": 1.0,
+      "wasted_suppressant": 16.8,
+      "communication": 897.2,
+      "runtime_s": 0.002424965299178439
+    },
+    "MFU-strict": {
+      "fire_loss": 3276740.4866559673,
+      "high_risk_loss": 2609904.3512039855,
+      "makespan": 103,
+      "success_rate": 1.0,
+      "wasted_suppressant": 14.1,
+      "communication": 608.1,
+      "runtime_s": 0.002009865600393823
+    },
+    "C-CNP-zero": {
+      "fire_loss": 3204911.5939404024,
+      "high_risk_loss": 2104272.3512039855,
+      "makespan": 86.3,
+      "success_rate": 1.0,
+      "wasted_suppressant": 6.3,
+      "communication": 379.9,
+      "runtime_s": 0.000420528799713793
+    },
+    "Zhang": {
+      "fire_loss": 3245130.534094199,
+      "high_risk_loss": 2479936.3512039855,
+      "makespan": 100.4,
+      "success_rate": 1.0,
+      "wasted_suppressant": 22.4,
+      "communication": 1172.7,
+      "runtime_s": 0.0011603256998569123
+    },
+    "CBBA": {
+      "fire_loss": 3286922.8093368853,
+      "high_risk_loss": 2609904.3512039855,
+      "makespan": 103,
+      "success_rate": 1.0,
+      "wasted_suppressant": 15.5,
+      "communication": 747,
+      "runtime_s": 0.0014057762995435042
+    },
+    "DCTA": {
+      "fire_loss": 3650511.5939404024,
+      "high_risk_loss": 2765008.3512039855,
+      "makespan": 105.1,
+      "success_rate": 1.0,
+      "wasted_suppressant": 14.6,
+      "communication": 520.8,
+      "runtime_s": 0.000614889200005564
+    },
+    "Greedy": {
+      "fire_loss": 68217052.69510104,
+      "high_risk_loss": 46944128.351203986,
+      "makespan": 500,
+      "success_rate": 0.48333333333333334,
+      "wasted_suppressant": 4.6,
+      "communication": 298.8,
+      "runtime_s": 0.010504174901234365
+    }
+  },
+  "wind": {
+    "MFU-soft": {
+      "fire_loss": 3244721.064546204,
+      "high_risk_loss": 2293178.7218168746,
+      "makespan": 92.8,
+      "success_rate": 1.0,
+      "wasted_suppressant": 17.0,
+      "communication": 897.8,
+      "runtime_s": 0.0023214421004922768
+    },
+    "MFU-strict": {
+      "fire_loss": 3749118.550494342,
+      "high_risk_loss": 2991556.3218168747,
+      "makespan": 103,
+      "success_rate": 1.0,
+      "wasted_suppressant": 14.1,
+      "communication": 608.1,
+      "runtime_s": 0.0019971676998466136
+    },
+    "C-CNP-zero": {
+      "fire_loss": 3652486.66115422,
+      "high_risk_loss": 2404317.9218168748,
+      "makespan": 86.3,
+      "success_rate": 1.0,
+      "wasted_suppressant": 6.3,
+      "communication": 379.9,
+      "runtime_s": 0.0004101487011212157
+    },
+    "Zhang": {
+      "fire_loss": 3709472.62775245,
+      "high_risk_loss": 2840954.7218168746,
+      "makespan": 100.4,
+      "success_rate": 1.0,
+      "wasted_suppressant": 22.4,
+      "communication": 1172.7,
+      "runtime_s": 0.0011280420998446062
+    },
+    "CBBA": {
+      "fire_loss": 3760697.2266480317,
+      "high_risk_loss": 2991556.3218168747,
+      "makespan": 103,
+      "success_rate": 1.0,
+      "wasted_suppressant": 15.5,
+      "communication": 747,
+      "runtime_s": 0.0013969473998258763
+    },
+    "DCTA": {
+      "fire_loss": 4174286.66115422,
+      "high_risk_loss": 3169761.1218168745,
+      "makespan": 105.1,
+      "success_rate": 1.0,
+      "wasted_suppressant": 14.6,
+      "communication": 520.8,
+      "runtime_s": 0.0005942945002061605
+    },
+    "Greedy": {
+      "fire_loss": 80500590.17038138,
+      "high_risk_loss": 55473265.12181687,
+      "makespan": 500,
+      "success_rate": 0.48333333333333334,
+      "wasted_suppressant": 4.6,
+      "communication": 298.8,
+      "runtime_s": 0.01030760310268306
+    }
+  },
+  "terrain": {
+    "MFU-soft": {
+      "fire_loss": 2955928.6507123467,
+      "high_risk_loss": 2051864.376011248,
+      "makespan": 85,
+      "success_rate": 1.0,
+      "wasted_suppressant": 15.2,
+      "communication": 917.1,
+      "runtime_s": 0.0023591538001710433
+    },
+    "MFU-strict": {
+      "fire_loss": 3470057.005680998,
+      "high_risk_loss": 2768872.7575104935,
+      "makespan": 98.8,
+      "success_rate": 1.0,
+      "wasted_suppressant": 15.2,
+      "communication": 611.6,
+      "runtime_s": 0.0018880871991314053
+    },
+    "C-CNP-zero": {
+      "fire_loss": 3346648.360398999,
+      "high_risk_loss": 2184365.4801513916,
+      "makespan": 82.9,
+      "success_rate": 1.0,
+      "wasted_suppressant": 7.3,
+      "communication": 380.5,
+      "runtime_s": 0.0004025330009426398
+    },
+    "Zhang": {
+      "fire_loss": 3394824.302642644,
+      "high_risk_loss": 2571309.095937289,
+      "makespan": 94.8,
+      "success_rate": 1.0,
+      "wasted_suppressant": 23.3,
+      "communication": 1176.3,
+      "runtime_s": 0.0011213910996957567
+    },
+    "CBBA": {
+      "fire_loss": 3477782.075748557,
+      "high_risk_loss": 2766445.019463064,
+      "makespan": 98.7,
+      "success_rate": 1.0,
+      "wasted_suppressant": 14.4,
+      "communication": 744.4,
+      "runtime_s": 0.001411691099838208
+    },
+    "DCTA": {
+      "fire_loss": 3953082.052082105,
+      "high_risk_loss": 3015814.1478175786,
+      "makespan": 102.1,
+      "success_rate": 1.0,
+      "wasted_suppressant": 14.6,
+      "communication": 524.1,
+      "runtime_s": 0.0006109453998760728
+    },
+    "Greedy": {
+      "fire_loss": 79057527.89420538,
+      "high_risk_loss": 55739646.08288421,
+      "makespan": 500,
+      "success_rate": 0.425,
+      "wasted_suppressant": 3.1,
+      "communication": 273.6,
+      "runtime_s": 0.014160951900794316
+    }
+  },
+  "nonlinear": {
+    "MFU-soft": {
+      "fire_loss": 2637126.4973368314,
+      "high_risk_loss": 1882004.1232183368,
+      "makespan": 92.8,
+      "success_rate": 1.0,
+      "wasted_suppressant": 16.8,
+      "communication": 897.2,
+      "runtime_s": 0.0024620700000923534
+    },
+    "MFU-strict": {
+      "fire_loss": 3078262.0274420353,
+      "high_risk_loss": 2487736.5979719926,
+      "makespan": 103,
+      "success_rate": 1.0,
+      "wasted_suppressant": 14.1,
+      "communication": 608.1,
+      "runtime_s": 0.0021437649005747518
+    },
+    "C-CNP-zero": {
+      "fire_loss": 2998837.2470163037,
+      "high_risk_loss": 1981465.7083443734,
+      "makespan": 86.3,
+      "success_rate": 1.0,
+      "wasted_suppressant": 6.3,
+      "communication": 379.9,
+      "runtime_s": 0.0004387088019939256
+    },
+    "Zhang": {
+      "fire_loss": 3048512.3158016675,
+      "high_risk_loss": 2357408.7436474203,
+      "makespan": 100.4,
+      "success_rate": 1.0,
+      "wasted_suppressant": 22.4,
+      "communication": 1172.7,
+      "runtime_s": 0.0011329275996104116
+    },
+    "CBBA": {
+      "fire_loss": 3092167.703285044,
+      "high_risk_loss": 2487736.5979719926,
+      "makespan": 103,
+      "success_rate": 1.0,
+      "wasted_suppressant": 15.5,
+      "communication": 747,
+      "runtime_s": 0.0014193284002431028
+    },
+    "DCTA": {
+      "fire_loss": 3447756.082990017,
+      "high_risk_loss": 2643038.882916093,
+      "makespan": 105.1,
+      "success_rate": 1.0,
+      "wasted_suppressant": 14.6,
+      "communication": 520.8,
+      "runtime_s": 0.0006207932002325834
+    },
+    "Greedy": {
+      "fire_loss": 68022291.66661602,
+      "high_risk_loss": 46826500.04605064,
+      "makespan": 500,
+      "success_rate": 0.48333333333333334,
+      "wasted_suppressant": 4.6,
+      "communication": 298.8,
+      "runtime_s": 0.010471945798781235
+    }
+  },
+  "combined": {
+    "MFU-soft": {
+      "fire_loss": 3202691.4535460607,
+      "high_risk_loss": 2246037.6319975844,
+      "makespan": 85,
+      "success_rate": 1.0,
+      "wasted_suppressant": 15.2,
+      "communication": 917.1,
+      "runtime_s": 0.002364449800188595
+    },
+    "MFU-strict": {
+      "fire_loss": 3801494.4171440643,
+      "high_risk_loss": 3075905.006038031,
+      "makespan": 98.8,
+      "success_rate": 1.0,
+      "wasted_suppressant": 15.2,
+      "communication": 611.6,
+      "runtime_s": 0.0019187667003279785
+    },
+    "C-CNP-zero": {
+      "fire_loss": 3640948.0521434066,
+      "high_risk_loss": 2394857.0919235847,
+      "makespan": 82.9,
+      "success_rate": 1.0,
+      "wasted_suppressant": 7.3,
+      "communication": 380.5,
+      "runtime_s": 0.00040423300069960535
+    },
+    "Zhang": {
+      "fire_loss": 3712598.3096934697,
+      "high_risk_loss": 2846110.9395050313,
+      "makespan": 94.8,
+      "success_rate": 1.0,
+      "wasted_suppressant": 23.3,
+      "communication": 1176.3,
+      "runtime_s": 0.001113124600124138
+    },
+    "CBBA": {
+      "fire_loss": 3812191.6178876706,
+      "high_risk_loss": 3073080.335887246,
+      "makespan": 98.7,
+      "success_rate": 1.0,
+      "wasted_suppressant": 14.4,
+      "communication": 744.4,
+      "runtime_s": 0.0014283536001130416
+    },
+    "DCTA": {
+      "fire_loss": 4353841.174876641,
+      "high_risk_loss": 3361819.9093396263,
+      "makespan": 102.1,
+      "success_rate": 1.0,
+      "wasted_suppressant": 14.6,
+      "communication": 524.1,
+      "runtime_s": 0.0006110221004746563
+    },
+    "Greedy": {
+      "fire_loss": 93342052.70543939,
+      "high_risk_loss": 65908365.89026073,
+      "makespan": 500,
+      "success_rate": 0.425,
+      "wasted_suppressant": 3.1,
+      "communication": 273.6,
+      "runtime_s": 0.014233514001443837
+    }
+  },
+  "mfu_sensitivity_vs_legacy_pct": {
+    "legacy": {
+      "fire_loss": 0.0,
+      "high_risk_loss": 0.0,
+      "makespan": 0.0
+    },
+    "wind": {
+      "fire_loss": 14.334298611992555,
+      "high_risk_loss": 14.392610007176762,
+      "makespan": 0.0
+    },
+    "terrain": {
+      "fire_loss": 4.158114766501877,
+      "high_risk_loss": 2.354918576388907,
+      "makespan": -8.405172413793101
+    },
+    "nonlinear": {
+      "fire_loss": -7.075522848902881,
+      "high_risk_loss": -6.11836676705133,
+      "makespan": 0.0
+    },
+    "combined": {
+      "fire_loss": 12.853300400114406,
+      "high_risk_loss": 12.041030406464772,
+      "makespan": -8.405172413793101
+    }
+  }
+}
