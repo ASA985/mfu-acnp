@@ -128,6 +128,9 @@ def run_once(scenario_name, policy, variant, seed, max_candidates=None):
     scheduler.WEIGHT_CONFIG = as_scheduler_weights(variant)
     if max_candidates is not None:
         scheduler.MAX_CANDIDATES = max_candidates
+    elif policy != 'type_strict':
+        # 与主结果 MFU-soft 对齐：跨类型候选使用 K=20。
+        scheduler.MAX_CANDIDATES = 20
 
     initial_assignment = None
     assign_time = 0.0

@@ -220,60 +220,60 @@
           "assignment_change_rate": 0.0,
           "max_assignment_change_rate": 0.0,
           "outcomes": {
-            "fire_loss": 3046805.4472601395,
-            "high_risk_loss": 2333540.707565691,
-            "makespan": 98.1,
+            "fire_loss": 2809233.397942007,
+            "high_risk_loss": 1990484.707565691,
+            "makespan": 92.8,
             "success_rate": 1.0,
-            "wasted_suppressant": 20.3,
-            "communication": 1040.7
+            "wasted_suppressant": 16.8,
+            "communication": 897.2
           }
         },
         "capability": {
-          "assignment_change_rate": 0.44166666666666665,
-          "max_assignment_change_rate": 0.75,
+          "assignment_change_rate": 0.19166666666666665,
+          "max_assignment_change_rate": 0.5,
           "outcomes": {
-            "fire_loss": 2752759.747478693,
-            "high_risk_loss": 1985012.707565691,
-            "makespan": 90.3,
+            "fire_loss": 2804900.3303269846,
+            "high_risk_loss": 1980244.707565691,
+            "makespan": 92,
             "success_rate": 1.0,
-            "wasted_suppressant": 20.2,
-            "communication": 1008.1
+            "wasted_suppressant": 18.8,
+            "communication": 896.4
           }
         },
         "distance": {
           "assignment_change_rate": 0.925,
           "max_assignment_change_rate": 1.0,
           "outcomes": {
-            "fire_loss": 2593403.973712478,
-            "high_risk_loss": 1718292.707565691,
-            "makespan": 86.3,
+            "fire_loss": 2417886.0737807406,
+            "high_risk_loss": 1471124.707565691,
+            "makespan": 94,
             "success_rate": 1.0,
-            "wasted_suppressant": 15.4,
-            "communication": 882.9
+            "wasted_suppressant": 22.4,
+            "communication": 816.3
           }
         },
         "high_cap_shift": {
           "assignment_change_rate": 0.0,
           "max_assignment_change_rate": 0.0,
           "outcomes": {
-            "fire_loss": 3046805.4472601395,
-            "high_risk_loss": 2333540.707565691,
-            "makespan": 98.1,
+            "fire_loss": 2809233.397942007,
+            "high_risk_loss": 1990484.707565691,
+            "makespan": 92.8,
             "success_rate": 1.0,
-            "wasted_suppressant": 20.3,
-            "communication": 1040.7
+            "wasted_suppressant": 16.8,
+            "communication": 897.2
           }
         },
         "high_dist_shift": {
-          "assignment_change_rate": 0.15,
-          "max_assignment_change_rate": 0.75,
+          "assignment_change_rate": 0.16666666666666666,
+          "max_assignment_change_rate": 0.9166666666666666,
           "outcomes": {
-            "fire_loss": 3029800.4472601395,
-            "high_risk_loss": 2312340.707565691,
-            "makespan": 98.9,
+            "fire_loss": 2806473.4769354598,
+            "high_risk_loss": 1978292.707565691,
+            "makespan": 93.3,
             "success_rate": 1.0,
-            "wasted_suppressant": 20.0,
-            "communication": 1036.5
+            "wasted_suppressant": 16.2,
+            "communication": 895.5
           }
         }
       }
@@ -346,60 +346,60 @@
           "assignment_change_rate": 0.0,
           "max_assignment_change_rate": 0.0,
           "outcomes": {
-            "fire_loss": 619895.664478874,
-            "high_risk_loss": 442011.9905154281,
-            "makespan": 39.5,
+            "fire_loss": 585189.2529522536,
+            "high_risk_loss": 394683.9905154281,
+            "makespan": 40.4,
             "success_rate": 1.0,
-            "wasted_suppressant": 18.1,
-            "communication": 994.1
+            "wasted_suppressant": 23.7,
+            "communication": 661.3
           }
         },
         "capability": {
-          "assignment_change_rate": 0.30833333333333335,
+          "assignment_change_rate": 0.2916666666666667,
           "max_assignment_change_rate": 0.5,
           "outcomes": {
-            "fire_loss": 670620.6169381291,
-            "high_risk_loss": 460627.1853800975,
-            "makespan": 45,
+            "fire_loss": 603088.7201453184,
+            "high_risk_loss": 413188.7075656912,
+            "makespan": 40.3,
             "success_rate": 1.0,
-            "wasted_suppressant": 24.8,
-            "communication": 967.2
+            "wasted_suppressant": 26.3,
+            "communication": 654.8
           }
         },
         "distance": {
           "assignment_change_rate": 0.6916666666666667,
           "max_assignment_change_rate": 0.8333333333333334,
           "outcomes": {
-            "fire_loss": 588601.8212929099,
-            "high_risk_loss": 317704.93705232907,
-            "makespan": 55.4,
+            "fire_loss": 561298.2356878022,
+            "high_risk_loss": 321753.4656983517,
+            "makespan": 51.6,
             "success_rate": 1.0,
-            "wasted_suppressant": 18.2,
-            "communication": 886.8
+            "wasted_suppressant": 18.5,
+            "communication": 590.1
           }
         },
         "high_cap_shift": {
           "assignment_change_rate": 0.0,
           "max_assignment_change_rate": 0.0,
           "outcomes": {
-            "fire_loss": 619895.664478874,
-            "high_risk_loss": 442011.9905154281,
-            "makespan": 39.5,
+            "fire_loss": 585189.2529522536,
+            "high_risk_loss": 394683.9905154281,
+            "makespan": 40.4,
             "success_rate": 1.0,
-            "wasted_suppressant": 18.1,
-            "communication": 994.1
+            "wasted_suppressant": 23.7,
+            "communication": 661.3
           }
         },
         "high_dist_shift": {
           "assignment_change_rate": 0.175,
           "max_assignment_change_rate": 0.5833333333333334,
           "outcomes": {
-            "fire_loss": 592512.0917144857,
-            "high_risk_loss": 397605.3796204309,
-            "makespan": 41.6,
+            "fire_loss": 555135.6949538417,
+            "high_risk_loss": 355814.73137676955,
+            "makespan": 38.4,
             "success_rate": 1.0,
-            "wasted_suppressant": 19.3,
-            "communication": 974.9
+            "wasted_suppressant": 23.5,
+            "communication": 652.1
           }
         }
       }
@@ -472,60 +472,60 @@
           "assignment_change_rate": 0.0,
           "max_assignment_change_rate": 0.0,
           "outcomes": {
-            "fire_loss": 1375830.5055289224,
-            "high_risk_loss": 873824.9767612647,
-            "makespan": 60.2,
+            "fire_loss": 1247554.0920294237,
+            "high_risk_loss": 820854.9858216228,
+            "makespan": 56.1,
             "success_rate": 1.0,
-            "wasted_suppressant": 10.2,
-            "communication": 912.3
+            "wasted_suppressant": 11.8,
+            "communication": 609.1
           }
         },
         "capability": {
-          "assignment_change_rate": 0.09166666666666666,
+          "assignment_change_rate": 0.075,
           "max_assignment_change_rate": 0.3333333333333333,
           "outcomes": {
-            "fire_loss": 1472059.086293698,
-            "high_risk_loss": 944890.4983196486,
-            "makespan": 62,
+            "fire_loss": 1284763.991361181,
+            "high_risk_loss": 843146.4983196486,
+            "makespan": 56.7,
             "success_rate": 1.0,
-            "wasted_suppressant": 11.2,
-            "communication": 916.4
+            "wasted_suppressant": 11.1,
+            "communication": 609.2
           }
         },
         "distance": {
           "assignment_change_rate": 0.8666666666666667,
           "max_assignment_change_rate": 1.0,
           "outcomes": {
-            "fire_loss": 1403646.4698374858,
-            "high_risk_loss": 991367.6135691344,
-            "makespan": 63.6,
+            "fire_loss": 1306658.0101720816,
+            "high_risk_loss": 902288.1539037301,
+            "makespan": 61.8,
             "success_rate": 1.0,
-            "wasted_suppressant": 9.8,
-            "communication": 829.6
+            "wasted_suppressant": 10.3,
+            "communication": 561.5
           }
         },
         "high_cap_shift": {
           "assignment_change_rate": 0.0,
           "max_assignment_change_rate": 0.0,
           "outcomes": {
-            "fire_loss": 1375830.5055289224,
-            "high_risk_loss": 873824.9767612647,
-            "makespan": 60.2,
+            "fire_loss": 1247554.0920294237,
+            "high_risk_loss": 820854.9858216228,
+            "makespan": 56.1,
             "success_rate": 1.0,
-            "wasted_suppressant": 10.2,
-            "communication": 912.3
+            "wasted_suppressant": 11.8,
+            "communication": 609.1
           }
         },
         "high_dist_shift": {
-          "assignment_change_rate": 0.25,
-          "max_assignment_change_rate": 0.5,
+          "assignment_change_rate": 0.2833333333333333,
+          "max_assignment_change_rate": 0.6666666666666666,
           "outcomes": {
-            "fire_loss": 1323905.5851501175,
-            "high_risk_loss": 820617.012097286,
-            "makespan": 60.1,
+            "fire_loss": 1232492.7998540595,
+            "high_risk_loss": 808823.3036061905,
+            "makespan": 56.3,
             "success_rate": 1.0,
-            "wasted_suppressant": 12.5,
-            "communication": 913.5
+            "wasted_suppressant": 11.2,
+            "communication": 611.2
           }
         }
       }
@@ -535,36 +535,36 @@
     "stock": {
       "mixed_default_vs_strict": {
         "fire_loss": {
-          "mean_a": 3046805.4472601395,
+          "mean_a": 2809233.397942007,
           "mean_b": 3248139.9683355424,
-          "delta": -201334.52107540285,
-          "t": -3.8816354372028123,
-          "p_paired_t": 0.0037221093644238487,
+          "delta": -438906.5703935353,
+          "t": -5.812050512796319,
+          "p_paired_t": 0.00025558883170144747,
           "p_wilcoxon": 0.005921537024148549
         },
         "high_risk_loss": {
-          "mean_a": 2333540.707565691,
+          "mean_a": 1990484.707565691,
           "mean_b": 2595732.707565691,
-          "delta": -262192.0,
-          "t": -4.684019747171978,
-          "p_paired_t": 0.0011456887841148173,
+          "delta": -605247.9999999998,
+          "t": -7.932986641703707,
+          "p_paired_t": 2.3672048773795644e-05,
           "p_wilcoxon": 0.005921537024148549
         },
         "makespan": {
-          "mean_a": 98.1,
+          "mean_a": 92.8,
           "mean_b": 103,
-          "delta": -4.900000000000006,
-          "t": -2.23938666469679,
-          "p_paired_t": 0.051895217010140715,
-          "p_wilcoxon": 0.05790726541729718
+          "delta": -10.200000000000003,
+          "t": -3.572660638081428,
+          "p_paired_t": 0.005999218200611611,
+          "p_wilcoxon": 0.01436928944360294
         },
         "wasted_suppressant": {
-          "mean_a": 20.3,
+          "mean_a": 16.8,
           "mean_b": 14.1,
-          "delta": 6.200000000000001,
-          "t": 4.438647827101134,
-          "p_paired_t": 0.0016266728336330094,
-          "p_wilcoxon": 0.008969327408959282
+          "delta": 2.700000000000001,
+          "t": 1.232233143062373,
+          "p_paired_t": 0.24908246359241037,
+          "p_wilcoxon": 0.41330237952262117
         },
         "success_rate": {
           "mean_a": 1.0,
@@ -577,36 +577,36 @@
       },
       "mixed_default_vs_type_distance_baseline": {
         "fire_loss": {
-          "mean_a": 3046805.4472601395,
+          "mean_a": 2809233.397942007,
           "mean_b": 3357944.755311773,
-          "delta": -311139.30805163365,
-          "t": -6.022895815202727,
-          "p_paired_t": 0.00019689917093450564,
+          "delta": -548711.3573697661,
+          "t": -7.223765080325,
+          "p_paired_t": 4.9543591787317565e-05,
           "p_wilcoxon": 0.005921537024148549
         },
         "high_risk_loss": {
-          "mean_a": 2333540.707565691,
+          "mean_a": 1990484.707565691,
           "mean_b": 2593748.707565691,
-          "delta": -260208.0,
-          "t": -4.588560385731933,
-          "p_paired_t": 0.001311715779476804,
+          "delta": -603263.9999999998,
+          "t": -7.880117164553195,
+          "p_paired_t": 2.4967566601508492e-05,
           "p_wilcoxon": 0.005921537024148549
         },
         "makespan": {
-          "mean_a": 98.1,
+          "mean_a": 92.8,
           "mean_b": 104,
-          "delta": -5.900000000000006,
-          "t": -2.38471717842105,
-          "p_paired_t": 0.04091014149153559,
-          "p_wilcoxon": 0.05790726541729718
+          "delta": -11.200000000000003,
+          "t": -4.772804313707943,
+          "p_paired_t": 0.0010113934280245975,
+          "p_wilcoxon": 0.005921537024148549
         },
         "wasted_suppressant": {
-          "mean_a": 20.3,
+          "mean_a": 16.8,
           "mean_b": 15.3,
-          "delta": 5.0,
-          "t": 2.231115439907736,
-          "p_paired_t": 0.052600904668851894,
-          "p_wilcoxon": 0.06548681808490464
+          "delta": 1.5,
+          "t": 0.6588502115702579,
+          "p_paired_t": 0.5264870108307488,
+          "p_wilcoxon": 0.5745648243125436
         },
         "success_rate": {
           "mean_a": 1.0,
@@ -619,36 +619,36 @@
       },
       "mixed_capability_vs_default": {
         "fire_loss": {
-          "mean_a": 2752759.747478693,
-          "mean_b": 3046805.4472601395,
-          "delta": -294045.6997814467,
-          "t": -4.280589887249635,
-          "p_paired_t": 0.002048180465790659,
-          "p_wilcoxon": 0.010826921277131252
+          "mean_a": 2804900.3303269846,
+          "mean_b": 2809233.397942007,
+          "delta": -4333.067615022417,
+          "t": -0.2961973982684692,
+          "p_paired_t": 0.7738003146597245,
+          "p_wilcoxon": 0.40167816646977306
         },
         "high_risk_loss": {
-          "mean_a": 1985012.707565691,
-          "mean_b": 2333540.707565691,
-          "delta": -348527.99999999977,
-          "t": -5.057408623868996,
-          "p_paired_t": 0.0006834382944851683,
-          "p_wilcoxon": 0.008045237486561607
+          "mean_a": 1980244.707565691,
+          "mean_b": 1990484.707565691,
+          "delta": -10240.0,
+          "t": -1.4337623646201922,
+          "p_paired_t": 0.18545413575133218,
+          "p_wilcoxon": 0.37109336952269767
         },
         "makespan": {
-          "mean_a": 90.3,
-          "mean_b": 98.1,
-          "delta": -7.799999999999997,
-          "t": -1.670746773084304,
-          "p_paired_t": 0.12910821962264993,
-          "p_wilcoxon": 0.12578642463893996
+          "mean_a": 92,
+          "mean_b": 92.8,
+          "delta": -0.7999999999999972,
+          "t": -0.4987029809540297,
+          "p_paired_t": 0.6299493172914656,
+          "p_wilcoxon": 0.6844698210251554
         },
         "wasted_suppressant": {
-          "mean_a": 20.2,
-          "mean_b": 20.3,
-          "delta": -0.10000000000000142,
-          "t": -0.060132437203373676,
-          "p_paired_t": 0.9533642566434746,
-          "p_wilcoxon": 0.9591944787097266
+          "mean_a": 18.8,
+          "mean_b": 16.8,
+          "delta": 2.0,
+          "t": 1.5289415743128767,
+          "p_paired_t": 0.16063146418581908,
+          "p_wilcoxon": 0.18144920772142026
         },
         "success_rate": {
           "mean_a": 1.0,
@@ -661,36 +661,36 @@
       },
       "mixed_distance_vs_default": {
         "fire_loss": {
-          "mean_a": 2593403.973712478,
-          "mean_b": 3046805.4472601395,
-          "delta": -453401.4735476617,
-          "t": -8.220199706862672,
-          "p_paired_t": 1.7806628361384435e-05,
+          "mean_a": 2417886.0737807406,
+          "mean_b": 2809233.397942007,
+          "delta": -391347.32416126644,
+          "t": -6.74151320445052,
+          "p_paired_t": 8.445736563931964e-05,
           "p_wilcoxon": 0.005921537024148549
         },
         "high_risk_loss": {
-          "mean_a": 1718292.707565691,
-          "mean_b": 2333540.707565691,
-          "delta": -615247.9999999998,
-          "t": -10.376247279560895,
-          "p_paired_t": 2.6290281868322286e-06,
+          "mean_a": 1471124.707565691,
+          "mean_b": 1990484.707565691,
+          "delta": -519360.0,
+          "t": -8.30312644047668,
+          "p_paired_t": 1.6425203013221678e-05,
           "p_wilcoxon": 0.005921537024148549
         },
         "makespan": {
-          "mean_a": 86.3,
-          "mean_b": 98.1,
-          "delta": -11.799999999999997,
-          "t": -3.4455104485188546,
-          "p_paired_t": 0.007326466117354168,
-          "p_wilcoxon": 0.02165321327013392
+          "mean_a": 94,
+          "mean_b": 92.8,
+          "delta": 1.2000000000000028,
+          "t": 0.6985354731356995,
+          "p_paired_t": 0.5024914360312479,
+          "p_wilcoxon": 0.574463596576186
         },
         "wasted_suppressant": {
-          "mean_a": 15.4,
-          "mean_b": 20.3,
-          "delta": -4.9,
-          "t": -1.839081140043016,
-          "p_paired_t": 0.09905617798210199,
-          "p_wilcoxon": 0.09217699229803644
+          "mean_a": 22.4,
+          "mean_b": 16.8,
+          "delta": 5.599999999999998,
+          "t": 3.75284323351367,
+          "p_paired_t": 0.004534754182618353,
+          "p_wilcoxon": 0.008848773653994613
         },
         "success_rate": {
           "mean_a": 1.0,
@@ -705,36 +705,36 @@
     "dispersed": {
       "mixed_default_vs_strict": {
         "fire_loss": {
-          "mean_a": 619895.664478874,
+          "mean_a": 585189.2529522536,
           "mean_b": 733221.8740024831,
-          "delta": -113326.20952360914,
-          "t": -7.634130976828267,
-          "p_paired_t": 3.210982223452281e-05,
+          "delta": -148032.62105022953,
+          "t": -6.497103022707168,
+          "p_paired_t": 0.00011182696004772102,
           "p_wilcoxon": 0.005921537024148549
         },
         "high_risk_loss": {
-          "mean_a": 442011.9905154281,
+          "mean_a": 394683.9905154281,
           "mean_b": 530676.7075656912,
-          "delta": -88664.71705026313,
-          "t": -4.687379997105005,
-          "p_paired_t": 0.0011402715646636004,
+          "delta": -135992.71705026313,
+          "t": -4.6420101947472805,
+          "p_paired_t": 0.0012157952200401207,
           "p_wilcoxon": 0.008045237486561607
         },
         "makespan": {
-          "mean_a": 39.5,
+          "mean_a": 40.4,
           "mean_b": 43.9,
-          "delta": -4.399999999999999,
-          "t": -4.775592394929983,
-          "p_paired_t": 0.0010074600688812453,
-          "p_wilcoxon": 0.013911159339847767
+          "delta": -3.5,
+          "t": -1.2404555361618959,
+          "p_paired_t": 0.24616993517921648,
+          "p_wilcoxon": 0.20174092228917928
         },
         "wasted_suppressant": {
-          "mean_a": 18.1,
+          "mean_a": 23.7,
           "mean_b": 14.8,
-          "delta": 3.3000000000000007,
-          "t": 2.9836064346606155,
-          "p_paired_t": 0.015359424888227934,
-          "p_wilcoxon": 0.008492038210400565
+          "delta": 8.899999999999999,
+          "t": 3.6575342465753424,
+          "p_paired_t": 0.005255616656783542,
+          "p_wilcoxon": 0.02165321327013392
         },
         "success_rate": {
           "mean_a": 1.0,
@@ -747,36 +747,36 @@
       },
       "mixed_default_vs_type_distance_baseline": {
         "fire_loss": {
-          "mean_a": 619895.664478874,
+          "mean_a": 585189.2529522536,
           "mean_b": 775953.4035565578,
-          "delta": -156057.7390776839,
-          "t": -10.494572296649833,
-          "p_paired_t": 2.3908628721213195e-06,
+          "delta": -190764.15060430428,
+          "t": -8.092876000836435,
+          "p_paired_t": 2.018249715264894e-05,
           "p_wilcoxon": 0.005921537024148549
         },
         "high_risk_loss": {
-          "mean_a": 442011.9905154281,
+          "mean_a": 394683.9905154281,
           "mean_b": 530676.7075656912,
-          "delta": -88664.71705026313,
-          "t": -4.687379997105005,
-          "p_paired_t": 0.0011402715646636004,
+          "delta": -135992.71705026313,
+          "t": -4.6420101947472805,
+          "p_paired_t": 0.0012157952200401207,
           "p_wilcoxon": 0.008045237486561607
         },
         "makespan": {
-          "mean_a": 39.5,
+          "mean_a": 40.4,
           "mean_b": 58.3,
-          "delta": -18.799999999999997,
-          "t": -6.184745932621829,
-          "p_paired_t": 0.00016180425364979213,
-          "p_wilcoxon": 0.005857099085284201
+          "delta": -17.9,
+          "t": -7.397929467759539,
+          "p_paired_t": 4.1124257438011536e-05,
+          "p_wilcoxon": 0.005889270041817607
         },
         "wasted_suppressant": {
-          "mean_a": 18.1,
+          "mean_a": 23.7,
           "mean_b": 13.1,
-          "delta": 5.000000000000002,
-          "t": 3.5553409735498294,
-          "p_paired_t": 0.006164094756359674,
-          "p_wilcoxon": 0.01411638874986254
+          "delta": 10.6,
+          "t": 4.382976879038771,
+          "p_paired_t": 0.0017634679923261816,
+          "p_wilcoxon": 0.009090698015925103
         },
         "success_rate": {
           "mean_a": 1.0,
@@ -789,36 +789,36 @@
       },
       "mixed_capability_vs_default": {
         "fire_loss": {
-          "mean_a": 670620.6169381291,
-          "mean_b": 619895.664478874,
-          "delta": 50724.95245925512,
-          "t": 1.9733054393688338,
-          "p_paired_t": 0.0799160202250905,
-          "p_wilcoxon": 0.0831311427008039
+          "mean_a": 603088.7201453184,
+          "mean_b": 585189.2529522536,
+          "delta": 17899.467193064862,
+          "t": 1.0062226822111786,
+          "p_paired_t": 0.3405936492741074,
+          "p_wilcoxon": 0.4755326595969014
         },
         "high_risk_loss": {
-          "mean_a": 460627.1853800975,
-          "mean_b": 442011.9905154281,
-          "delta": 18615.194864669407,
-          "t": 0.9156679682935631,
-          "p_paired_t": 0.3837193159486991,
-          "p_wilcoxon": 0.5408179042426178
+          "mean_a": 413188.7075656912,
+          "mean_b": 394683.9905154281,
+          "delta": 18504.717050263134,
+          "t": 0.8447220631733092,
+          "p_paired_t": 0.4201535216626512,
+          "p_wilcoxon": 0.6102986559765544
         },
         "makespan": {
-          "mean_a": 45,
-          "mean_b": 39.5,
-          "delta": 5.5,
-          "t": 1.3912785067694058,
-          "p_paired_t": 0.19756998419669491,
-          "p_wilcoxon": 0.3627265064850982
+          "mean_a": 40.3,
+          "mean_b": 40.4,
+          "delta": -0.10000000000000142,
+          "t": -0.040790850822400214,
+          "p_paired_t": 0.968353202874062,
+          "p_wilcoxon": 0.9056954420343093
         },
         "wasted_suppressant": {
-          "mean_a": 24.8,
-          "mean_b": 18.1,
-          "delta": 6.699999999999999,
-          "t": 2.448126719060263,
-          "p_paired_t": 0.03686984413613172,
-          "p_wilcoxon": 0.04656776138686536
+          "mean_a": 26.3,
+          "mean_b": 23.7,
+          "delta": 2.6000000000000014,
+          "t": 0.7173190954582669,
+          "p_paired_t": 0.4913739440309912,
+          "p_wilcoxon": 0.5402913746074198
         },
         "success_rate": {
           "mean_a": 1.0,
@@ -831,36 +831,36 @@
       },
       "mixed_distance_vs_default": {
         "fire_loss": {
-          "mean_a": 588601.8212929099,
-          "mean_b": 619895.664478874,
-          "delta": -31293.84318596404,
-          "t": -0.767032958851387,
-          "p_paired_t": 0.4627076244312639,
-          "p_wilcoxon": 0.35895143585262623
+          "mean_a": 561298.2356878022,
+          "mean_b": 585189.2529522536,
+          "delta": -23891.017264451366,
+          "t": -1.2630355852376207,
+          "p_paired_t": 0.23831552041141002,
+          "p_wilcoxon": 0.1262789285546977
         },
         "high_risk_loss": {
-          "mean_a": 317704.93705232907,
-          "mean_b": 442011.9905154281,
-          "delta": -124307.053463099,
-          "t": -3.908479531457066,
-          "p_paired_t": 0.0035730079491790995,
-          "p_wilcoxon": 0.008045237486561607
+          "mean_a": 321753.4656983517,
+          "mean_b": 394683.9905154281,
+          "delta": -72930.5248170764,
+          "t": -3.2038418528507684,
+          "p_paired_t": 0.010764738196083902,
+          "p_wilcoxon": 0.02493245560286317
         },
         "makespan": {
-          "mean_a": 55.4,
-          "mean_b": 39.5,
-          "delta": 15.899999999999999,
-          "t": 6.073107853600075,
-          "p_paired_t": 0.00018519836651114852,
-          "p_wilcoxon": 0.008004309762240425
+          "mean_a": 51.6,
+          "mean_b": 40.4,
+          "delta": 11.200000000000003,
+          "t": 3.289063378417046,
+          "p_paired_t": 0.009392376816781725,
+          "p_wilcoxon": 0.01898115409498291
         },
         "wasted_suppressant": {
-          "mean_a": 18.2,
-          "mean_b": 18.1,
-          "delta": 0.09999999999999787,
-          "t": 0.047263145413427694,
-          "p_paired_t": 0.9633356656972251,
-          "p_wilcoxon": 0.8782461752097386
+          "mean_a": 18.5,
+          "mean_b": 23.7,
+          "delta": -5.199999999999999,
+          "t": -2.525343242128887,
+          "p_paired_t": 0.03248261732582287,
+          "p_wilcoxon": 0.043640356685847426
         },
         "success_rate": {
           "mean_a": 1.0,
@@ -875,36 +875,36 @@
     "scarce_heavy": {
       "mixed_default_vs_strict": {
         "fire_loss": {
-          "mean_a": 1375830.5055289224,
+          "mean_a": 1247554.0920294237,
           "mean_b": 5937284.9498885125,
-          "delta": -4561454.44435959,
-          "t": -31.712250976494293,
-          "p_paired_t": 1.513551170276231e-10,
+          "delta": -4689730.857859089,
+          "t": -29.77688981234528,
+          "p_paired_t": 2.6546828133271065e-10,
           "p_wilcoxon": 0.005921537024148549
         },
         "high_risk_loss": {
-          "mean_a": 873824.9767612647,
+          "mean_a": 820854.9858216228,
           "mean_b": 5781236.14473574,
-          "delta": -4907411.167974475,
-          "t": -31.780757466779267,
-          "p_paired_t": 1.4846716539647495e-10,
+          "delta": -4960381.158914117,
+          "t": -30.561716615594147,
+          "p_paired_t": 2.1049047023840616e-10,
           "p_wilcoxon": 0.005921537024148549
         },
         "makespan": {
-          "mean_a": 60.2,
+          "mean_a": 56.1,
           "mean_b": 137.7,
-          "delta": -77.49999999999999,
-          "t": -17.385151714603527,
-          "p_paired_t": 3.112590325711459e-08,
-          "p_wilcoxon": 0.005889270041817607
+          "delta": -81.6,
+          "t": -24.0,
+          "p_paired_t": 1.8089268587034357e-09,
+          "p_wilcoxon": 0.005857099085284201
         },
         "wasted_suppressant": {
-          "mean_a": 10.2,
+          "mean_a": 11.8,
           "mean_b": 14.1,
-          "delta": -3.9000000000000004,
-          "t": -3.284392492159424,
-          "p_paired_t": 0.00946266863849401,
-          "p_wilcoxon": 0.024370603757179587
+          "delta": -2.299999999999999,
+          "t": -1.6829268292682926,
+          "p_paired_t": 0.12668054879261448,
+          "p_wilcoxon": 0.2008578736441775
         },
         "success_rate": {
           "mean_a": 1.0,
@@ -917,36 +917,36 @@
       },
       "mixed_default_vs_type_distance_baseline": {
         "fire_loss": {
-          "mean_a": 1375830.5055289224,
+          "mean_a": 1247554.0920294237,
           "mean_b": 6071931.114977333,
-          "delta": -4696100.609448411,
-          "t": -24.989106793588633,
-          "p_paired_t": 1.2638288167566518e-09,
+          "delta": -4824377.022947909,
+          "t": -24.080468644848654,
+          "p_paired_t": 1.755982526526706e-09,
           "p_wilcoxon": 0.005921537024148549
         },
         "high_risk_loss": {
-          "mean_a": 873824.9767612647,
+          "mean_a": 820854.9858216228,
           "mean_b": 5915812.14473574,
-          "delta": -5041987.167974475,
-          "t": -24.45057480092493,
-          "p_paired_t": 1.5336248143803375e-09,
+          "delta": -5094957.158914117,
+          "t": -24.430780924317713,
+          "p_paired_t": 1.544692077878434e-09,
           "p_wilcoxon": 0.005921537024148549
         },
         "makespan": {
-          "mean_a": 60.2,
+          "mean_a": 56.1,
           "mean_b": 137.3,
-          "delta": -77.10000000000001,
-          "t": -17.112688494345818,
-          "p_paired_t": 3.574499492776458e-08,
-          "p_wilcoxon": 0.005889270041817607
+          "delta": -81.20000000000002,
+          "t": -23.188434957249317,
+          "p_paired_t": 2.454330999474001e-09,
+          "p_wilcoxon": 0.005857099085284201
         },
         "wasted_suppressant": {
-          "mean_a": 10.2,
+          "mean_a": 11.8,
           "mean_b": 12.2,
-          "delta": -2.0,
-          "t": -1.559625734730109,
-          "p_paired_t": 0.15327920315069676,
-          "p_wilcoxon": 0.23366038889458673
+          "delta": -0.3999999999999986,
+          "t": -0.23980823009322946,
+          "p_paired_t": 0.8158514950979293,
+          "p_wilcoxon": 0.6776004804244087
         },
         "success_rate": {
           "mean_a": 1.0,
@@ -959,36 +959,36 @@
       },
       "mixed_capability_vs_default": {
         "fire_loss": {
-          "mean_a": 1472059.086293698,
-          "mean_b": 1375830.5055289224,
-          "delta": 96228.58076477563,
-          "t": 3.6518498221320264,
-          "p_paired_t": 0.005302256360441145,
-          "p_wilcoxon": 0.008045237486561607
+          "mean_a": 1284763.991361181,
+          "mean_b": 1247554.0920294237,
+          "delta": 37209.89933175733,
+          "t": 1.858733722710917,
+          "p_paired_t": 0.09600682675300712,
+          "p_wilcoxon": 0.05278700063222441
         },
         "high_risk_loss": {
-          "mean_a": 944890.4983196486,
-          "mean_b": 873824.9767612647,
-          "delta": 71065.52155838383,
-          "t": 3.175851271727473,
-          "p_paired_t": 0.011259589097736937,
-          "p_wilcoxon": 0.010826921277131252
+          "mean_a": 843146.4983196486,
+          "mean_b": 820854.9858216228,
+          "delta": 22291.512498025782,
+          "t": 2.1479993973809774,
+          "p_paired_t": 0.06023238663010863,
+          "p_wilcoxon": 0.10291753940285298
         },
         "makespan": {
-          "mean_a": 62,
-          "mean_b": 60.2,
-          "delta": 1.7999999999999972,
-          "t": 1.7110554764160903,
-          "p_paired_t": 0.12123246989012022,
-          "p_wilcoxon": 0.08988652243978379
+          "mean_a": 56.7,
+          "mean_b": 56.1,
+          "delta": 0.6000000000000014,
+          "t": 0.8356290217967333,
+          "p_paired_t": 0.4249912823509556,
+          "p_wilcoxon": 1.0
         },
         "wasted_suppressant": {
-          "mean_a": 11.2,
-          "mean_b": 10.2,
-          "delta": 1.0,
-          "t": 0.46513025470953173,
-          "p_paired_t": 0.6528869315400487,
-          "p_wilcoxon": 0.8783248501010348
+          "mean_a": 11.1,
+          "mean_b": 11.8,
+          "delta": -0.7000000000000011,
+          "t": -0.35191137737101885,
+          "p_paired_t": 0.7330039058292628,
+          "p_wilcoxon": 0.7576207236833965
         },
         "success_rate": {
           "mean_a": 1.0,
@@ -1001,36 +1001,36 @@
       },
       "mixed_distance_vs_default": {
         "fire_loss": {
-          "mean_a": 1403646.4698374858,
-          "mean_b": 1375830.5055289224,
-          "delta": 27815.964308563387,
-          "t": 0.38513340186073947,
-          "p_paired_t": 0.7090825122845154,
-          "p_wilcoxon": 0.8384637819224636
+          "mean_a": 1306658.0101720816,
+          "mean_b": 1247554.0920294237,
+          "delta": 59103.91814265796,
+          "t": 1.2609884047014897,
+          "p_paired_t": 0.23901898372337038,
+          "p_wilcoxon": 0.2621926024067731
         },
         "high_risk_loss": {
-          "mean_a": 991367.6135691344,
-          "mean_b": 873824.9767612647,
-          "delta": 117542.63680786965,
-          "t": 1.4054924225925374,
-          "p_paired_t": 0.19344261365062476,
+          "mean_a": 902288.1539037301,
+          "mean_b": 820854.9858216228,
+          "delta": 81433.16808210732,
+          "t": 1.3462449280806197,
+          "p_paired_t": 0.21114803119842085,
           "p_wilcoxon": 0.2621926024067731
         },
         "makespan": {
-          "mean_a": 63.6,
-          "mean_b": 60.2,
-          "delta": 3.3999999999999986,
-          "t": 0.9741271736565189,
-          "p_paired_t": 0.35544654428294375,
-          "p_wilcoxon": 0.5933057333639251
+          "mean_a": 61.8,
+          "mean_b": 56.1,
+          "delta": 5.699999999999996,
+          "t": 3.841969144280473,
+          "p_paired_t": 0.003954594338832165,
+          "p_wilcoxon": 0.01488986083365429
         },
         "wasted_suppressant": {
-          "mean_a": 9.8,
-          "mean_b": 10.2,
-          "delta": -0.3999999999999986,
-          "t": -0.3249182166443294,
-          "p_paired_t": 0.752668486760054,
-          "p_wilcoxon": 0.7980880885473998
+          "mean_a": 10.3,
+          "mean_b": 11.8,
+          "delta": -1.5,
+          "t": -0.9497391506845363,
+          "p_paired_t": 0.367049526848923,
+          "p_wilcoxon": 0.4436974958333839
         },
         "success_rate": {
           "mean_a": 1.0,
@@ -1050,7 +1050,7 @@
       "makespan": 103.1,
       "success_rate": 1.0,
       "wasted_suppressant": 10.6,
-      "assign_runtime_s": 0.01089470299966706,
+      "assign_runtime_s": 0.010387931896912051,
       "peak_memory_bytes": 14037.6
     },
     "10": {
@@ -1059,7 +1059,7 @@
       "makespan": 59.4,
       "success_rate": 1.0,
       "wasted_suppressant": 11.2,
-      "assign_runtime_s": 0.005014738399768248,
+      "assign_runtime_s": 0.004751955200481462,
       "peak_memory_bytes": 18620
     },
     "20": {
@@ -1068,7 +1068,7 @@
       "makespan": 56.1,
       "success_rate": 1.0,
       "wasted_suppressant": 11.8,
-      "assign_runtime_s": 0.005020697100098915,
+      "assign_runtime_s": 0.004830518999369815,
       "peak_memory_bytes": 23252.8
     },
     "50": {
@@ -1077,8 +1077,8 @@
       "makespan": 60.2,
       "success_rate": 1.0,
       "wasted_suppressant": 10.2,
-      "assign_runtime_s": 0.006691803699595766,
-      "peak_memory_bytes": 28663.2
+      "assign_runtime_s": 0.006377562200577813,
+      "peak_memory_bytes": 29231.2
     }
   }
 }
